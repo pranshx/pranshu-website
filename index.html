@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pranshu Mittal</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --text-primary: #141414;
+    --text-secondary: #6a6a6a;
+    --text-tertiary: #a8a8a8;
+    --border: #e6e6e4;
+    --border-mid: #d0d0cc;
+    --bg: #ffffff;
+    --bg-soft: #f9f9f7;
+    --amber: #C8922A;
+    --amber-light: #f5e8d0;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text-primary);
+    font-size: 15px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 0 2.5rem;
+  }
+
+  /* NAV */
+  nav {
+    padding: 1.4rem 0;
+    border-bottom: 0.5px solid var(--border);
+    position: sticky;
+    top: 0;
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(10px);
+    z-index: 100;
+  }
+
+  .nav-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .nav-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: -0.2px;
+  }
+
+  .nav-role {
+    font-size: 11px;
+    color: var(--text-tertiary);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-weight: 400;
+  }
+
+  /* HERO */
+  .hero {
+    padding: 6rem 0 5rem;
+    border-bottom: 0.5px solid var(--border);
+    position: relative;
+  }
+
+  .hero-eyebrow {
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--text-tertiary);
+    margin-bottom: 1.4rem;
+    font-weight: 400;
+  }
+
+  .hero-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 62px;
+    font-weight: 400;
+    line-height: 1.0;
+    letter-spacing: -2px;
+    margin-bottom: 2rem;
+  }
+
+  .hero-name em {
+    font-style: italic;
+    color: var(--amber);
+  }
+
+  .hero-statement {
+    font-size: 17px;
+    color: var(--text-secondary);
+    font-weight: 300;
+    line-height: 1.8;
+    max-width: 560px;
+    margin-bottom: 2.5rem;
+  }
+
+  .hero-statement strong {
+    color: var(--text-primary);
+    font-weight: 500;
+  }
+
+  .hero-pills {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .hero-pill {
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    border: 0.5px solid var(--border-mid);
+    padding: 5px 12px;
+    border-radius: 2px;
+    color: var(--text-tertiary);
+    font-weight: 400;
+  }
+
+  /* SECTION */
+  .section-wrap {
+    padding: 4.5rem 0;
+  }
+
+  .section-label {
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--text-tertiary);
+    margin-bottom: 2.5rem;
+    font-weight: 400;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .section-label::after {
+    content: '';
+    flex: 1;
+    height: 0.5px;
+    background: var(--border);
+  }
+
+  /* WORK GRID */
+  .work-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border: 0.5px solid var(--border);
+  }
+
+  .work-card {
+    padding: 2.2rem;
+    border-right: 0.5px solid var(--border);
+    border-bottom: 0.5px solid var(--border);
+    transition: background 0.2s ease;
+  }
+
+  .work-card:hover { background: var(--bg-soft); }
+
+  .work-card.featured {
+    grid-column: span 2;
+    border-right: none;
+  }
+
+  .work-card:nth-child(2n) { border-right: none; }
+  .work-card:nth-last-child(-n+2):not(.featured) { border-bottom: none; }
+
+  .work-num {
+    font-size: 11px;
+    color: var(--text-tertiary);
+    letter-spacing: 0.08em;
+    margin-bottom: 0.7rem;
+    font-weight: 400;
+  }
+
+  .work-client {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--amber);
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+  }
+
+  .work-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.25;
+    margin-bottom: 1rem;
+    letter-spacing: -0.3px;
+  }
+
+  .work-title .ul {
+    background-image: linear-gradient(90deg, var(--amber) 0%, rgba(200,146,42,0) 100%);
+    background-repeat: no-repeat;
+    background-size: 100% 1.5px;
+    background-position: 0 100%;
+    padding-bottom: 2px;
+  }
+
+  .work-desc {
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    line-height: 1.75;
+    font-weight: 300;
+    margin-bottom: 1.4rem;
+  }
+
+  .work-desc strong {
+    color: var(--text-primary);
+    font-weight: 500;
+  }
+
+  .work-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 1.4rem;
+  }
+
+  .work-tag {
+    font-size: 10px;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    border: 0.5px solid var(--border-mid);
+    padding: 3px 8px;
+    border-radius: 2px;
+    color: var(--text-tertiary);
+    font-weight: 400;
+  }
+
+  .work-tag.amber {
+    border-color: var(--amber);
+    color: var(--amber);
+    background: var(--amber-light);
+  }
+
+  .work-stats {
+    display: flex;
+    gap: 2rem;
+    padding-top: 1.2rem;
+    border-top: 0.5px solid var(--border);
+    flex-wrap: wrap;
+  }
+
+  .stat-val {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 1;
+    display: block;
+    letter-spacing: -0.5px;
+  }
+
+  .stat-lbl {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-tertiary);
+    margin-top: 4px;
+    display: block;
+    font-weight: 400;
+  }
+
+  /* FEATURED LAYOUT */
+  .featured-inner {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 3rem;
+    align-items: start;
+  }
+
+  .featured-stats-box {
+    border: 0.5px solid var(--border);
+    margin-top: 2.5rem;
+  }
+
+  .featured-stat {
+    padding: 1.2rem 1.5rem;
+    border-bottom: 0.5px solid var(--border);
+  }
+
+  .featured-stat:last-child { border-bottom: none; }
+
+  .featured-stat-val {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    font-weight: 400;
+    letter-spacing: -0.5px;
+    line-height: 1;
+    color: var(--text-primary);
+  }
+
+  .featured-stat-lbl {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-tertiary);
+    margin-top: 5px;
+    font-weight: 400;
+  }
+
+  /* PM INSIGHT STRIP */
+  .pm-insight {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    background: var(--amber-light);
+    border-left: 2px solid var(--amber);
+    padding: 1rem 1.2rem;
+    margin-top: 1.2rem;
+    border-radius: 0 2px 2px 0;
+  }
+
+  .pm-insight-label {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--amber);
+    font-weight: 500;
+    white-space: nowrap;
+    padding-top: 1px;
+  }
+
+  .pm-insight-text {
+    font-size: 12.5px;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    font-weight: 300;
+  }
+
+  .pm-insight-text strong {
+    color: var(--text-primary);
+    font-weight: 500;
+  }
+
+  /* COLLAB BADGE */
+  .collab-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 10px;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: var(--text-tertiary);
+    border: 0.5px solid var(--border);
+    padding: 3px 8px;
+    border-radius: 2px;
+    margin-bottom: 0.8rem;
+    font-weight: 400;
+  }
+
+  /* AI BLOCK */
+  .ai-block {
+    border: 0.5px solid var(--border);
+    padding: 2.5rem;
+    position: relative;
+  }
+
+  .ai-block-label {
+    position: absolute;
+    top: -9px;
+    left: 1.5rem;
+    background: var(--bg);
+    padding: 0 10px;
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--amber);
+    font-weight: 500;
+  }
+
+  .ai-inner {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 3rem;
+    align-items: center;
+  }
+
+  .ai-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: 400;
+    margin: 0.4rem 0 0.9rem;
+    letter-spacing: -0.3px;
+  }
+
+  .ai-title .ul {
+    background-image: linear-gradient(90deg, var(--amber) 0%, rgba(200,146,42,0) 100%);
+    background-repeat: no-repeat;
+    background-size: 100% 1.5px;
+    background-position: 0 100%;
+    padding-bottom: 2px;
+  }
+
+  .ai-desc {
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    line-height: 1.75;
+    font-weight: 300;
+  }
+
+  .ai-desc strong {
+    color: var(--text-primary);
+    font-weight: 500;
+  }
+
+  .ai-metrics {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border: 0.5px solid var(--border);
+  }
+
+  .ai-metric {
+    padding: 1.3rem 1.4rem;
+    border-right: 0.5px solid var(--border);
+    border-bottom: 0.5px solid var(--border);
+  }
+
+  .ai-metric:nth-child(2n) { border-right: none; }
+  .ai-metric:nth-last-child(-n+2) { border-bottom: none; }
+
+  .ai-metric-val {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: -0.5px;
+    color: var(--text-primary);
+  }
+
+  .ai-metric-val.amber { color: var(--amber); }
+
+  .ai-metric-lbl {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-tertiary);
+    margin-top: 5px;
+    font-weight: 400;
+  }
+
+  /* FOOTER */
+  footer {
+    border-top: 0.5px solid var(--border);
+    padding: 2.5rem 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .footer-left {
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+    font-weight: 400;
+  }
+
+  .footer-right {
+    font-size: 12px;
+    color: var(--text-tertiary);
+    font-weight: 300;
+  }
+
+  @media (max-width: 640px) {
+    .hero-name { font-size: 40px; letter-spacing: -1px; }
+    .work-grid { grid-template-columns: 1fr; }
+    .work-card.featured, .work-card { grid-column: span 1; border-right: none; }
+    .work-card:nth-last-child(-n+2) { border-bottom: 0.5px solid var(--border); }
+    .work-card:last-child { border-bottom: none; }
+    .featured-inner, .ai-inner { grid-template-columns: 1fr; gap: 1.5rem; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <div class="nav-inner">
+      <span class="nav-name">Pranshu Mittal</span>
+      <span class="nav-role">Ken Research · 2025–26</span>
+    </div>
+  </div>
+</nav>
+
+<div class="container">
+
+  <section class="hero">
+    <p class="hero-eyebrow">Work · Ken Research · 2025–26</p>
+    <h1 class="hero-name">Pranshu<br><em>Mittal</em></h1>
+    <p class="hero-statement">
+      I find the problem. I build the solution. I ship it.<br>
+      <strong>Fast.</strong> Every time.
+    </p>
+    <div class="hero-pills">
+      <span class="hero-pill">Problem Solver</span>
+      <span class="hero-pill">Ships Fast</span>
+    </div>
+  </section>
+
+  <section class="section-wrap">
+    <p class="section-label">Problems I solved</p>
+
+    <div class="work-grid">
+
+      <!-- GMR FEATURED -->
+      <div class="work-card featured">
+        <div class="featured-inner">
+          <div>
+            <p class="work-num">01</p>
+            <p class="work-client">GMR Aerocity · Delhi NCR</p>
+            <h2 class="work-title"><span class="ul">What should Aerocity build next?</span></h2>
+            <p class="work-desc">
+              GMR needed to know where the real opportunity was across Delhi NCR's hospitality market. I mapped demand and supply across <strong>6 micro-markets</strong> — hotels, MICE spaces, and serviced residences — identified where the gap was largest, and gave a recommendation on what to build. Both hotel and MICE demand at Aerocity exceeded current supply by a significant margin.
+              <br><br>
+              On top of the gap analysis, I independently built an <strong>AI-powered intelligence report</strong> — processing 20,000+ guest reviews through NLP sentiment analysis and layering in search demand data to validate the findings from the ground up.
+            </p>
+            <div class="work-tags">
+              <span class="work-tag amber">Discovery</span>
+              <span class="work-tag amber">Recommendation</span>
+              <span class="work-tag">Gap analysis</span>
+              <span class="work-tag">NLP sentiment</span>
+              <span class="work-tag">Demand modeling</span>
+            </div>
+            <div class="pm-insight">
+              <span class="pm-insight-label">PM lens</span>
+              <span class="pm-insight-text">Identified unmet demand, prioritized the highest-opportunity asset type, and delivered a clear build recommendation — not just a report.</span>
+            </div>
+          </div>
+          <div>
+            <div class="featured-stats-box">
+              <div class="featured-stat">
+                <div class="featured-stat-val">100+</div>
+                <div class="featured-stat-lbl">Hotels analyzed</div>
+              </div>
+              <div class="featured-stat">
+                <div class="featured-stat-val">20,000+</div>
+                <div class="featured-stat-lbl">Reviews processed</div>
+              </div>
+              <div class="featured-stat">
+                <div class="featured-stat-val">6</div>
+                <div class="featured-stat-lbl">Micro-markets mapped</div>
+              </div>
+              <div class="featured-stat">
+                <div class="featured-stat-val">3</div>
+                <div class="featured-stat-lbl">Asset types covered</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- COCA COLA -->
+      <div class="work-card">
+        <p class="work-num">02</p>
+        <p class="work-client">Coca-Cola India · FMCG</p>
+        <h2 class="work-title"><span class="ul">What is the real problem with the portfolio?</span></h2>
+        <p class="work-desc">
+          Ran a <strong>3,000-respondent study across 10 states</strong> — mapping purchase behavior, occasion patterns, and brand share across CSD, water, juices, and energy drinks. Surfaced the uncomfortable finding: <strong>Coca-Cola's flagship brand was trailing its own portfolio</strong> in every major market.
+        </p>
+        <div class="work-tags">
+          <span class="work-tag amber">User research</span>
+          <span class="work-tag">Consumer insights</span>
+          <span class="work-tag">Primary research</span>
+        </div>
+        <div class="pm-insight">
+          <span class="pm-insight-label">PM lens</span>
+          <span class="pm-insight-text">Deep user research that <strong>reframed the real problem</strong> — not category decline, but brand positioning within their own lineup.</span>
+        </div>
+        <div class="work-stats">
+          <div><span class="stat-val">3,000</span><span class="stat-lbl">Respondents</span></div>
+          <div><span class="stat-val">10</span><span class="stat-lbl">States</span></div>
+          <div><span class="stat-val">4</span><span class="stat-lbl">Categories</span></div>
+        </div>
+      </div>
+
+      <!-- JINDAL SAW -->
+      <div class="work-card">
+        <p class="work-num">03</p>
+        <p class="work-client">Jindal SAW · B2B Industrial</p>
+        <h2 class="work-title"><span class="ul">Weeks of manual work. Can we kill it?</span></h2>
+        <p class="work-desc">
+          Extracting 450+ KSA water infrastructure tenders manually was taking weeks. I automated the entire extraction using browser AI, mapped them into a <strong>3-year forward demand model</strong> by pipe size, authority, and budget — and handed leadership a tool they actually used for <strong>production line investment decisions.</strong>
+        </p>
+        <div class="work-tags">
+          <span class="work-tag amber">Shipped a tool</span>
+          <span class="work-tag">AI automation</span>
+          <span class="work-tag">Demand modeling</span>
+        </div>
+        <div class="pm-insight">
+          <span class="pm-insight-label">PM lens</span>
+          <span class="pm-insight-text">Saw a broken process, built the solution, <strong>shipped something leadership used</strong> to make a real investment call.</span>
+        </div>
+        <div class="work-stats">
+          <div><span class="stat-val">450+</span><span class="stat-lbl">Tenders mapped</span></div>
+          <div><span class="stat-val">3-yr</span><span class="stat-lbl">Demand model</span></div>
+        </div>
+      </div>
+
+      <!-- REVIVA -->
+      <div class="work-card">
+        <p class="work-num">04</p>
+        <div class="collab-badge">
+          <svg width="5" height="5" viewBox="0 0 5 5"><circle cx="2.5" cy="2.5" r="2.5" fill="#a8a8a8"/></svg>
+          Collaborative
+        </div>
+        <p class="work-client">REVIVA · Waste Management</p>
+        <h2 class="work-title"><span class="ul">Why are happy customers not referring?</span></h2>
+        <p class="work-desc">
+          CSAT looked fine. But something was quietly breaking. Ran NPS and driver correlation analysis — and found the real issue: <strong>promoter share had dropped from 52% to 40%</strong> despite stable satisfaction scores. Customers were staying, not advocating.
+        </p>
+        <div class="work-tags">
+          <span class="work-tag amber">Retention diagnosis</span>
+          <span class="work-tag">NPS · CSAT</span>
+          <span class="work-tag">VoC</span>
+        </div>
+        <div class="pm-insight">
+          <span class="pm-insight-label">PM lens</span>
+          <span class="pm-insight-text">Looked past the surface metric to find <strong>what the data was actually hiding</strong> — a retention problem masquerading as satisfaction.</span>
+        </div>
+        <div class="work-stats">
+          <div><span class="stat-val">170</span><span class="stat-lbl">Respondents</span></div>
+          <div><span class="stat-val">−12pt</span><span class="stat-lbl">Promoter drop</span></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <section class="section-wrap" style="padding-top: 0; padding-bottom: 4.5rem;">
+    <p class="section-label">How I work</p>
+    <div class="ai-block">
+      <span class="ai-block-label">Built a product</span>
+      <div class="ai-inner">
+        <div>
+          <p class="work-num">—</p>
+          <h2 class="ai-title">I didn't just deliver dashboards.<br><span class="ul">I built the system that makes them.</span></h2>
+          <p class="ai-desc">
+            Instead of rebuilding every dashboard from scratch, I engineered an <strong>AI-powered pipeline</strong> that converts research briefs directly into client-ready interactive dashboards. Proposal dashboards, delivery dashboards, onboarding tools — all running through the same system. Five enterprise clients. Built once, deployed many times.
+            <br><br>
+            That's not analytics work. That's <strong>product thinking.</strong>
+          </p>
+        </div>
+        <div class="ai-metrics">
+          <div class="ai-metric">
+            <div class="ai-metric-val amber">90%+</div>
+            <div class="ai-metric-lbl">Build time saved</div>
+          </div>
+          <div class="ai-metric">
+            <div class="ai-metric-val">5</div>
+            <div class="ai-metric-lbl">Enterprise clients</div>
+          </div>
+          <div class="ai-metric">
+            <div class="ai-metric-val">4 hrs</div>
+            <div class="ai-metric-lbl">Per dashboard</div>
+          </div>
+          <div class="ai-metric">
+            <div class="ai-metric-val">3–5d</div>
+            <div class="ai-metric-lbl">Was previously</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<div class="container">
+  <footer>
+    <span class="footer-left">Pranshu Mittal</span>
+    <span class="footer-right">Research Associate · Ken Research · Gurugram · 2025–26</span>
+  </footer>
+</div>
+
+</body>
+</html>
