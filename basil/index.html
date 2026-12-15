@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Basil Big School Week pilot</title>
+<meta name="claude:search" content="A one-page pilot proposal for Basil, a kids lunchbox brand: four March weekends of stalls in large Gurugram societies selling a name-labelled Big School Kit before the April school session, with a WhatsApp list for toddler parents. Covers the idea, what Basil learns, the launch plan and pass marks, costs, unit economics with scenarios, and sourced versus assumed inputs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#16181b,#ececea);--mute:light-dark(#5d6268,#a3a7ab);--line:light-dark(#e6e6e3,#2a2a2a);--soft:light-dark(#f6f5f2,#1b1b1b);--acc:light-dark(#d9480f,#ff7a3d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+.w{max-width:760px;margin:0 auto;padding:0 max(20px,5vw)}
+header{padding:clamp(40px,7vw,88px) 0 8px}
+.by{color:var(--mute);font-size:15px;margin:0 0 28px}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.08;font-weight:700;margin:0 0 20px;letter-spacing:-.01em}
+.lede{font-size:19px;margin:0 0 8px}
+h2{font-size:24px;line-height:1.2;margin:0 0 14px;font-weight:700}
+section{padding:44px 0;border-top:1px solid var(--line)}
+p{margin:0 0 14px}
+.m{color:var(--mute);font-size:15px}
+.big{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:36px 0 8px}
+.big b{display:block;font-size:clamp(30px,5vw,42px);line-height:1;color:var(--acc);font-weight:700;margin-bottom:8px}
+.big span{font-size:15px;color:var(--mute);display:block;line-height:1.4}
+.loop{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:40px 0 0}
+.st{background:var(--soft);border-radius:14px;padding:20px 18px 18px;position:relative}
+.st svg{width:44px;height:44px;margin-bottom:10px;display:block}
+.st b{display:block;font-size:17px;line-height:1.3;margin-bottom:4px}
+.st span{font-size:15px;color:var(--mute);line-height:1.45;display:block}
+.st:not(:last-child)::after{content:"";position:absolute;right:-12px;top:38px;width:10px;height:10px;border-top:2px solid var(--acc);border-right:2px solid var(--acc);transform:rotate(45deg)}
+ul.pre{list-style:none;padding:0;margin:0}
+ul.pre li{padding:14px 0;border-bottom:1px solid var(--line)}
+ul.pre li:last-child{border:0}
+ul.pre b{display:block}
+.so{color:var(--acc);font-weight:600}
+.steps{display:grid;gap:0;margin:8px 0 18px}
+.steps div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.steps div:last-child{border:0}
+.steps i{font-style:normal;font-weight:600;color:var(--acc)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+th,td{text-align:left;padding:10px 10px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:14px}
+td.n,th.n{text-align:right;white-space:nowrap;padding-right:0}
+tr.t td{font-weight:700;border-bottom:0}
+.bars{margin:18px 0 8px}
+.bar{display:grid;grid-template-columns:96px minmax(0,1fr) 84px;gap:12px;align-items:center;padding:7px 0;font-size:15px}
+.bar .tr{height:26px;position:relative}
+.bar .tr::before{content:"";position:absolute;left:50%;top:-4px;bottom:-4px;border-left:1px solid var(--mute);opacity:.5}
+.bar .f{position:absolute;top:0;height:100%;border-radius:4px}
+.neg{background:light-dark(#c9ccd0,#4a4d51)}.pos{background:var(--acc)}
+.bar em{font-style:normal;text-align:right;font-weight:600}
+.tag{font-size:13px;font-weight:600;padding:2px 8px;border-radius:99px;white-space:nowrap}
+.s{background:light-dark(#fde8dd,#3a2217);color:var(--acc)}
+.a{background:var(--soft);color:var(--mute)}
+.src{font-size:14.5px;color:var(--mute)}
+.src a{color:inherit}
+a{color:var(--acc)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:28px 0 0}.three div{border-top:3px solid var(--acc);padding-top:12px}.three b{display:block;font-size:18px;margin-bottom:6px}.three p{font-size:15.5px;margin:0;color:var(--ink)}.gets li{padding:12px 0;border-bottom:1px solid var(--line)}.gets{list-style:none;padding:0;margin:0}.gets li:last-child{border:0}.gets b{display:block}
+footer{padding:28px 0 64px;border-top:1px solid var(--line);font-size:15px;color:var(--mute)}
+@media(max-width:600px){.three{grid-template-columns:1fr}.big{grid-template-columns:1fr;gap:18px}.loop{grid-template-columns:1fr}.st:not(:last-child)::after{right:auto;left:30px;top:auto;bottom:-10px;transform:rotate(135deg)}.steps div{grid-template-columns:1fr;gap:2px}.bar{grid-template-columns:78px minmax(0,1fr) 70px}
+table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<div class="w">
+
+<header>
+<p class="by">A pilot proposal for Basil &middot; Pranshu Mittal &middot; December 2026</p>
+<h1>Meet parents in their own society, the month they buy for big school.</h1>
+<p class="lede">Run Basil stalls in eight large Gurugram societies over four March weekends. Sell a Big School Kit of bento, bottle and bag with free name labels, ordered by QR and delivered before April 1.</p>
+<p class="lede">Your insulated jar sells best but repeats least, because toddler parents have little else to buy. The stall also signs them up for the day their child is ready for a bento.</p>
+<div class="loop" aria-label="How the pilot turns one-off buyers into multi-product families">
+<div class="st"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="19" fill="none" stroke="currentColor" stroke-width="2"/><text x="22" y="29" text-anchor="middle" font-size="20" font-weight="700" fill="#d9480f" font-family="Hanken Grotesk,system-ui,sans-serif">1</text></svg><b>Meet them at the clubhouse</b><span>A weekend stall in their own society, the month before school starts.</span></div>
+<div class="st"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="19" fill="none" stroke="currentColor" stroke-width="2"/><text x="22" y="29" text-anchor="middle" font-size="20" font-weight="700" fill="#d9480f" font-family="Hanken Grotesk,system-ui,sans-serif">2</text></svg><b>Pick, label, scan</b><span>Children pick prints, parents order by QR, name labels are handed over.</span></div>
+<div class="st"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="19" fill="none" stroke="currentColor" stroke-width="2"/><text x="22" y="29" text-anchor="middle" font-size="20" font-weight="700" fill="#d9480f" font-family="Hanken Grotesk,system-ui,sans-serif">3</text></svg><b>Deliver, then remind</b><span>Kits arrive before April 1. Toddler parents get a WhatsApp reminder when it is bento time.</span></div>
+</div>
+
+<div class="three">
+<div><b>How it launches</b><p>Eight societies on Golf Course Road, Sohna Road and Dwarka Expressway, two a weekend, Mar 6 to 28, 2027.</p></div>
+<div><b>How it pays</b><p>About ₹1.48 lakh all in. Each order leaves about ₹1,375, so the stalls pay back at about 7 orders per stall day.</p></div>
+<div><b>What it means for you</b><p>Families who buy two or three products instead of one jar, and a map of which Gurugram neighbourhoods buy.</p></div>
+</div>
+</header>
+
+<section id="why">
+<h2>The jar brings parents in early. March is when they are ready for more</h2>
+<p>Basil's best-selling product, the insulated food jar, has its weakest repeat rate. The founders put this down to the jar appealing to toddler parents, for whom Basil has little else to sell. The Bento Kids lunchbox (₹1,799) is recommended for ages 5 and up.</p>
+<p>Those same families hit their biggest buying moment every March, before the April school session: a first proper lunchbox, bottle and bag. Offline is only about 10% of Basil's business, through general trade in Delhi NCR and four other cities. Meeting these parents face to face in March turns a one-off jar buyer into a multi-product family.</p>
+</section>
+
+<section id="gets">
+<h2>Beyond the orders, you get answers</h2>
+<ul class="gets">
+<li><b>Which prints and bundles win by age</b>Sold face to face, before the April restock, so the reorder follows real demand.</li>
+<li><b>Which neighbourhoods buy</b>Orders by society give a map for general trade and any future stores.</li>
+<li><b>Whether a name label sells</b>If the free label lifts conversion, personalisation is worth offering online.</li>
+<li><b>A list of future bento buyers</b>Toddler parents on WhatsApp, reminded when their child is ready for school.</li>
+</ul>
+</section>
+
+<section id="plan">
+<h2>Four weekends in March, then one decision</h2>
+<p><b>Where.</b> Large gated societies with clubhouses on Golf Course Road, Sohna Road and Dwarka Expressway, where many families have children starting or moving up a school year.</p>
+<p><b>What sells.</b> A Big School Kit (bento, bottle, bag) as the lead offer, single products alongside. Every order gets a free sheet of name labels, printed on the spot.</p>
+<div class="steps">
+<div><i>Jan 18 to Feb 26</i><span>Sign 8 societies, one Saturday and Sunday each. Print name label sheets and bundle cards.</span></div>
+<div><i>Week before</i><span>A post on each society's resident WhatsApp group and a poster at the clubhouse.</span></div>
+<div><i>Mar 6 to 28, 2027</i><span>Two societies a weekend, 10 am to 7 pm, 16 stall days in all. Mar 20 to 21 is the weekend before Holi, so swap to Mar 27 to 28 if a society asks.</span></div>
+<div><i>Apr 1</i><span>Last delivery date for kits.</span></div>
+<div><i>Apr 30</i><span>Read the results: more cities next March, a back-to-school campaign online, or stop.</span></div>
+</div>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Metric</th><th>Pass mark</th><th>Why it matters</th></tr></thead>
+<tbody>
+<tr><td>Orders per stall day</td><td>10+ by the second weekend</td><td>The stalls pay for themselves</td></tr>
+<tr><td>Kits (3 items) as a share of orders</td><td>40%+</td><td>Parents buy the bundle, not one item</td></tr>
+<tr><td>Toddler parents joining the WhatsApp list</td><td>300+</td><td>Future bento buyers</td></tr>
+<tr><td>Of those, buying within 90 days</td><td>15%+</td><td>The jar family becomes a repeat family</td></tr>
+</tbody></table></div>
+<p class="m" style="margin-top:14px">Pass marks are my proposed targets, to be set against your own data. Stop early if the first weekend averages under 5 orders per stall day.</p>
+</section>
+
+<section id="costs">
+<h2>The pilot costs about ₹1.5 lakh</h2>
+<div class="scroll"><table>
+<thead><tr><th>Item</th><th class="n">Cost</th></tr></thead>
+<tbody>
+<tr><td>Stall fees, 16 stall days at ₹3,000</td><td class="n">₹48,000</td></tr>
+<tr><td>Two promoters, 16 days at ₹1,500 each</td><td class="n">₹48,000</td></tr>
+<tr><td>Stall kit: table, backdrop, standee, display props (reusable)</td><td class="n">₹25,000</td></tr>
+<tr><td>1,000 name label sheets at ₹20</td><td class="n">₹20,000</td></tr>
+<tr><td>Society posters and flyers</td><td class="n">₹7,000</td></tr>
+<tr class="t"><td>Total</td><td class="n">₹1,48,000</td></tr>
+</tbody></table></div>
+<p class="m" style="margin-top:14px">Stall fees vary by society and season, so this is a planning figure.</p>
+</section>
+
+<section id="pnl">
+<h2>The numbers: each order leaves about ₹1,375</h2>
+<p>Assumed average order ₹2,500 (customers buy 1.8 items per order on average, per the founders) and about 55% gross margin. The stalls pay back at about 7 orders per stall day.</p>
+<p style="margin-top:16px"><b>Pilot result after all costs, by orders per stall day:</b></p>
+<div class="bars" role="img" aria-label="Pilot result: 5 orders per stall day loses about 38,000 rupees, 10 makes about 72,000, 15 makes about 1.82 lakh, 20 makes about 2.92 lakh">
+<div class="bar"><span>5 a day</span><div class="tr"><div class="f neg" style="right:50%;width:6%"></div></div><em>&minus;₹38k</em></div>
+<div class="bar"><span>10 a day</span><div class="tr"><div class="f pos" style="left:50%;width:11%"></div></div><em>+₹72k</em></div>
+<div class="bar"><span>15 a day</span><div class="tr"><div class="f pos" style="left:50%;width:28%"></div></div><em>+₹1.82L</em></div>
+<div class="bar"><span>20 a day</span><div class="tr"><div class="f pos" style="left:50%;width:45%"></div></div><em>+₹2.92L</em></div>
+</div>
+<div class="scroll"><table>
+<thead><tr><th>Orders per stall day</th><th class="n">Orders in total</th><th class="n">Result after pilot cost</th></tr></thead>
+<tbody>
+<tr><td>5</td><td class="n">80</td><td class="n">&minus;₹38,000</td></tr>
+<tr><td>10</td><td class="n">160</td><td class="n">+₹72,000</td></tr>
+<tr><td>15</td><td class="n">240</td><td class="n">+₹1,82,000</td></tr>
+<tr><td>20</td><td class="n">320</td><td class="n">+₹2,92,000</td></tr>
+</tbody></table></div>
+<p class="m" style="margin-top:14px">The WhatsApp list is not counted here. Every toddler family that buys later is extra.</p>
+</section>
+
+<section id="assumptions">
+<h2>What is sourced and what is my assumption</h2>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Input</th><th>Value</th><th>Basis</th></tr></thead>
+<tbody>
+<tr><td>Funding and run rate</td><td>₹60 Cr Series A; ₹80 Cr run rate, 5x in a year</td><td><span class="tag s">Sourced</span> Inc42 and YourStory, Dec 2026</td></tr>
+<tr><td>Offline share</td><td>About 10%, general trade in Delhi NCR and four cities</td><td><span class="tag s">Sourced</span> YourStory, Dec 2026</td></tr>
+<tr><td>Jar repeat rate</td><td>Best seller, weakest repeat</td><td><span class="tag s">Sourced</span> founders in YourStory</td></tr>
+<tr><td>Items per order</td><td>1.8</td><td><span class="tag s">Sourced</span> founders in YourStory</td></tr>
+<tr><td>Bento Kids</td><td>₹1,799, ages 5 and up</td><td><span class="tag s">Sourced</span> your site, Dec 2026</td></tr>
+<tr><td>Stall fees</td><td>₹3,000 a day</td><td><span class="tag a">Assumed</span></td></tr>
+<tr><td>Promoters</td><td>₹1,500 a day each</td><td><span class="tag a">Assumed</span></td></tr>
+<tr><td>Average order and margin</td><td>₹2,500 and 55%</td><td><span class="tag a">Assumed</span> your data would replace this</td></tr>
+<tr><td>Orders per stall day</td><td>5 to 20</td><td><span class="tag a">Assumed</span></td></tr>
+</tbody></table></div>
+</section>
+
+<section id="sources">
+<h2>Sources</h2>
+<p class="src"><a href="https://inc42.com/buzz/d2c-lunchbox-brand-basil-raises-%E2%82%B960-cr-to-expand-into-new-categories/">Inc42, Dec 2026</a> &middot; <a href="https://yourstory.com/2026/12/how-basil-grew-to-rs-80-cr-revenue-building-a-kids-brand">YourStory, Dec 2026</a> &middot; <a href="https://yourbasil.com/products/bento-kids-blue-space">Basil Bento Kids</a></p>
+</section>
+
+</div>
+<footer><div class="w">Pranshu Mittal &middot; prepared independently from public information, December 2026</div></footer>
+</body>
+</html>

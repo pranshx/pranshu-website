@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frido physio partner pilot</title>
+<meta name="claude:search" content="A one-page pilot proposal for Frido, a consumer health brand: a physio and rehab clinic partner programme around the Dwarka store, with demo kits, referral codes and a clinic share of sales. Covers the idea, what Frido learns, the eight-week plan and pass marks, costs, unit economics with scenarios, and sourced versus assumed inputs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#16181b,#ececea);--mute:light-dark(#5d6268,#a3a7ab);--line:light-dark(#e6e6e3,#2a2a2a);--soft:light-dark(#f6f5f2,#1b1b1b);--acc:light-dark(#d9480f,#ff7a3d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+.w{max-width:760px;margin:0 auto;padding:0 max(20px,5vw)}
+header{padding:clamp(40px,7vw,88px) 0 8px}
+.by{color:var(--mute);font-size:15px;margin:0 0 28px}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.08;font-weight:700;margin:0 0 20px;letter-spacing:-.01em}
+.lede{font-size:19px;margin:0 0 8px}
+h2{font-size:24px;line-height:1.2;margin:0 0 14px;font-weight:700}
+section{padding:44px 0;border-top:1px solid var(--line)}
+p{margin:0 0 14px}
+.m{color:var(--mute);font-size:15px}
+.big{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:36px 0 8px}
+.big b{display:block;font-size:clamp(30px,5vw,42px);line-height:1;color:var(--acc);font-weight:700;margin-bottom:8px}
+.big span{font-size:15px;color:var(--mute);display:block;line-height:1.4}
+.loop{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:40px 0 0}
+.st{background:var(--soft);border-radius:14px;padding:20px 18px 18px;position:relative}
+.st svg{width:44px;height:44px;margin-bottom:10px;display:block}
+.st b{display:block;font-size:17px;line-height:1.3;margin-bottom:4px}
+.st span{font-size:15px;color:var(--mute);line-height:1.45;display:block}
+.st:not(:last-child)::after{content:"";position:absolute;right:-12px;top:38px;width:10px;height:10px;border-top:2px solid var(--acc);border-right:2px solid var(--acc);transform:rotate(45deg)}
+ul.pre{list-style:none;padding:0;margin:0}
+ul.pre li{padding:14px 0;border-bottom:1px solid var(--line)}
+ul.pre li:last-child{border:0}
+ul.pre b{display:block}
+.so{color:var(--acc);font-weight:600}
+.steps{display:grid;gap:0;margin:8px 0 18px}
+.steps div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.steps div:last-child{border:0}
+.steps i{font-style:normal;font-weight:600;color:var(--acc)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+th,td{text-align:left;padding:10px 10px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:14px}
+td.n,th.n{text-align:right;white-space:nowrap;padding-right:0}
+tr.t td{font-weight:700;border-bottom:0}
+.bars{margin:18px 0 8px}
+.bar{display:grid;grid-template-columns:96px minmax(0,1fr) 84px;gap:12px;align-items:center;padding:7px 0;font-size:15px}
+.bar .tr{height:26px;position:relative}
+.bar .tr::before{content:"";position:absolute;left:50%;top:-4px;bottom:-4px;border-left:1px solid var(--mute);opacity:.5}
+.bar .f{position:absolute;top:0;height:100%;border-radius:4px}
+.neg{background:light-dark(#c9ccd0,#4a4d51)}.pos{background:var(--acc)}
+.bar em{font-style:normal;text-align:right;font-weight:600}
+.tag{font-size:13px;font-weight:600;padding:2px 8px;border-radius:99px;white-space:nowrap}
+.s{background:light-dark(#fde8dd,#3a2217);color:var(--acc)}
+.a{background:var(--soft);color:var(--mute)}
+.src{font-size:14.5px;color:var(--mute)}
+.src a{color:inherit}
+a{color:var(--acc)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:28px 0 0}.three div{border-top:3px solid var(--acc);padding-top:12px}.three b{display:block;font-size:18px;margin-bottom:6px}.three p{font-size:15.5px;margin:0;color:var(--ink)}.gets li{padding:12px 0;border-bottom:1px solid var(--line)}.gets{list-style:none;padding:0;margin:0}.gets li:last-child{border:0}.gets b{display:block}
+footer{padding:28px 0 64px;border-top:1px solid var(--line);font-size:15px;color:var(--mute)}
+@media(max-width:600px){.three{grid-template-columns:1fr}.big{grid-template-columns:1fr;gap:18px}.loop{grid-template-columns:1fr}.st:not(:last-child)::after{right:auto;left:30px;top:auto;bottom:-10px;transform:rotate(135deg)}.steps div{grid-template-columns:1fr;gap:2px}.bar{grid-template-columns:78px minmax(0,1fr) 70px}
+table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<div class="w">
+
+<header>
+<p class="by">A pilot proposal for Frido &middot; Pranshu Mittal &middot; December 2026</p>
+<h1>Your next customers are already sitting in a physio's waiting room.</h1>
+<p class="lede">Sign 30 physio and sports rehab clinics within 6 km of the Dwarka store for eight weeks. Each gets a demo kit, patient cards with a referral code and 10% of referred sales. Patients get a free foot check at the store and 10% off.</p>
+<p class="lede">With 70 to 100 stores planned by FY28, this is a playbook to copy around every new store from day one.</p>
+<div class="loop" aria-label="How a clinic referral becomes a store sale">
+<div class="st"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="19" fill="none" stroke="currentColor" stroke-width="2"/><text x="22" y="29" text-anchor="middle" font-size="20" font-weight="700" fill="#d9480f" font-family="Hanken Grotesk,system-ui,sans-serif">1</text></svg><b>Pain goes to the physio</b><span>Foot and back complaints usually start at a clinic, not a shop.</span></div>
+<div class="st"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="19" fill="none" stroke="currentColor" stroke-width="2"/><text x="22" y="29" text-anchor="middle" font-size="20" font-weight="700" fill="#d9480f" font-family="Hanken Grotesk,system-ui,sans-serif">2</text></svg><b>A card and a code</b><span>The physio hands over a card for a free foot check and 10% off.</span></div>
+<div class="st"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="19" fill="none" stroke="currentColor" stroke-width="2"/><text x="22" y="29" text-anchor="middle" font-size="20" font-weight="700" fill="#d9480f" font-family="Hanken Grotesk,system-ui,sans-serif">3</text></svg><b>Buy at the store</b><span>The patient buys in Dwarka or online, and the clinic earns 10%.</span></div>
+</div>
+
+<div class="three">
+<div><b>How it launches</b><p>About 60 clinics listed in Dwarka and West Delhi, 30 signed, demo kits placed, two evening sessions by the store podiatrist. Jan 11 to Mar 7, 2027.</p></div>
+<div><b>How it pays</b><p>About ₹1.85 lakh fixed. Each referred order leaves about ₹1,000, so it pays back at about 185 orders, under one buyer per clinic a week.</p></div>
+<div><b>What it means for you</b><p>Footfall from people already told they need the product, and a referral map that shows where the next NCR store should go.</p></div>
+</div>
+</header>
+
+<section id="why">
+<h2>The people patients trust sit a few kilometres from every store</h2>
+<p>Frido plans to grow to 70 to 100 stores by FY28. In June 2026 it had 15, with one in Delhi NCR (Vegas Mall, Dwarka). Its products, from insoles and orthotics to back supports and seat cushions, solve the pain people usually take to a physio or podiatrist first.</p>
+<p>Those clinics see Frido's exact customer every day and today have no reason to send anyone to a store. A partner programme plugs each store into the people patients already trust, and shows where referrals cluster, which helps choose the next store sites.</p>
+</section>
+
+<section id="gets">
+<h2>Beyond the footfall, you get answers</h2>
+<ul class="gets">
+<li><b>Which complaints get referred</b>And which products physios trust enough to recommend.</li>
+<li><b>Whether referred customers spend more</b>Referred and walk-in baskets compared, at the same store.</li>
+<li><b>Where the next NCR store goes</b>A referral map of West Delhi, clinic by clinic.</li>
+<li><b>A playbook for every new store</b>Clinic list, kit, cards and payout flow, ready before the shutters open.</li>
+</ul>
+</section>
+
+<section id="plan">
+<h2>Eight weeks around one store, then one decision</h2>
+<p><b>Who.</b> Physio, sports rehab and podiatry clinics within 6 km of Vegas Mall, Dwarka. Clinics with steady footfall and an owner who sees patients.</p>
+<p><b>The offer.</b> For the clinic: a demo kit (one insole, one posture corrector, one seat cushion with a counter card), patient cards with its own code, and 10% of referred sales paid monthly. For the patient: a free foot check at the store and 10% off, in store or online.</p>
+<div class="steps">
+<div><i>Jan 4 to 10, 2027</i><span>List about 60 clinics in Dwarka and West Delhi, visit them, sign 30. Print cards and codes.</span></div>
+<div><i>Week 1</i><span>Demo kits placed with a counter card.</span></div>
+<div><i>Jan 11 to Mar 7</i><span>A field associate visits each clinic every two weeks. The store podiatrist runs two evening sessions for physios on which product fits which complaint.</span></div>
+<div><i>Weekly</i><span>Each clinic gets a WhatsApp update on referrals and earnings, which keeps them sending.</span></div>
+<div><i>Mar 7</i><span>Scale to all NCR clinics, change the offer, or stop.</span></div>
+</div>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Metric</th><th>Pass mark</th><th>Why it matters</th></tr></thead>
+<tbody>
+<tr><td>Clinics sending at least one buyer by week 4</td><td>20 of 30</td><td>The offer works for clinics</td></tr>
+<tr><td>Buyers per clinic per week by week 8</td><td>1+</td><td>The programme pays back</td></tr>
+<tr><td>Referred walk-ins who buy</td><td>40%+</td><td>Referrals arrive ready to buy</td></tr>
+<tr><td>Referred buyers who buy again within 6 months</td><td>25%+</td><td>They become loyal customers</td></tr>
+</tbody></table></div>
+<p class="m" style="margin-top:14px">Pass marks are my proposed targets, to be set against your own data. Stop early if fewer than 10 clinics have sent a buyer by week 4.</p>
+</section>
+
+<section id="costs">
+<h2>The pilot costs about ₹1.85 lakh</h2>
+<div class="scroll"><table>
+<thead><tr><th>Item</th><th class="n">Cost</th></tr></thead>
+<tbody>
+<tr><td>30 demo kits at ₹2,500 (product at cost plus stand)</td><td class="n">₹75,000</td></tr>
+<tr><td>Patient cards and clinic posters</td><td class="n">₹10,000</td></tr>
+<tr><td>Field associate, two months</td><td class="n">₹70,000</td></tr>
+<tr><td>Two evening sessions for physios</td><td class="n">₹30,000</td></tr>
+<tr class="t"><td>Total</td><td class="n">₹1,85,000</td></tr>
+</tbody></table></div>
+<p class="m" style="margin-top:14px">The 10% clinic share and 10% patient discount come out of each order, not the fixed cost.</p>
+</section>
+
+<section id="pnl">
+<h2>The numbers: each referred order leaves about ₹1,000</h2>
+<p>Assumed average order ₹2,500. After the 10% patient discount, GST, product cost and the 10% clinic share, each referred order leaves about ₹1,000. The programme pays back at about 185 referred orders, a little under one buyer per clinic per week.</p>
+<p style="margin-top:16px"><b>Pilot result after fixed costs, by buyers per clinic per week:</b></p>
+<div class="bars" role="img" aria-label="Pilot result: half a buyer per clinic a week loses about 65,000 rupees, one makes about 55,000, two make about 2.95 lakh">
+<div class="bar"><span>0.5 a week</span><div class="tr"><div class="f neg" style="right:50%;width:10%"></div></div><em>&minus;₹65k</em></div>
+<div class="bar"><span>1 a week</span><div class="tr"><div class="f pos" style="left:50%;width:8%"></div></div><em>+₹55k</em></div>
+<div class="bar"><span>2 a week</span><div class="tr"><div class="f pos" style="left:50%;width:45%"></div></div><em>+₹2.95L</em></div>
+</div>
+<div class="scroll"><table>
+<thead><tr><th>Buyers per clinic per week</th><th class="n">Orders in 8 weeks</th><th class="n">Result after pilot cost</th></tr></thead>
+<tbody>
+<tr><td>0.5</td><td class="n">120</td><td class="n">&minus;₹65,000</td></tr>
+<tr><td>1</td><td class="n">240</td><td class="n">+₹55,000</td></tr>
+<tr><td>2</td><td class="n">480</td><td class="n">+₹2,95,000</td></tr>
+</tbody></table></div>
+<p class="m" style="margin-top:14px">Repeat orders from referred customers are not counted here, and the demo kits stay with clinics after the pilot.</p>
+</section>
+
+<section id="assumptions">
+<h2>What is sourced and what is my assumption</h2>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Input</th><th>Value</th><th>Basis</th></tr></thead>
+<tbody>
+<tr><td>Funding and run rate</td><td>₹250 Cr; ₹600 Cr run rate</td><td><span class="tag s">Sourced</span> MediaNews4U, Dec 2026</td></tr>
+<tr><td>Stores</td><td>15 in June 2026, one in Delhi NCR at Vegas Mall, Dwarka</td><td><span class="tag s">Sourced</span> Franchise India, Jun 2026</td></tr>
+<tr><td>Store target</td><td>70 to 100 by FY28</td><td><span class="tag s">Sourced</span> funding coverage</td></tr>
+<tr><td>Product range</td><td>Insoles, orthotics, back supports, cushions</td><td><span class="tag s">Sourced</span> your site</td></tr>
+<tr><td>Demo kit cost</td><td>₹2,500 each</td><td><span class="tag a">Assumed</span></td></tr>
+<tr><td>Field associate</td><td>₹35,000 a month</td><td><span class="tag a">Assumed</span></td></tr>
+<tr><td>Average order</td><td>₹2,500</td><td><span class="tag a">Assumed</span> your data would replace this</td></tr>
+<tr><td>Left per referred order</td><td>About ₹1,000</td><td><span class="tag a">Assumed</span></td></tr>
+<tr><td>Buyers per clinic per week</td><td>0.5 to 2</td><td><span class="tag a">Assumed</span></td></tr>
+</tbody></table></div>
+</section>
+
+<section id="sources">
+<h2>Sources</h2>
+<p class="src"><a href="https://www.medianews4u.com/frido-raises-rs-250-crore-from-claypond-capital-orbimed-as-revenue-run-rate-hits-rs-600-crore/">MediaNews4U, Dec 2026</a> &middot; <a href="https://www.franchiseindia.com/insights/en/news/frido-expands-nationwide-with-15-experiential-retail-outlets.59100">Franchise India, Jun 2026</a></p>
+</section>
+
+</div>
+<footer><div class="w">Pranshu Mittal &middot; prepared independently from public information, December 2026</div></footer>
+</body>
+</html>

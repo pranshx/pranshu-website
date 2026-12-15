@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Secret Alchemist scent bar pilot</title>
+<meta name="claude:search" content="A one-page pilot proposal for Secret Alchemist, a clean perfume brand: a reusable scent bar kiosk across four Delhi NCR venue types over four weekends, with a scent quiz and discovery set credit-back, to pick retail formats with real sales. Covers the idea, what the brand learns, the plan and pass marks, costs, unit economics with scenarios, and sourced versus assumed inputs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#16181b,#ececea);--mute:light-dark(#5d6268,#a3a7ab);--line:light-dark(#e6e6e3,#2a2a2a);--soft:light-dark(#f6f5f2,#1b1b1b);--acc:light-dark(#d9480f,#ff7a3d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+.w{max-width:760px;margin:0 auto;padding:0 max(20px,5vw)}
+header{padding:clamp(40px,7vw,88px) 0 8px}
+.by{color:var(--mute);font-size:15px;margin:0 0 28px}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.08;font-weight:700;margin:0 0 20px;letter-spacing:-.01em}
+.lede{font-size:19px;margin:0 0 8px}
+h2{font-size:24px;line-height:1.2;margin:0 0 14px;font-weight:700}
+section{padding:44px 0;border-top:1px solid var(--line)}
+p{margin:0 0 14px}
+.m{color:var(--mute);font-size:15px}
+.big{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:36px 0 8px}
+.big b{display:block;font-size:clamp(30px,5vw,42px);line-height:1;color:var(--acc);font-weight:700;margin-bottom:8px}
+.big span{font-size:15px;color:var(--mute);display:block;line-height:1.4}
+.loop{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:40px 0 0}
+.st{background:var(--soft);border-radius:14px;padding:20px 18px 18px;position:relative}
+.st svg{width:44px;height:44px;margin-bottom:10px;display:block}
+.st b{display:block;font-size:17px;line-height:1.3;margin-bottom:4px}
+.st span{font-size:15px;color:var(--mute);line-height:1.45;display:block}
+.st:not(:last-child)::after{content:"";position:absolute;right:-12px;top:38px;width:10px;height:10px;border-top:2px solid var(--acc);border-right:2px solid var(--acc);transform:rotate(45deg)}
+ul.pre{list-style:none;padding:0;margin:0}
+ul.pre li{padding:14px 0;border-bottom:1px solid var(--line)}
+ul.pre li:last-child{border:0}
+ul.pre b{display:block}
+.so{color:var(--acc);font-weight:600}
+.steps{display:grid;gap:0;margin:8px 0 18px}
+.steps div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.steps div:last-child{border:0}
+.steps i{font-style:normal;font-weight:600;color:var(--acc)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+th,td{text-align:left;padding:10px 10px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:14px}
+td.n,th.n{text-align:right;white-space:nowrap;padding-right:0}
+tr.t td{font-weight:700;border-bottom:0}
+.bars{margin:18px 0 8px}
+.bar{display:grid;grid-template-columns:96px minmax(0,1fr) 84px;gap:12px;align-items:center;padding:7px 0;font-size:15px}
+.bar .tr{height:26px;position:relative}
+.bar .tr::before{content:"";position:absolute;left:50%;top:-4px;bottom:-4px;border-left:1px solid var(--mute);opacity:.5}
+.bar .f{position:absolute;top:0;height:100%;border-radius:4px}
+.neg{background:light-dark(#c9ccd0,#4a4d51)}.pos{background:var(--acc)}
+.bar em{font-style:normal;text-align:right;font-weight:600}
+.tag{font-size:13px;font-weight:600;padding:2px 8px;border-radius:99px;white-space:nowrap}
+.s{background:light-dark(#fde8dd,#3a2217);color:var(--acc)}
+.a{background:var(--soft);color:var(--mute)}
+.src{font-size:14.5px;color:var(--mute)}
+.src a{color:inherit}
+a{color:var(--acc)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:28px 0 0}.three div{border-top:3px solid var(--acc);padding-top:12px}.three b{display:block;font-size:18px;margin-bottom:6px}.three p{font-size:15.5px;margin:0;color:var(--ink)}.gets li{padding:12px 0;border-bottom:1px solid var(--line)}.gets{list-style:none;padding:0;margin:0}.gets li:last-child{border:0}.gets b{display:block}
+footer{padding:28px 0 64px;border-top:1px solid var(--line);font-size:15px;color:var(--mute)}
+@media(max-width:600px){.three{grid-template-columns:1fr}.big{grid-template-columns:1fr;gap:18px}.loop{grid-template-columns:1fr}.st:not(:last-child)::after{right:auto;left:30px;top:auto;bottom:-10px;transform:rotate(135deg)}.steps div{grid-template-columns:1fr;gap:2px}.bar{grid-template-columns:78px minmax(0,1fr) 70px}
+table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<div class="w">
+
+<header>
+<p class="by">A pilot proposal for Secret Alchemist &middot; Pranshu Mittal &middot; December 2026</p>
+<h1>Let shoppers smell it first. Then pick where the stores go.</h1>
+<p class="lede">Take one reusable scent bar kiosk across four Delhi NCR venue types over four February weekends: two malls, a weekend market and a campus. A one-minute scent quiz, three blotters, then a full bottle or the discovery set.</p>
+<p class="lede">Before signing leases or shelf deals, the open question is which venues and formats will actually sell. This answers it with real sales.</p>
+<div class="loop" aria-label="How the scent bar turns a blotter into a full bottle">
+<div class="st"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="19" fill="none" stroke="currentColor" stroke-width="2"/><text x="22" y="29" text-anchor="middle" font-size="20" font-weight="700" fill="#d9480f" font-family="Hanken Grotesk,system-ui,sans-serif">1</text></svg><b>Take the quiz</b><span>A one-minute scent quiz on a tablet picks three to try.</span></div>
+<div class="st"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="19" fill="none" stroke="currentColor" stroke-width="2"/><text x="22" y="29" text-anchor="middle" font-size="20" font-weight="700" fill="#d9480f" font-family="Hanken Grotesk,system-ui,sans-serif">2</text></svg><b>Smell and read</b><span>Three blotters, and the full ingredient list on the card.</span></div>
+<div class="st"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="19" fill="none" stroke="currentColor" stroke-width="2"/><text x="22" y="29" text-anchor="middle" font-size="20" font-weight="700" fill="#d9480f" font-family="Hanken Grotesk,system-ui,sans-serif">3</text></svg><b>Buy, then upgrade</b><span>A full bottle now, or the discovery set with its price back as credit online.</span></div>
+</div>
+
+<div class="three">
+<div><b>How it launches</b><p>One kiosk, four venue types, Feb 5 to 28, 2027, including Valentine's weekend. Two trained staff.</p></div>
+<div><b>How it pays</b><p>About ₹2.88 lakh all in. Each order leaves about ₹850, so it pays back at about 28 orders a day.</p></div>
+<div><b>What it means for you</b><p>Which venue type sells per rupee of rent, and which scents win, before the first lease is signed.</p></div>
+</div>
+</header>
+
+<section id="why">
+<h2>Fragrance is bought by smell, and retail is next</h2>
+<p>More than half of Secret Alchemist's sales come from its own website, and retail across more Indian cities is next. Online, the brand handles smell with a ₹999 discovery set of three 10 ml bottles.</p>
+<p>A moving scent bar answers the retail question with real sales. It also proves the clean claim where it is easiest to prove: at a counter, where someone smells Madurai Jasmine and reads the full ingredient list in the same minute.</p>
+</section>
+
+<section id="gets">
+<h2>Beyond the sales, you get answers</h2>
+<ul class="gets">
+<li><b>Which venue type sells per rupee of rent</b>Malls, a weekend market and a campus, side by side with the same kiosk.</li>
+<li><b>Which scents win by audience</b>Quiz results and orders by venue, before choosing what to stock in stores.</li>
+<li><b>Whether the clean claim lands in person</b>And which words staff should use to explain it.</li>
+<li><b>Whether credit-back works</b>How many discovery set buyers come back for a full bottle.</li>
+</ul>
+</section>
+
+<section id="plan">
+<h2>Four weekends in February, then one decision</h2>
+<p><b>Where.</b> Two malls with strong weekend footfall, one weekend market and one college or corporate campus, all in Delhi NCR.</p>
+<p><b>What it sells.</b> Full bottles and the ₹999 discovery set. Discovery set buyers get its price back as credit toward a full bottle online within 30 days.</p>
+<div class="steps">
+<div><i>January 2027</i><span>Build the kiosk, book venues, train two staff on the range and the clean claim.</span></div>
+<div><i>Feb 5 to 7</i><span>Mall one.</span></div>
+<div><i>Feb 12 to 14</i><span>Mall two, over Valentine's weekend.</span></div>
+<div><i>Feb 19 to 21</i><span>Weekend market.</span></div>
+<div><i>Feb 26 to 28</i><span>College or corporate campus.</span></div>
+<div><i>Daily</i><span>Log blotters given, quiz results, orders by product and venue.</span></div>
+<div><i>Mar 31</i><span>Count credit redemptions, then pick a retail format (kiosk, shop-in-shop or standalone) and first venues, or stop.</span></div>
+</div>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Metric</th><th>Pass mark</th><th>Why it matters</th></tr></thead>
+<tbody>
+<tr><td>Orders per day at the best venue type</td><td>30+</td><td>That format can pay its own rent</td></tr>
+<tr><td>Blotter to purchase</td><td>15%+</td><td>Smell converts in person</td></tr>
+<tr><td>Discovery set buyers redeeming credit within 30 days</td><td>30%+</td><td>Trial turns into full bottles</td></tr>
+<tr><td>Quiz completions shared to WhatsApp or email</td><td>500+</td><td>A list to sell to online</td></tr>
+</tbody></table></div>
+<p class="m" style="margin-top:14px">Pass marks are my proposed targets, to be set against your own data. If no venue type passes 20 orders a day by the third weekend, skip the campus and review the format.</p>
+</section>
+
+<section id="costs">
+<h2>The pilot costs about ₹2.9 lakh</h2>
+<div class="scroll"><table>
+<thead><tr><th>Item</th><th class="n">Cost</th></tr></thead>
+<tbody>
+<tr><td>Mall kiosk rent, 6 days at ₹20,000</td><td class="n">₹1,20,000</td></tr>
+<tr><td>Weekend market, 3 days at ₹10,000</td><td class="n">₹30,000</td></tr>
+<tr><td>Campus, 3 days at ₹5,000</td><td class="n">₹15,000</td></tr>
+<tr><td>Kiosk build (reusable)</td><td class="n">₹60,000</td></tr>
+<tr><td>Two staff, 12 days at ₹1,800 each</td><td class="n">₹43,200</td></tr>
+<tr><td>Testers and blotters</td><td class="n">₹20,000</td></tr>
+<tr class="t"><td>Total</td><td class="n">₹2,88,200</td></tr>
+</tbody></table></div>
+<p class="m" style="margin-top:14px">The kiosk is reusable, so a second city costs about ₹60,000 less.</p>
+</section>
+
+<section id="pnl">
+<h2>The numbers: each order leaves about ₹850</h2>
+<p>Assumed average order ₹1,300 (a mix of the ₹999 discovery set and full bottles) and about 65% margin. The pilot pays back at about 28 orders a day. Even below that, the main return is knowing where to open first.</p>
+<p style="margin-top:16px"><b>Pilot result after all costs, by orders a day:</b></p>
+<div class="bars" role="img" aria-label="Pilot result: 15 orders a day loses about 1.35 lakh rupees, 25 loses about 33,000, 35 makes about 69,000, 50 makes about 2.22 lakh">
+<div class="bar"><span>15 a day</span><div class="tr"><div class="f neg" style="right:50%;width:27%"></div></div><em>&minus;₹1.35L</em></div>
+<div class="bar"><span>25 a day</span><div class="tr"><div class="f neg" style="right:50%;width:7%"></div></div><em>&minus;₹33k</em></div>
+<div class="bar"><span>35 a day</span><div class="tr"><div class="f pos" style="left:50%;width:14%"></div></div><em>+₹69k</em></div>
+<div class="bar"><span>50 a day</span><div class="tr"><div class="f pos" style="left:50%;width:45%"></div></div><em>+₹2.22L</em></div>
+</div>
+<div class="scroll"><table>
+<thead><tr><th>Orders per day</th><th class="n">Orders in 12 days</th><th class="n">Result after pilot cost</th></tr></thead>
+<tbody>
+<tr><td>15</td><td class="n">180</td><td class="n">&minus;₹1,35,200</td></tr>
+<tr><td>25</td><td class="n">300</td><td class="n">&minus;₹33,200</td></tr>
+<tr><td>35</td><td class="n">420</td><td class="n">+₹68,800</td></tr>
+<tr><td>50</td><td class="n">600</td><td class="n">+₹2,21,800</td></tr>
+</tbody></table></div>
+<p class="m" style="margin-top:14px">Full bottles bought later with discovery set credit are not counted here.</p>
+</section>
+
+<section id="assumptions">
+<h2>What is sourced and what is my assumption</h2>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Input</th><th>Value</th><th>Basis</th></tr></thead>
+<tbody>
+<tr><td>Funding</td><td>$6M from Unilever Ventures and DSG Consumer Partners</td><td><span class="tag s">Sourced</span> Inc42 and YourStory, Dec 2026</td></tr>
+<tr><td>Website share of sales</td><td>More than half</td><td><span class="tag s">Sourced</span> funding coverage</td></tr>
+<tr><td>Discovery set</td><td>₹999 for three 10 ml bottles</td><td><span class="tag s">Sourced</span> your site, Dec 2026</td></tr>
+<tr><td>Fragrance in online beauty</td><td>About 6%, growing 30 to 35% a year</td><td><span class="tag s">Sourced</span> Redseer, via funding coverage</td></tr>
+<tr><td>Kiosk rents</td><td>₹20,000 a mall day, ₹10,000 market, ₹5,000 campus</td><td><span class="tag a">Assumed</span></td></tr>
+<tr><td>Staff</td><td>₹1,800 a day each</td><td><span class="tag a">Assumed</span></td></tr>
+<tr><td>Average order and margin</td><td>₹1,300 and 65%</td><td><span class="tag a">Assumed</span> your data would replace this</td></tr>
+<tr><td>Orders per day</td><td>15 to 50</td><td><span class="tag a">Assumed</span></td></tr>
+</tbody></table></div>
+</section>
+
+<section id="sources">
+<h2>Sources</h2>
+<p class="src"><a href="https://inc42.com/buzz/d2c-perfume-brand-secret-alchemist-raises-6-mn-to-expand-distribution/">Inc42, Dec 2026</a> &middot; <a href="https://yourstory.com/2026/12/perfume-brand-secret-alchemist-raises-6-million-funding">YourStory, Dec 2026</a> &middot; <a href="https://secretalchemist.com/products/the-alchemy-discovery-set-clean-perfumes">Secret Alchemist discovery set</a></p>
+</section>
+
+</div>
+<footer><div class="w">Pranshu Mittal &middot; prepared independently from public information, December 2026</div></footer>
+</body>
+</html>
