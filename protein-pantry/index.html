@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Protein Pantry lunch pilot</title>
+<meta name="claude:search" content="A one-page pilot proposal for a high-protein frozen food brand: serve the products as a weekday lunch bowl at an office food court, then convert lunch buyers into frozen-pack customers. It explains the idea first, then what the business learns, a small launch campaign with costs, the three-week plan and success metrics, and ends with counter break-even and customer lifetime value. Clean white memo layout with one orange accent, a three-step loop graphic and simple bar rows.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#16181b,#ececea);--mute:light-dark(#5d6268,#a3a7ab);--line:light-dark(#e6e6e3,#2a2a2a);--soft:light-dark(#f6f5f2,#1b1b1b);--acc:light-dark(#d9480f,#ff7a3d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+.w{max-width:760px;margin:0 auto;padding:0 max(20px,5vw)}
+header{padding:clamp(40px,7vw,88px) 0 8px}
+.by{color:var(--mute);font-size:15px;margin:0 0 28px}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.08;font-weight:700;margin:0 0 20px;letter-spacing:-.01em}
+.lede{font-size:19px;margin:0 0 8px}
+h2{font-size:24px;line-height:1.2;margin:0 0 14px;font-weight:700}
+section{padding:44px 0;border-top:1px solid var(--line)}
+p{margin:0 0 14px}
+.m{color:var(--mute);font-size:15px}
+.big{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:36px 0 8px}
+.big b{display:block;font-size:clamp(30px,5vw,42px);line-height:1;color:var(--acc);font-weight:700;margin-bottom:8px}
+.big span{font-size:15px;color:var(--mute);display:block;line-height:1.4}
+.loop{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:40px 0 0}
+.st{background:var(--soft);border-radius:14px;padding:20px 18px 18px;position:relative}
+.st svg{width:44px;height:44px;margin-bottom:10px;display:block}
+.st b{display:block;font-size:17px;line-height:1.3;margin-bottom:4px}
+.st span{font-size:15px;color:var(--mute);line-height:1.45;display:block}
+.st:not(:last-child)::after{content:"";position:absolute;right:-12px;top:38px;width:10px;height:10px;border-top:2px solid var(--acc);border-right:2px solid var(--acc);transform:rotate(45deg)}
+ul.pre{list-style:none;padding:0;margin:0}
+ul.pre li{padding:14px 0;border-bottom:1px solid var(--line)}
+ul.pre li:last-child{border:0}
+ul.pre b{display:block}
+.so{color:var(--acc);font-weight:600}
+.steps{display:grid;gap:0;margin:8px 0 18px}
+.steps div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.steps div:last-child{border:0}
+.steps i{font-style:normal;font-weight:600;color:var(--acc)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+th,td{text-align:left;padding:10px 10px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:14px}
+td.n,th.n{text-align:right;white-space:nowrap;padding-right:0}
+tr.t td{font-weight:700;border-bottom:0}
+.bars{margin:18px 0 8px}
+.bar{display:grid;grid-template-columns:96px minmax(0,1fr) 84px;gap:12px;align-items:center;padding:7px 0;font-size:15px}
+.bar .tr{height:26px;position:relative}
+.bar .tr::before{content:"";position:absolute;left:50%;top:-4px;bottom:-4px;border-left:1px solid var(--mute);opacity:.5}
+.bar .f{position:absolute;top:0;height:100%;border-radius:4px}
+.neg{background:light-dark(#c9ccd0,#4a4d51)}.pos{background:var(--acc)}
+.bar em{font-style:normal;text-align:right;font-weight:600}
+.tag{font-size:13px;font-weight:600;padding:2px 8px;border-radius:99px;white-space:nowrap}
+.s{background:light-dark(#fde8dd,#3a2217);color:var(--acc)}
+.a{background:var(--soft);color:var(--mute)}
+.src{font-size:14.5px;color:var(--mute)}
+.src a{color:inherit}
+a{color:var(--acc)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:28px 0 0}.three div{border-top:3px solid var(--acc);padding-top:12px}.three b{display:block;font-size:18px;margin-bottom:6px}.three p{font-size:15.5px;margin:0;color:var(--ink)}.gets li{padding:12px 0;border-bottom:1px solid var(--line)}.gets{list-style:none;padding:0;margin:0}.gets li:last-child{border:0}.gets b{display:block}
+footer{padding:28px 0 64px;border-top:1px solid var(--line);font-size:15px;color:var(--mute)}
+@media(max-width:600px){.three{grid-template-columns:1fr}.big{grid-template-columns:1fr;gap:18px}.loop{grid-template-columns:1fr}.st:not(:last-child)::after{right:auto;left:30px;top:auto;bottom:-10px;transform:rotate(135deg)}.steps div{grid-template-columns:1fr;gap:2px}.bar{grid-template-columns:78px minmax(0,1fr) 70px}
+table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<div class="w">
+
+<header>
+<p class="by">A pilot proposal for Protein Pantry &middot; Pranshu Mittal &middot; December 2026</p>
+<h1>Let people eat it as lunch first. Then sell them the pack for home.</h1>
+<p class="lede">Run a lunch counter in one Gurugram tech park for three weeks. Serve three hot protein bowls made from your existing packs, at ₹199 each. Every bowl has a QR code, and a small freezer at the counter sells the packs.</p>
+<p class="lede">You've said "We are not a snack." This is the quickest way to prove it to a stranger.</p>
+
+<div class="loop" aria-label="How the pilot turns lunch buyers into frozen-pack customers">
+<div class="st"><svg viewBox="0 0 44 44" aria-hidden="true"><ellipse cx="22" cy="27" rx="18" ry="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 26c0 10 8 15 18 15s18-5 18-15" fill="none" stroke="currentColor" stroke-width="2"/><rect x="11" y="18" width="13" height="5" rx="2.5" fill="#d9480f" transform="rotate(-12 17 20)"/><rect x="20" y="17" width="13" height="5" rx="2.5" fill="#d9480f" transform="rotate(10 26 19)"/></svg><b>Eat it at 1 pm</b><span>A hot ₹199 protein bowl at the office food court.</span></div>
+<div class="st"><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="6" y="6" width="32" height="32" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><rect x="11" y="11" width="8" height="8" fill="currentColor"/><rect x="25" y="11" width="8" height="8" fill="currentColor"/><rect x="11" y="25" width="8" height="8" fill="currentColor"/><rect x="25" y="25" width="4" height="4" fill="#d9480f"/><rect x="30" y="30" width="3" height="3" fill="#d9480f"/></svg><b>Scan or grab a pack</b><span>QR on every lid, and packs in a small freezer at the counter.</span></div>
+<div class="st"><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="9" y="4" width="26" height="36" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 16h26" stroke="currentColor" stroke-width="2"/><path d="M15 9v3M15 21v8" stroke="#d9480f" stroke-width="2.5" stroke-linecap="round"/></svg><b>Cook it at home</b><span>Reorder on Blinkit or the site, as dinner, not a snack.</span></div>
+</div>
+
+<div class="three">
+<div><b>How it launches</b><p>One paid food court, a vendor slot, three bowls, weekday lunch for three weeks. Posters, a free tasting day and three local creators open it.</p></div>
+<div><b>How it pays</b><p>No fixed rent: the operator takes 15% of sales. Each bowl leaves about ₹82, so the counter covers itself at about 45 bowls a day.</p></div>
+<div><b>What it means for you</b><p>New frozen-pack customers for at most ₹430 each, and three weeks of face-to-face data on what people like and don't.</p></div>
+</div>
+</header>
+
+<section id="gets">
+<h2>Beyond the habit and the customers, you get answers</h2>
+<ul class="gets">
+<li><b>What people like</b>Which of the three bowls sells and gets bought again tells you which SKU to push on Blinkit, and which to rethink.</li>
+<li><b>What they don't like</b>A one-tap rating on the QR page asks what to change: spice, texture, portion or price. Staff note the comments too.</li>
+<li><b>What they'll pay</b>The rating also asks whether ₹199 feels fair, so you learn about price without discounting.</li>
+<li><b>A chance to explain it</b>Staff can say it in person: 19g protein per 100g, baked not fried, two minutes in a microwave. The doubts people raise become your pack copy and ad lines.</li>
+<li><b>Real content</b>Photos and short videos of office workers eating it, for your ads and Blinkit listing.</li>
+</ul>
+</section>
+
+<section id="campaign">
+<h2>A small launch campaign, about ₹30,000</h2>
+<div class="steps">
+<div><i>Week before</i><span>Four standees at the food court and lift lobbies: "Lunch with up to 28g protein. Starts Monday."</span></div>
+<div><i>Day 1</i><span>Free tasting cups from 12 to 2 pm, with a first-order code for the frozen pack.</span></div>
+<div><i>Week 1</i><span>Three Gurugram food or office-life creators film a reel at the counter. Each gets their own code, so their orders can be counted.</span></div>
+</div>
+<div class="scroll"><table>
+<thead><tr><th>Item</th><th class="n">Cost</th></tr></thead>
+<tbody>
+<tr><td>4 roll-up standees, about ₹1,980 each</td><td class="n">₹8,000</td></tr>
+<tr><td>Table tents and QR stickers</td><td class="n">₹2,000</td></tr>
+<tr><td>About 250 tasting cups</td><td class="n">₹5,000</td></tr>
+<tr><td>3 creators with 10k to 50k followers, part paid, part free bowls and packs</td><td class="n">₹15,000</td></tr>
+<tr class="t"><td>Total</td><td class="n">₹30,000</td></tr>
+</tbody></table></div>
+<p class="m" style="margin-top:14px">Creator rates vary widely. One 2026 guide puts a micro creator's reel at ₹2,500 to ₹8,000, another puts a 50k food creator at ₹15,000 to ₹35,000, and many accept product instead. Paid park media costs far more: lift branding at one Gurugram park lists at ₹60,500 a lift a month.</p>
+</section>
+
+<section id="precedents">
+<h2>Others built the habit by serving it first</h2>
+<ul class="pre">
+<li><b>Wow! Momo</b>Its packaged foods business passed ₹100 crore a year in April 2026. The CEO calls the restaurants "the launchpad."</li>
+<li><b>McCain</b>It supplied McDonald's India with fries for years before pushing into home freezers. Its India team says over 40% of frozen food choices are made at the point of sale, which is why the counter sells packs too.</li>
+<li><b>Epigamia</b>The founders' Hokey Pokey parlours were busy on weekends and empty on weekdays. Epigamia then won by owning one moment. An office counter owns weekday lunch.</li>
+</ul>
+</section>
+
+<section id="plan">
+<h2>The pilot runs three weeks, then one decision</h2>
+<p><b>Where.</b> A tech park with a paid food court, not a subsidised in-house cafeteria. HungerBox puts the average cafeteria meal at about ₹72, which would undercut a ₹199 bowl.</p>
+<p><b>Menu.</b> Tandoori chaap, Korean BBQ chaap and falafel bowls, each with 150g of your product (about 20g to 28g protein) over grains and salad. The packs only need reheating, so two staff, a microwave and an air fryer are enough.</p>
+<div class="steps">
+<div><i>Week 0</i><span>Sign the vendor slot, print QR lids, stock the freezer, put up standees.</span></div>
+<div><i>Weeks 1 to 3</i><span>Weekday lunch, 12 to 3 pm. Log bowls, repeat buyers, ratings, scans and pack sales daily.</span></div>
+<div><i>Day 30 after</i><span>Count frozen orders from lunch buyers. Then: a second park, a changed bowl, or stop.</span></div>
+</div>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Metric</th><th>Pass mark</th><th>Why it matters</th></tr></thead>
+<tbody>
+<tr><td>Bowls a day</td><td>45+ by week 2</td><td>The counter covers its own cost</td></tr>
+<tr><td>Repeat lunch buyers</td><td>30%+ eat twice</td><td>It works as a meal, not a novelty</td></tr>
+<tr><td>Frozen orders in 30 days</td><td>1 in 5 lunch buyers</td><td>The home habit, the real goal</td></tr>
+<tr><td>Second frozen order</td><td>40%+ within 60 days</td><td>Separates trial from habit</td></tr>
+</tbody></table></div>
+<p class="m" style="margin-top:14px">Pass marks are my proposed targets, to be set against your own repeat data. Stop early if bowls stay under 30 a day by week 2.</p>
+</section>
+
+<section id="pnl">
+<h2>The numbers: each bowl leaves about ₹82</h2>
+<div class="scroll"><table>
+<thead><tr><th>Per bowl in the pilot</th><th class="n">₹</th></tr></thead>
+<tbody>
+<tr><td>Menu price</td><td class="n">199</td></tr>
+<tr><td>Less 5% GST</td><td class="n">&minus;9</td></tr>
+<tr><td>Food and packaging, at factory cost</td><td class="n">&minus;75</td></tr>
+<tr><td>Operator's 15% share, in place of rent, and 2% payments</td><td class="n">&minus;33</td></tr>
+<tr class="t"><td>Left per bowl</td><td class="n">82</td></tr>
+</tbody></table></div>
+<p style="margin-top:16px"><b>Rent.</b> The pilot pays no fixed rent. The food court operator takes a share of each sale instead, so a slow day costs little. Two staff and equipment hire are about ₹60,000 a month, covered at about 33 bowls a day.</p>
+<p>A leased counter is a later step, once the pilot works. One Cyber City food court unit lists ₹1 lakh rent a month. With no operator share each bowl leaves about ₹111, so break-even is about 66 bowls a day.</p>
+<p><b>Three-week pilot result, after ₹15,000 setup and the ₹30,000 campaign:</b></p>
+<div class="bars" role="img" aria-label="Pilot result after setup and campaign: 30 bowls a day loses about 49,000 rupees, 45 loses about 30,000, 60 loses about 12,000, 75 makes about 7,000">
+<div class="bar"><span>30 a day</span><div class="tr"><div class="f neg" style="right:50%;width:45%"></div></div><em>&minus;₹49k</em></div>
+<div class="bar"><span>45 a day</span><div class="tr"><div class="f neg" style="right:50%;width:28%"></div></div><em>&minus;₹30k</em></div>
+<div class="bar"><span>60 a day</span><div class="tr"><div class="f neg" style="right:50%;width:11%"></div></div><em>&minus;₹12k</em></div>
+<div class="bar"><span>75 a day</span><div class="tr"><div class="f pos" style="left:50%;width:6%"></div></div><em>+₹7k</em></div>
+</div>
+<p class="m">At 45 bowls a day the counter pays for itself, so the only cost left is the campaign.</p>
+</section>
+
+<section id="ltv">
+<h2>A frozen-pack customer is worth winning below ₹430</h2>
+<p>First-year value is order size × orders a year × margin after delivery. Keeping the cost of winning a customer to a third of that leaves room for product and cold-chain delivery.</p>
+<div class="scroll"><table>
+<thead><tr><th>Case</th><th class="n">Order</th><th class="n">Orders a year</th><th class="n">Margin</th><th class="n">Year-one value</th><th class="n">Max cost per customer</th></tr></thead>
+<tbody>
+<tr><td>Low</td><td class="n">₹600</td><td class="n">3</td><td class="n">35%</td><td class="n">₹630</td><td class="n">₹210</td></tr>
+<tr><td>Middle</td><td class="n">₹650</td><td class="n">5</td><td class="n">40%</td><td class="n">₹1,300</td><td class="n"><b>₹430</b></td></tr>
+<tr><td>High</td><td class="n">₹700</td><td class="n">8</td><td class="n">45%</td><td class="n">₹2,520</td><td class="n">₹840</td></tr>
+</tbody></table></div>
+<div class="scroll" style="margin-top:22px"><table>
+<thead><tr><th>Bowls a day</th><th class="n">Lunch buyers</th><th class="n">Pilot cost</th><th class="n">Frozen orders needed</th></tr></thead>
+<tbody>
+<tr><td>45</td><td class="n">about 340</td><td class="n">₹30,000</td><td class="n">70, about 1 in 5</td></tr>
+<tr><td>60</td><td class="n">about 450</td><td class="n">₹12,000</td><td class="n">27, about 1 in 17</td></tr>
+<tr><td>75</td><td class="n">about 560</td><td class="n">none</td><td class="n">any</td></tr>
+</tbody></table></div>
+<p style="margin-top:16px">Orders that come straight from the creators' codes count too, so these are cautious. For comparison, industry blogs put blended food D2C acquisition at ₹400 to ₹900 a customer. Your own Blinkit ad cost per new buyer is the number to beat.</p>
+</section>
+
+<section id="assumptions">
+<h2>What is sourced and what is my assumption</h2>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Input</th><th>Value</th><th>Basis</th></tr></thead>
+<tbody>
+<tr><td>Pack price and size</td><td>₹160 to ₹195 for 200g</td><td><span class="tag s">Sourced</span> your site, Dec 2026</td></tr>
+<tr><td>Free delivery</td><td>Orders above ₹599</td><td><span class="tag s">Sourced</span> your site</td></tr>
+<tr><td>Office meal price</td><td>About ₹200 a lunch</td><td><span class="tag s">Sourced</span> industry reporting, Jul 2026</td></tr>
+<tr><td>Food court rent</td><td>₹1 lakh a month</td><td><span class="tag s">Sourced</span> one Cyber City listing, seller's figure</td></tr>
+<tr><td>Standee price</td><td>About ₹1,980 each</td><td><span class="tag s">Sourced</span> Printo, Dec 2026</td></tr>
+<tr><td>Creator fees</td><td>₹5,000 each plus product</td><td><span class="tag a">Assumed</span> guides range ₹2,500 to ₹35,000</td></tr>
+<tr><td>Operator share</td><td>15% of sales</td><td><span class="tag a">Assumed</span> HungerBox charged 8% to 10% in 2020</td></tr>
+<tr><td>Food and pack cost</td><td>₹75 a bowl, about 40%</td><td><span class="tag a">Assumed</span> factory cost not public</td></tr>
+<tr><td>Staff and equipment</td><td>₹60,000 a month</td><td><span class="tag a">Assumed</span> two staff, hired kit</td></tr>
+<tr><td>Setup, tasting cups, print</td><td>₹15,000, ₹5,000, ₹2,000</td><td><span class="tag a">Assumed</span></td></tr>
+<tr><td>Lunch visits per buyer</td><td>2 in 3 weeks</td><td><span class="tag a">Assumed</span></td></tr>
+<tr><td>Order size, orders, margin</td><td>₹600 to ₹700, 3 to 8, 35% to 45%</td><td><span class="tag a">Assumed</span> your repeat data would replace this</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="sources">
+<h2>Sources</h2>
+<p class="src"><a href="https://proteinpantry.in/collections/all">Protein Pantry products</a> &middot; <a href="https://bwretailworld.com/food-beverage/protein-pantry-looks-beyond-bars-to-build-indias-protein-plate">BW Retail World, Sep 2026</a> &middot; <a href="https://entrackr.com/news/protein-pantry-raises-rs-9-cr-in-seed-round-led-by-sharrp-ventures-12562391">Entrackr, Sep 2026</a> &middot; <a href="https://www.restaurantindia.in/news/restaurant-india-news-wow-momo-fmcg-crosses-rs-100-crore-arr-with-100-percent-growth.n15697">Restaurant India on Wow! Momo, Apr 2026</a> &middot; <a href="https://www.markhub24.com/post/mccain-and-the-adoption-of-frozen-foods-in-indian-homes">MarkHub24 on McCain, Oct 2026</a> &middot; <a href="https://www.outlookbusiness.com/enterprise/big-idea/how-epigamia-created-a-new-category-in-the-indian-consumption-space-5618">Outlook Business on Epigamia</a> &middot; <a href="https://www.businesstoday.in/personal-finance/investment/story/your-rs200-office-lunch-could-cost-you-rs1-lakh-a-year-the-invisible-expense-employees-often-ignore-539522-2026-06-27">Business Today, Jun 2026</a> &middot; <a href="https://www.hungerbox.ai/">HungerBox</a> &middot; <a href="https://www.outlookbusiness.com/enterprise/feature/corporate-cafeterias-were-readying-to-take-off-when-it-caught-the-chills-5920">Outlook Business on cafeterias, 2020</a> &middot; <a href="https://www.indiabizforsale.com/business/buy/profitable-food-court-available-sale-dlf-cyber-city-gurgaon-sl005077">Cyber City food court listing</a> &middot; <a href="https://printo.in/categories/standees">Printo standees</a> &middot; <a href="https://kollabkit.com/blog/influencer-cost-per-post-india/">Kollabkit, Oct 2026</a> &middot; <a href="https://upgrowth.in/influencer-marketing-pricing-india-2026/">upGrowth, Nov 2026</a> &middot; <a href="https://www.themediaant.com/nontraditional/it-park-spaze-i-tech-park-gurugram-advertising">The Media Ant, Spaze i-Tech Park</a> &middot; <a href="https://agronfoodprocessing.com/?p=30823">Agron, Jul 2026</a> &middot; <a href="https://firstunicornstartup.com/learn/sectors/d2c-unit-economics-india">First Unicorn Startup</a></p>
+</section>
+
+</div>
+<footer><div class="w">Pranshu Mittal &middot; prepared independently from public information, December 2026</div></footer>
+</body>
+</html>
