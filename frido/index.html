@@ -38,8 +38,9 @@ figcaption{font-size:12.5px;color:var(--mute);margin-top:10px;text-align:center}
 .three b{display:block;font-size:18px;margin-bottom:6px}
 .three p{font-size:15.5px;margin:0}
 section{padding:clamp(36px,5vw,60px) 0;border-top:1px solid var(--line)}
-.side section{display:grid;grid-template-columns:260px minmax(0,1fr);gap:clamp(24px,4vw,56px)}
-.side section > h2{position:sticky;top:24px;align-self:start}
+.lay-side section{display:grid;grid-template-columns:260px minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.lay-side section > h2{position:sticky;top:24px;align-self:start}
+.lay-side section#money{display:block}
 .split{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(24px,4vw,56px);align-items:center}
 .split figure{background:var(--tint)}
 .gets{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
@@ -76,7 +77,7 @@ tr.t td{font-weight:700;border-bottom:0;color:var(--acc)}
 .src a{color:inherit}
 a{color:var(--acc)}
 footer{padding:28px 0 64px;border-top:1px solid var(--line);font-size:14.5px;color:var(--mute)}
-@media(max-width:900px){.hero,.split,.two{grid-template-columns:1fr}.hero.left figure{order:0}.side section{grid-template-columns:1fr;gap:4px}.side section > h2{position:static}}
+@media(max-width:900px){.hero,.split,.two{grid-template-columns:1fr}.hero.left figure{order:0}.lay-side section{grid-template-columns:1fr;gap:4px}.lay-side section > h2{position:static}}
 @media(max-width:640px){.loop,.three,.gets{grid-template-columns:1fr}.bar{grid-template-columns:78px minmax(0,1fr) 72px}.lede{font-size:18px}
 table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
 
@@ -94,7 +95,7 @@ a{color:#111;text-decoration-color:var(--acc2);text-decoration-thickness:2px}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
-<body class="side">
+<body class="lay-side">
 <div class="w">
 <div class="top"><span class="me">Pranshu Mittal</span><span>A pilot proposal for Frido &middot; December 2026</span></div>
 
