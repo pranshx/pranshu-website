@@ -6,87 +6,137 @@
 <title>Protein Pantry lunch pilot</title>
 <meta name="claude:search" content="A one-page pilot proposal for a high-protein frozen food brand: serve the products as a weekday lunch bowl at an office food court, then convert lunch buyers into frozen-pack customers. It explains the idea first, then what the business learns, a small launch campaign with costs, the three-week plan and success metrics, and ends with counter break-even and customer lifetime value. Clean white memo layout with one orange accent, a three-step loop graphic and simple bar rows.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#16181b,#ececea);--mute:light-dark(#5d6268,#a3a7ab);--line:light-dark(#e6e6e3,#2a2a2a);--soft:light-dark(#f6f5f2,#1b1b1b);--acc:light-dark(#d9480f,#ff7a3d)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--acc:#e3321b;--acc2:#12b5cc;--acc3:#ffd23f;--ink:#141414;--mute:#5b5f66;--tint:#e6f7fa;--tint2:#fff1ee;--tint3:#fffaf0;--line:#ececec;--r:16px;--head:"Anton",Impact,sans-serif;--body:"DM Sans",system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:24px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
-.w{max-width:760px;margin:0 auto;padding:0 max(20px,5vw)}
-header{padding:clamp(40px,7vw,88px) 0 8px}
-.by{color:var(--mute);font-size:15px;margin:0 0 28px}
-h1{font-size:clamp(32px,5vw,46px);line-height:1.08;font-weight:700;margin:0 0 20px;letter-spacing:-.01em}
-.lede{font-size:19px;margin:0 0 8px}
-h2{font-size:24px;line-height:1.2;margin:0 0 14px;font-weight:700}
-section{padding:44px 0;border-top:1px solid var(--line)}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.62 var(--body);overflow-x:clip}
+.w{max-width:1180px;margin:0 auto;padding:0 max(20px,4vw)}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;padding:22px 0;border-bottom:1px solid var(--line);font-size:14.5px;color:var(--mute)}
+.top .me{font-family:var(--head);font-weight:700;font-size:19px;color:var(--ink)}
+h1,h2,h3{font-family:var(--head);color:var(--ink)}
+h1{font-size:clamp(34px,4.6vw,54px);line-height:1.06;margin:0 0 22px}
+h2{font-size:clamp(24px,2.6vw,30px);line-height:1.18;margin:0 0 18px}
 p{margin:0 0 14px}
+.prose{max-width:760px}
 .m{color:var(--mute);font-size:15px}
-.big{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:36px 0 8px}
-.big b{display:block;font-size:clamp(30px,5vw,42px);line-height:1;color:var(--acc);font-weight:700;margin-bottom:8px}
-.big span{font-size:15px;color:var(--mute);display:block;line-height:1.4}
-.loop{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:40px 0 0}
-.st{background:var(--soft);border-radius:14px;padding:20px 18px 18px;position:relative}
-.st svg{width:44px;height:44px;margin-bottom:10px;display:block}
-.st b{display:block;font-size:17px;line-height:1.3;margin-bottom:4px}
-.st span{font-size:15px;color:var(--mute);line-height:1.45;display:block}
-.st:not(:last-child)::after{content:"";position:absolute;right:-12px;top:38px;width:10px;height:10px;border-top:2px solid var(--acc);border-right:2px solid var(--acc);transform:rotate(45deg)}
-ul.pre{list-style:none;padding:0;margin:0}
-ul.pre li{padding:14px 0;border-bottom:1px solid var(--line)}
-ul.pre li:last-child{border:0}
-ul.pre b{display:block}
-.so{color:var(--acc);font-weight:600}
-.steps{display:grid;gap:0;margin:8px 0 18px}
-.steps div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
-.steps div:last-child{border:0}
-.steps i{font-style:normal;font-weight:600;color:var(--acc)}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,64px);align-items:center;padding:clamp(36px,6vw,72px) 0 clamp(28px,4vw,44px)}
+.hero.left figure{order:-1}
+.lede{font-size:19px;max-width:640px}
+figure{margin:0;border-radius:var(--r);overflow:hidden;padding:clamp(16px,3vw,32px);display:flex;flex-direction:column;align-items:center;justify-content:center}
+figure img{width:100%;height:auto;display:block;border-radius:calc(var(--r) * .6);max-width:460px}
+figcaption{font-size:12.5px;color:var(--mute);margin-top:10px;text-align:center}
+.loop{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:4px 0 22px;counter-reset:st}
+.st{border-radius:var(--r);padding:22px 22px 20px;position:relative;counter-increment:st}
+.st::before{content:counter(st);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;font-weight:700;margin-bottom:12px;font-family:var(--head)}
+.st b{display:block;font-size:17.5px;line-height:1.3;margin-bottom:6px}
+.st span{font-size:15.5px;color:var(--mute);line-height:1.5;display:block}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:0 0 clamp(28px,4vw,48px)}
+.three div{border-top:4px solid var(--acc);padding:16px 0 0}
+.three b{display:block;font-size:18px;margin-bottom:6px}
+.three p{font-size:15.5px;margin:0}
+section{padding:clamp(36px,5vw,60px) 0;border-top:1px solid var(--line)}
+.lay-side section{display:grid;grid-template-columns:260px minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.lay-side section > h2{position:sticky;top:24px;align-self:start}
+.lay-side section#money{display:block}
+.split{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(24px,4vw,56px);align-items:center}
+.split figure{background:var(--tint)}
+.gets{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.gets li{padding:20px 22px;border-radius:var(--r);background:var(--tint3)}
+.gets b{display:block;font-size:17px;margin-bottom:4px}
+.tl{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin:22px 0 28px}
+.card{border-radius:var(--r);padding:18px 18px 16px;background:var(--tint3);border:1px solid transparent}
+.tl .card i{display:inline-block;font-style:normal;font-weight:700;font-size:13.5px;color:var(--acc);margin-bottom:8px}
+.tl .card span{display:block;font-size:15.5px;line-height:1.5}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:0 0 16px}
+.metric{border:1px solid var(--line);border-radius:var(--r);padding:18px}
+.metric small{display:block;font-size:14.5px;line-height:1.4;color:var(--ink);font-weight:600;min-height:2.8em}
+.metric b{display:inline-block;font-family:var(--head);font-size:30px;line-height:1.1;color:var(--acc);margin:10px 0 6px}
+.metric span{display:block;font-size:14px;color:var(--mute);line-height:1.4}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.two > div > h2{margin-top:0}
 .scroll{overflow-x:auto}
 table{border-collapse:collapse;width:100%;font-size:15.5px}
-th,td{text-align:left;padding:10px 10px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
-th{font-weight:600;color:var(--mute);font-size:14px}
+th,td{text-align:left;padding:11px 12px 11px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:13.5px;text-transform:none}
 td.n,th.n{text-align:right;white-space:nowrap;padding-right:0}
-tr.t td{font-weight:700;border-bottom:0}
-.bars{margin:18px 0 8px}
-.bar{display:grid;grid-template-columns:96px minmax(0,1fr) 84px;gap:12px;align-items:center;padding:7px 0;font-size:15px}
-.bar .tr{height:26px;position:relative}
-.bar .tr::before{content:"";position:absolute;left:50%;top:-4px;bottom:-4px;border-left:1px solid var(--mute);opacity:.5}
-.bar .f{position:absolute;top:0;height:100%;border-radius:4px}
-.neg{background:light-dark(#c9ccd0,#4a4d51)}.pos{background:var(--acc)}
-.bar em{font-style:normal;text-align:right;font-weight:600}
-.tag{font-size:13px;font-weight:600;padding:2px 8px;border-radius:99px;white-space:nowrap}
-.s{background:light-dark(#fde8dd,#3a2217);color:var(--acc)}
-.a{background:var(--soft);color:var(--mute)}
+tr.t td{font-weight:700;border-bottom:0;color:var(--acc)}
+.bars{margin:14px 0 18px}
+.bar{display:grid;grid-template-columns:96px minmax(0,1fr) 88px;gap:12px;align-items:center;padding:7px 0;font-size:15px}
+.bar .tr{height:28px;position:relative}
+.bar .tr::before{content:"";position:absolute;left:50%;top:-4px;bottom:-4px;border-left:1px solid var(--mute);opacity:.45}
+.bar .f{position:absolute;top:0;height:100%;border-radius:6px}
+.neg{background:#d3d5d9}.pos{background:var(--acc)}
+.bar em{font-style:normal;text-align:right;font-weight:700}
+.tag{font-size:12.5px;font-weight:700;padding:2px 9px;border-radius:99px;white-space:nowrap}
+.tag.s{background:var(--tint);color:var(--acc)}
+.tag.a{background:#f1f1ef;color:var(--mute)}
 .src{font-size:14.5px;color:var(--mute)}
 .src a{color:inherit}
 a{color:var(--acc)}
-.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:28px 0 0}.three div{border-top:3px solid var(--acc);padding-top:12px}.three b{display:block;font-size:18px;margin-bottom:6px}.three p{font-size:15.5px;margin:0;color:var(--ink)}.gets li{padding:12px 0;border-bottom:1px solid var(--line)}.gets{list-style:none;padding:0;margin:0}.gets li:last-child{border:0}.gets b{display:block}
-footer{padding:28px 0 64px;border-top:1px solid var(--line);font-size:15px;color:var(--mute)}
-@media(max-width:600px){.three{grid-template-columns:1fr}.big{grid-template-columns:1fr;gap:18px}.loop{grid-template-columns:1fr}.st:not(:last-child)::after{right:auto;left:30px;top:auto;bottom:-10px;transform:rotate(135deg)}.steps div{grid-template-columns:1fr;gap:2px}.bar{grid-template-columns:78px minmax(0,1fr) 70px}
+footer{padding:28px 0 64px;border-top:1px solid var(--line);font-size:14.5px;color:var(--mute)}
+@media(max-width:900px){.hero,.split,.two{grid-template-columns:1fr}.hero.left figure{order:0}.lay-side section{grid-template-columns:1fr;gap:4px}.lay-side section > h2{position:static}}
+@media(max-width:640px){.loop,.three,.gets{grid-template-columns:1fr}.bar{grid-template-columns:78px minmax(0,1fr) 72px}.lede{font-size:18px}
 table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+
+h1,h2{font-weight:400;letter-spacing:.005em;text-transform:uppercase}
+h1{font-size:clamp(40px,5.6vw,70px);line-height:1}
+h2{font-size:clamp(28px,3vw,38px);line-height:1.05}
+h2::after{content:"";display:block;width:56px;height:6px;background:var(--acc);margin-top:12px;border-radius:3px}
+.top .me{font-family:var(--head);font-weight:400;font-size:24px;letter-spacing:.02em;text-transform:uppercase}
+.hero figure{background:var(--acc2);border:2px solid var(--ink);box-shadow:8px 8px 0 var(--ink)}
+.hero figure figcaption{color:#08303a}
+.loop .st{border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink);background:#fff}
+.loop .st:nth-child(1)::before{background:var(--acc);color:#fff}
+.loop .st:nth-child(2)::before{background:var(--acc2);color:#fff}
+.loop .st:nth-child(3)::before{background:var(--acc3);color:var(--ink)}
+.st::before{font-family:var(--head);font-weight:400;font-size:20px}
+.st b,.three b,.gets b,.pre b{font-weight:700}
+.three div{border-top:4px solid var(--acc)}
+.three div:nth-child(2){border-color:var(--acc2)}.three div:nth-child(3){border-color:var(--acc3)}
+.gets{grid-template-columns:repeat(2,minmax(0,1fr))}
+.gets li{background:var(--tint)}
+.gets li:last-child:nth-child(odd){grid-column:1/-1}
+.pre{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.pre li{border:2px solid var(--ink);border-radius:var(--r);padding:20px 22px;box-shadow:5px 5px 0 var(--acc3);font-size:15.5px;line-height:1.55}
+.pre b{display:block;font-family:var(--head);font-weight:400;font-size:24px;text-transform:uppercase;letter-spacing:.01em;margin-bottom:8px}
+.tl .card{background:var(--tint2)}
+.metric{border:2px solid var(--ink)}
+.metric b{font-family:var(--head);font-weight:400;color:var(--acc)}
+.split figure{background:var(--tint3);border:2px solid var(--ink);box-shadow:6px 6px 0 var(--acc2)}
+.bar .pos{background:var(--acc2)}.bar .neg{background:#f4b2a8}
+tr.t td{color:var(--acc)}
+.tag.s{background:var(--tint);color:#0b6f7d}
+@media(max-width:900px){.pre{grid-template-columns:1fr}}
+@media(max-width:640px){.gets{grid-template-columns:1fr}.hero figure{box-shadow:5px 5px 0 var(--ink)}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
-<body>
+<body class="lay-top">
 <div class="w">
+<div class="top"><span class="me">Pranshu Mittal</span><span>A pilot proposal for Protein Pantry &middot; December 2026</span></div>
 
-<header>
-<p class="by">A pilot proposal for Protein Pantry &middot; Pranshu Mittal &middot; December 2026</p>
+<header class="hero right">
+<div>
 <h1>Let people eat it as lunch first. Then sell them the pack for home.</h1>
 <p class="lede">Run a lunch counter in one Gurugram tech park for three weeks. Serve three hot protein bowls made from your existing packs, at ₹199 each. Every bowl has a QR code, and a small freezer at the counter sells the packs.</p>
 <p class="lede">You've said "We are not a snack." This is the quickest way to prove it to a stranger.</p>
+</div>
+<figure><img src="https://cdn.shopify.com/s/files/1/0686/7379/8281/files/IMG_0508_eee0bea8-de6e-4934-953c-d4094aaa12a1.jpg?v=1764252574&amp;width=900" alt="Protein Pantry Korean BBQ Chaap pack beside a plate of the chaap over rice" referrerpolicy="no-referrer"><figcaption>Korean BBQ Chaap, from proteinpantry.in</figcaption></figure>
+</header>
 
 <div class="loop" aria-label="How the pilot turns lunch buyers into frozen-pack customers">
-<div class="st"><svg viewBox="0 0 44 44" aria-hidden="true"><ellipse cx="22" cy="27" rx="18" ry="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 26c0 10 8 15 18 15s18-5 18-15" fill="none" stroke="currentColor" stroke-width="2"/><rect x="11" y="18" width="13" height="5" rx="2.5" fill="#d9480f" transform="rotate(-12 17 20)"/><rect x="20" y="17" width="13" height="5" rx="2.5" fill="#d9480f" transform="rotate(10 26 19)"/></svg><b>Eat it at 1 pm</b><span>A hot ₹199 protein bowl at the office food court.</span></div>
-<div class="st"><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="6" y="6" width="32" height="32" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><rect x="11" y="11" width="8" height="8" fill="currentColor"/><rect x="25" y="11" width="8" height="8" fill="currentColor"/><rect x="11" y="25" width="8" height="8" fill="currentColor"/><rect x="25" y="25" width="4" height="4" fill="#d9480f"/><rect x="30" y="30" width="3" height="3" fill="#d9480f"/></svg><b>Scan or grab a pack</b><span>QR on every lid, and packs in a small freezer at the counter.</span></div>
-<div class="st"><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="9" y="4" width="26" height="36" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 16h26" stroke="currentColor" stroke-width="2"/><path d="M15 9v3M15 21v8" stroke="#d9480f" stroke-width="2.5" stroke-linecap="round"/></svg><b>Cook it at home</b><span>Reorder on Blinkit or the site, as dinner, not a snack.</span></div>
+<div class="st"><b>Eat it at 1 pm</b><span>A hot ₹199 protein bowl at the office food court.</span></div>
+<div class="st"><b>Scan or grab a pack</b><span>QR on every lid, and packs in a small freezer at the counter.</span></div>
+<div class="st"><b>Cook it at home</b><span>Reorder on Blinkit or the site, as dinner, not a snack.</span></div>
 </div>
-
 <div class="three">
 <div><b>How it launches</b><p>One paid food court, a vendor slot, three bowls, weekday lunch for three weeks. Posters, a free tasting day and three local creators open it.</p></div>
 <div><b>How it pays</b><p>No fixed rent: the operator takes 15% of sales. Each bowl leaves about ₹82, so the counter covers itself at about 45 bowls a day.</p></div>
 <div><b>What it means for you</b><p>New frozen-pack customers for at most ₹430 each, and three weeks of face-to-face data on what people like and don't.</p></div>
 </div>
-</header>
 
 <section id="gets">
 <h2>Beyond the habit and the customers, you get answers</h2>
@@ -101,12 +151,9 @@ table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 
 <section id="campaign">
 <h2>A small launch campaign, about ₹30,000</h2>
-<div class="steps">
-<div><i>Week before</i><span>Four standees at the food court and lift lobbies: "Lunch with up to 28g protein. Starts Monday."</span></div>
-<div><i>Day 1</i><span>Free tasting cups from 12 to 2 pm, with a first-order code for the frozen pack.</span></div>
-<div><i>Week 1</i><span>Three Gurugram food or office-life creators film a reel at the counter. Each gets their own code, so their orders can be counted.</span></div>
-</div>
-<div class="scroll"><table>
+<div class="tl"><div class="card"><i>Week before</i><span>Four standees at the food court and lift lobbies: "Lunch with up to 28g protein. Starts Monday."</span></div><div class="card"><i>Day 1</i><span>Free tasting cups from 12 to 2 pm, with a first-order code for the frozen pack.</span></div><div class="card"><i>Week 1</i><span>Three Gurugram food or office-life creators film a reel at the counter. Each gets their own code, so their orders can be counted.</span></div></div>
+<div class="two">
+<div><div class="scroll"><table>
 <thead><tr><th>Item</th><th class="n">Cost</th></tr></thead>
 <tbody>
 <tr><td>4 roll-up standees, about ₹1,980 each</td><td class="n">₹8,000</td></tr>
@@ -114,8 +161,9 @@ table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 <tr><td>About 250 tasting cups</td><td class="n">₹5,000</td></tr>
 <tr><td>3 creators with 10k to 50k followers, part paid, part free bowls and packs</td><td class="n">₹15,000</td></tr>
 <tr class="t"><td>Total</td><td class="n">₹30,000</td></tr>
-</tbody></table></div>
-<p class="m" style="margin-top:14px">Creator rates vary widely. One 2026 guide puts a micro creator's reel at ₹2,500 to ₹8,000, another puts a 50k food creator at ₹15,000 to ₹35,000, and many accept product instead. Paid park media costs far more: lift branding at one Gurugram park lists at ₹60,500 a lift a month.</p>
+</tbody></table></div></div>
+<p class="m">Creator rates vary widely. One 2026 guide puts a micro creator's reel at ₹2,500 to ₹8,000, another puts a 50k food creator at ₹15,000 to ₹35,000, and many accept product instead. Paid park media costs far more: lift branding at one Gurugram park lists at ₹60,500 a lift a month.</p>
+</div>
 </section>
 
 <section id="precedents">
@@ -129,27 +177,16 @@ table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 
 <section id="plan">
 <h2>The pilot runs three weeks, then one decision</h2>
-<p><b>Where.</b> A tech park with a paid food court, not a subsidised in-house cafeteria. HungerBox puts the average cafeteria meal at about ₹72, which would undercut a ₹199 bowl.</p>
-<p><b>Menu.</b> Tandoori chaap, Korean BBQ chaap and falafel bowls, each with 150g of your product (about 20g to 28g protein) over grains and salad. The packs only need reheating, so two staff, a microwave and an air fryer are enough.</p>
-<div class="steps">
-<div><i>Week 0</i><span>Sign the vendor slot, print QR lids, stock the freezer, put up standees.</span></div>
-<div><i>Weeks 1 to 3</i><span>Weekday lunch, 12 to 3 pm. Log bowls, repeat buyers, ratings, scans and pack sales daily.</span></div>
-<div><i>Day 30 after</i><span>Count frozen orders from lunch buyers. Then: a second park, a changed bowl, or stop.</span></div>
-</div>
-<div class="scroll"><table class="stack">
-<thead><tr><th>Metric</th><th>Pass mark</th><th>Why it matters</th></tr></thead>
-<tbody>
-<tr><td>Bowls a day</td><td>45+ by week 2</td><td>The counter covers its own cost</td></tr>
-<tr><td>Repeat lunch buyers</td><td>30%+ eat twice</td><td>It works as a meal, not a novelty</td></tr>
-<tr><td>Frozen orders in 30 days</td><td>1 in 5 lunch buyers</td><td>The home habit, the real goal</td></tr>
-<tr><td>Second frozen order</td><td>40%+ within 60 days</td><td>Separates trial from habit</td></tr>
-</tbody></table></div>
-<p class="m" style="margin-top:14px">Pass marks are my proposed targets, to be set against your own repeat data. Stop early if bowls stay under 30 a day by week 2.</p>
+<div class="split"><div class="prose"><p><b>Where.</b> A tech park with a paid food court, not a subsidised in-house cafeteria. HungerBox puts the average cafeteria meal at about ₹72, which would undercut a ₹199 bowl.</p><p><b>Menu.</b> Tandoori chaap, Korean BBQ chaap and falafel bowls, each with 150g of your product (about 20g to 28g protein) over grains and salad. The packs only need reheating, so two staff, a microwave and an air fryer are enough.</p></div><figure><img src="https://cdn.shopify.com/s/files/1/0686/7379/8281/files/WhatsApp_Image_2025-11-27_at_19.32.09.jpg?v=1764252413&amp;width=900" alt="Protein Pantry Chickpea Falafel pack beside falafel served on greens" loading="lazy" referrerpolicy="no-referrer"><figcaption>Chickpea Falafel, from proteinpantry.in</figcaption></figure></div>
+<div class="tl"><div class="card"><i>Week 0</i><span>Sign the vendor slot, print QR lids, stock the freezer, put up standees.</span></div><div class="card"><i>Weeks 1 to 3</i><span>Weekday lunch, 12 to 3 pm. Log bowls, repeat buyers, ratings, scans and pack sales daily.</span></div><div class="card"><i>Day 30 after</i><span>Count frozen orders from lunch buyers. Then: a second park, a changed bowl, or stop.</span></div></div>
+<div class="metrics"><div class="metric"><small>Bowls a day</small><b>45+ by week 2</b><span>The counter covers its own cost</span></div><div class="metric"><small>Repeat lunch buyers</small><b>30%+ eat twice</b><span>It works as a meal, not a novelty</span></div><div class="metric"><small>Frozen orders in 30 days</small><b>1 in 5 lunch buyers</b><span>The home habit, the real goal</span></div><div class="metric"><small>Second frozen order</small><b>40%+ within 60 days</b><span>Separates trial from habit</span></div></div>
+<p class="m prose">Pass marks are my proposed targets, to be set against your own repeat data. Stop early if bowls stay under 30 a day by week 2.</p>
 </section>
 
 <section id="pnl">
 <h2>The numbers: each bowl leaves about ₹82</h2>
-<div class="scroll"><table>
+<div class="two">
+<div><div class="scroll"><table>
 <thead><tr><th>Per bowl in the pilot</th><th class="n">₹</th></tr></thead>
 <tbody>
 <tr><td>Menu price</td><td class="n">199</td></tr>
@@ -159,20 +196,21 @@ table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 <tr class="t"><td>Left per bowl</td><td class="n">82</td></tr>
 </tbody></table></div>
 <p style="margin-top:16px"><b>Rent.</b> The pilot pays no fixed rent. The food court operator takes a share of each sale instead, so a slow day costs little. Two staff and equipment hire are about ₹60,000 a month, covered at about 33 bowls a day.</p>
-<p>A leased counter is a later step, once the pilot works. One Cyber City food court unit lists ₹1 lakh rent a month. With no operator share each bowl leaves about ₹111, so break-even is about 66 bowls a day.</p>
-<p><b>Three-week pilot result, after ₹15,000 setup and the ₹30,000 campaign:</b></p>
+<p>A leased counter is a later step, once the pilot works. One Cyber City food court unit lists ₹1 lakh rent a month. With no operator share each bowl leaves about ₹111, so break-even is about 66 bowls a day.</p></div>
+<div><p><b>Three-week pilot result, after ₹15,000 setup and the ₹30,000 campaign:</b></p>
 <div class="bars" role="img" aria-label="Pilot result after setup and campaign: 30 bowls a day loses about 49,000 rupees, 45 loses about 30,000, 60 loses about 12,000, 75 makes about 7,000">
 <div class="bar"><span>30 a day</span><div class="tr"><div class="f neg" style="right:50%;width:45%"></div></div><em>&minus;₹49k</em></div>
 <div class="bar"><span>45 a day</span><div class="tr"><div class="f neg" style="right:50%;width:28%"></div></div><em>&minus;₹30k</em></div>
 <div class="bar"><span>60 a day</span><div class="tr"><div class="f neg" style="right:50%;width:11%"></div></div><em>&minus;₹12k</em></div>
 <div class="bar"><span>75 a day</span><div class="tr"><div class="f pos" style="left:50%;width:6%"></div></div><em>+₹7k</em></div>
 </div>
-<p class="m">At 45 bowls a day the counter pays for itself, so the only cost left is the campaign.</p>
+<p class="m">At 45 bowls a day the counter pays for itself, so the only cost left is the campaign.</p></div>
+</div>
 </section>
 
 <section id="ltv">
 <h2>A frozen-pack customer is worth winning below ₹430</h2>
-<p>First-year value is order size × orders a year × margin after delivery. Keeping the cost of winning a customer to a third of that leaves room for product and cold-chain delivery.</p>
+<div class="prose"><p>First-year value is order size × orders a year × margin after delivery. Keeping the cost of winning a customer to a third of that leaves room for product and cold-chain delivery.</p></div>
 <div class="scroll"><table>
 <thead><tr><th>Case</th><th class="n">Order</th><th class="n">Orders a year</th><th class="n">Margin</th><th class="n">Year-one value</th><th class="n">Max cost per customer</th></tr></thead>
 <tbody>
@@ -180,14 +218,16 @@ table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 <tr><td>Middle</td><td class="n">₹650</td><td class="n">5</td><td class="n">40%</td><td class="n">₹1,300</td><td class="n"><b>₹430</b></td></tr>
 <tr><td>High</td><td class="n">₹700</td><td class="n">8</td><td class="n">45%</td><td class="n">₹2,520</td><td class="n">₹840</td></tr>
 </tbody></table></div>
-<div class="scroll" style="margin-top:22px"><table>
+<div class="two" style="margin-top:22px">
+<div class="scroll"><table>
 <thead><tr><th>Bowls a day</th><th class="n">Lunch buyers</th><th class="n">Pilot cost</th><th class="n">Frozen orders needed</th></tr></thead>
 <tbody>
 <tr><td>45</td><td class="n">about 340</td><td class="n">₹30,000</td><td class="n">70, about 1 in 5</td></tr>
 <tr><td>60</td><td class="n">about 450</td><td class="n">₹12,000</td><td class="n">27, about 1 in 17</td></tr>
 <tr><td>75</td><td class="n">about 560</td><td class="n">none</td><td class="n">any</td></tr>
 </tbody></table></div>
-<p style="margin-top:16px">Orders that come straight from the creators' codes count too, so these are cautious. For comparison, industry blogs put blended food D2C acquisition at ₹400 to ₹900 a customer. Your own Blinkit ad cost per new buyer is the number to beat.</p>
+<div><p>Orders that come straight from the creators' codes count too, so these are cautious. For comparison, industry blogs put blended food D2C acquisition at ₹400 to ₹900 a customer. Your own Blinkit ad cost per new buyer is the number to beat.</p></div>
+</div>
 </section>
 
 <section id="assumptions">
@@ -216,6 +256,6 @@ table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 </section>
 
 </div>
-<footer><div class="w">Pranshu Mittal &middot; prepared independently from public information, December 2026</div></footer>
+<footer><div class="w">Pranshu Mittal &middot; prepared independently from public information, December 2026. Product images are from Protein Pantry's own store.</div></footer>
 </body>
 </html>
