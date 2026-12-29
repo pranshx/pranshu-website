@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ads automation case study</title>
-<meta name="claude:search" content="A portfolio case study for a daily reporting automation that pulls sales from Shopify and spend from Meta Ads and Google Ads, then shows sales, ad spend, return on ad spend and margin after ads in one view. It opens with a tilted interactive dashboard on a yellow panel with tabs for channels and products, a period switch and a clickable 14-day chart, then short sections on what it does, how it was built and results.">
+<meta name="claude:search" content="A portfolio case study for a daily reporting automation that pulls sales from Shopify and spend from Meta Ads and Google Ads, then shows sales, ad spend, return on ad spend and margin after ads in one view. It opens with a tilted interactive dashboard on a yellow panel with tabs for channels and products, a period switch and a clickable 14-day chart, then short sections on what it does, the collect, combine and report pipeline and results.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;1,6..72,500&family=IBM+Plex+Mono:wght@400&family=Caveat:wght@500&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
@@ -354,6 +354,16 @@ p{margin:0}
 .t2{height:10px;background:#f1efe9;border-radius:5px;overflow:hidden;display:block}.t2 i{display:block;height:100%;background:#16161a;border-radius:5px}.t2 i.r{background:#c8441b}
 .pr em{font-style:normal;color:#888;text-align:right}
 [hidden]{display:none!important}
+.pm{position:relative;height:260px;border-left:1px solid #ddd;border-bottom:1px solid #ddd;margin:6px 4px 22px 18px}
+.pm .q{position:absolute;left:0;top:0;width:45%;height:62%;background:#fdf1ea;border-radius:4px;font-size:11px;color:#a23a17;padding:6px 8px;font-weight:600}
+.pm .ax{position:absolute;font-size:11px;color:#888}
+.pm .ay{left:-18px;top:50%;transform:rotate(-90deg) translateX(50%);transform-origin:left top;white-space:nowrap}
+.pm .axx{right:0;bottom:-20px}
+.pd{position:absolute;transform:translate(-6px,6px);background:none;border:0;padding:0;font:inherit;font-size:11.5px;color:#333;display:flex;align-items:center;gap:5px;cursor:pointer;white-space:nowrap;min-height:24px;z-index:1}
+.pd i{width:12px;height:12px;border-radius:50%;background:#16161a;flex:none}
+.pd.w i{background:#c8441b}.pd.w span{color:#a23a17;font-weight:600}
+.pd.l{flex-direction:row-reverse;transform:translate(calc(-100% + 6px),6px)}
+.wn{border-top:1px solid #eee;padding:8px 0}.wn summary{cursor:pointer;font-weight:600;font-size:13px;min-height:28px}.wn p{margin:4px 0 0}
 </style></head>
 <body id="top">
 <header class="chead"><div class="wrap"><span class="logo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.2 6.8H21l-5.5 4 2.1 6.7L12 15.4 6.4 19.5l2.1-6.7L3 8.8h6.8z"/></svg>Pranshu Mittal</span><div class="right"><span class="mono">Case study · Dec 2026</span></div></div></header>
@@ -396,7 +406,12 @@ p{margin:0}
 </section>
 
 <section id="x2"><span class="mono k">02 / How I built it</span><h2>Pulled, joined, <em>ready by morning.</em></h2>
-<div class="flow"><span>Shopify</span><i>+</i><span>Meta Ads</span><i>+</i><span>Google Ads</span><i>→</i><span>Join by day</span><i>→</i><span>Daily report</span></div>
+<div class="stp">
+<div><span class="mono">Step 1</span><h3>Collect</h3><p>Orders and sales from Shopify, and spend and results from Meta Ads and Google Ads, pulled every day.</p></div>
+<div><span class="mono">Step 2</span><h3>Combine</h3><p>All three sources are joined by day into one view, so each day's spend sits next to that day's sales.</p></div>
+<div><span class="mono">Step 3</span><h3>Work out</h3><p>Return on ad spend, cost per order and the margin left after ads are calculated by channel and product.</p></div>
+<div><span class="mono">Step 4</span><h3>Report</h3><p>A daily report shows today against yesterday and the month so far.</p></div>
+</div>
 </section>
 
 

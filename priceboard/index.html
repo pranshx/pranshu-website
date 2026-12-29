@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Priceboard case study</title>
-<meta name="claude:search" content="A portfolio case study for Priceboard, a tool that checks competitor prices, offers and listings on marketplaces every day, compares them with the previous day and with our own listing, and emails one PDF report. It opens with a tilted interactive dashboard on a mint panel where you pick a day and a marketplace, sort the price table and filter to changes, then short sections on what it does, how it was built, time saved and results.">
+<meta name="claude:search" content="A portfolio case study for Priceboard, a tool that checks competitor prices, offers and listings on marketplaces every day, compares them with the previous day and with our own listing, and emails one PDF report. It opens with a tilted interactive dashboard on a mint panel where you pick a day and a marketplace, sort the price table and filter to changes, then short sections on what it does, the collect, match, compare and send pipeline, time saved and results.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;1,6..72,500&family=IBM+Plex+Mono:wght@400&family=Caveat:wght@500&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
@@ -354,6 +354,16 @@ p{margin:0}
 .t2{height:10px;background:#f1efe9;border-radius:5px;overflow:hidden;display:block}.t2 i{display:block;height:100%;background:#16161a;border-radius:5px}.t2 i.r{background:#c8441b}
 .pr em{font-style:normal;color:#888;text-align:right}
 [hidden]{display:none!important}
+.pm{position:relative;height:260px;border-left:1px solid #ddd;border-bottom:1px solid #ddd;margin:6px 4px 22px 18px}
+.pm .q{position:absolute;left:0;top:0;width:45%;height:62%;background:#fdf1ea;border-radius:4px;font-size:11px;color:#a23a17;padding:6px 8px;font-weight:600}
+.pm .ax{position:absolute;font-size:11px;color:#888}
+.pm .ay{left:-18px;top:50%;transform:rotate(-90deg) translateX(50%);transform-origin:left top;white-space:nowrap}
+.pm .axx{right:0;bottom:-20px}
+.pd{position:absolute;transform:translate(-6px,6px);background:none;border:0;padding:0;font:inherit;font-size:11.5px;color:#333;display:flex;align-items:center;gap:5px;cursor:pointer;white-space:nowrap;min-height:24px;z-index:1}
+.pd i{width:12px;height:12px;border-radius:50%;background:#16161a;flex:none}
+.pd.w i{background:#c8441b}.pd.w span{color:#a23a17;font-weight:600}
+.pd.l{flex-direction:row-reverse;transform:translate(calc(-100% + 6px),6px)}
+.wn{border-top:1px solid #eee;padding:8px 0}.wn summary{cursor:pointer;font-weight:600;font-size:13px;min-height:28px}.wn p{margin:4px 0 0}
 </style></head>
 <body id="top">
 <header class="chead"><div class="wrap"><span class="logo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.2 6.8H21l-5.5 4 2.1 6.7L12 15.4 6.4 19.5l2.1-6.7L3 8.8h6.8z"/></svg>Pranshu Mittal</span><div class="right"><span class="mono">Case study · Dec 2026</span></div></div></header>
@@ -398,8 +408,12 @@ p{margin:0}
 </section>
 
 <section id="x2"><span class="mono k">02 / How I built it</span><h2>API first, <em>scraping for the rest.</em></h2>
-<div class="flow"><span>Marketplace APIs</span><i>+</i><span>Apify and Bright Data</span><i>→</i><span>Compare with yesterday and our listing</span><i>→</i><span>Daily PDF</span><i>→</i><span>Gmail</span></div>
-<p>It reads marketplace backend APIs where they exist, and Apify and Bright Data where they don't.</p>
+<div class="stp">
+<div><span class="mono">Step 1</span><h3>Collect</h3><p>Myntra's and other marketplaces' backend APIs, with Apify and Bright Data where there is no API, pull competitor listings, prices and offers every day.</p></div>
+<div><span class="mono">Step 2</span><h3>Match</h3><p>Each competitor listing is matched to our own product and offer.</p></div>
+<div><span class="mono">Step 3</span><h3>Compare</h3><p>Today's prices and offers are compared with yesterday's, so every change is flagged.</p></div>
+<div><span class="mono">Step 4</span><h3>Send</h3><p>One PDF goes out each morning, sent by Gmail to the people cleared to see it.</p></div>
+</div>
 </section>
 
 
