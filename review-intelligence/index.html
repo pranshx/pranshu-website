@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Review Intelligence case study</title>
-<meta name="claude:search" content="A portfolio case study for Review Intelligence, a tool that reads protein bar reviews on Amazon, Flipkart and Reddit and maps competitors' Meta ad positioning to find market whitespace: buyer needs no brand owns. It opens with a tilted interactive dashboard on a peach panel with a brand by need heatmap, an opportunity panel, an ad positioning map and a price-band gap view, then short sections on what it does, how it was built, time saved and results.">
+<meta name="claude:search" content="A portfolio case study for Review Intelligence, a tool that reads buyer comments and competitor ads to find market whitespace, shown on a sample study of US tinted sunscreen across 15 brands. It opens with a tilted interactive dashboard on a peach panel with a price against shades map, a view of ads against complaints and four openings, then short sections on what it does, how it was built, time saved and results.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;1,6..72,500&family=IBM+Plex+Mono:wght@400&family=Caveat:wght@500&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
@@ -363,6 +363,7 @@ p{margin:0}
 .pd i{width:12px;height:12px;border-radius:50%;background:#16161a;flex:none}
 .pd.w i{background:#c8441b}.pd.w span{color:#a23a17;font-weight:600}
 .pd.l{flex-direction:row-reverse;transform:translate(calc(-100% + 6px),6px)}
+.wn{border-top:1px solid #eee;padding:8px 0}.wn summary{cursor:pointer;font-weight:600;font-size:13px;min-height:28px}.wn p{margin:4px 0 0}
 </style></head>
 <body id="top">
 <header class="chead"><div class="wrap"><span class="logo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.2 6.8H21l-5.5 4 2.1 6.7L12 15.4 6.4 19.5l2.1-6.7L3 8.8h6.8z"/></svg>Pranshu Mittal</span><div class="right"><span class="mono">Case study · Dec 2026</span></div></div></header>
@@ -371,51 +372,47 @@ p{margin:0}
 <div class="chero solo"><div>
 <div class="lab"><b>Tool I built</b><span class="mono">Market whitespace</span></div>
 <h1>Find the gap <em>nobody in the category owns.</em></h1>
-<p class="dek">Review Intelligence reads a category's reviews on Amazon, Flipkart and Reddit, maps what competitors push in their Meta ads, and shows the needs buyers keep raising that no brand owns yet.</p>
+<p class="dek">Review Intelligence reads what buyers say and what brands advertise, then shows the position no one holds. Here it is on US tinted sunscreen: 15 brands, 519 Reddit comments, Amazon review tags and every brand's Meta ads.</p>
 <p class="mono by">By Pranshu Mittal · Built with Claude Code · Python, Playwright</p>
 </div></div>
 </div>
 
 <section class="stage" aria-label="The dashboard"><div class="wrap">
 <div class="stagebox peach">
-<span class="note"><small>Open gaps found</small><b>3</b></span>
+<span class="note"><small>Open space</small><b>10+ shades under $20/oz</b></span>
 <div class="dui">
 <div class="dw">
-<aside><b>Review Intelligence</b><button class="on" data-v="map">Whitespace map</button><button data-v="ads">Ad positioning</button><button data-v="price">Price gaps</button></aside>
+<aside><b>Review Intelligence</b><button class="on" data-v="map">Price vs shades</button><button data-v="ads">Ads vs asks</button><button data-v="win">Openings</button></aside>
 <main>
-<div class="dt"><h4>Protein bars, India</h4><small>Amazon · Flipkart · Reddit</small></div>
+<div class="dt"><h4>Tinted sunscreen, US</h4><small>Amazon · Reddit · Instagram · Meta ads</small></div>
 <div class="dk" id="kpis"></div>
-<div class="dg" id="mapv">
-<div class="dc"><h5>How well each brand meets each need</h5><div style="overflow-x:auto"><table class="ct hm" id="hm"></table></div><div class="lg"><span class="g">Buyers happy</span><span class="r">Buyers unhappy</span></div><p class="hint" style="margin-top:6px">Click a need to see the gap.</p></div>
-<div class="dc opp" id="opp"></div>
-</div>
-<div class="dc" id="adsv" hidden><h5>What competitors' Meta ads say vs what reviewers ask for</h5><div class="pm" id="pm"><span class="ax ay">Reviewers ask for it more</span><span class="ax axx">Competitor ads push it more</span><span class="q">Whitespace: asked for, not advertised</span></div><p id="pmt" style="margin-top:8px"></p></div>
-<div class="dc" id="pricev" hidden><h5>Where buyers ask, and where brands sell</h5><div id="pb"></div><div class="lg"><span>Buyer mentions</span><span class="r">Products on sale</span></div></div>
-<div class="au" id="trail"></div>
+<div class="dc" id="mapv"><h5>Price per ounce against shades offered, 13 brands</h5><svg class="chart" id="map" style="height:250px" role="img" aria-label="Scatter of price per ounce against shade count"></svg><p id="mt">Click a brand to see where it sits.</p></div>
+<div class="dc" id="adsv" hidden><h5>What buyers complain about vs what brands talk about</h5><div id="vs"></div></div>
+<div class="dc" id="winv" hidden><h5>Openings the evidence supports</h5><div id="wins"></div></div>
 </main>
 </div>
-<span class="cap">Which need does nobody meet?</span>
+<span class="cap">Where is the open space?</span>
 </div>
 </div>
-<p class="samp">Sample data: invented numbers and hidden brand names.</p>
+<p class="samp">Sample study built from public pages, December 2026.</p>
 </div></section>
 
 <div class="wrap">
 <div class="body" style="padding-top:8px">
 <aside class="toc"><span class="mono">In this case study</span><ol><li><a href="#x1"><span>01</span>What it does</a></li><li><a href="#x2"><span>02</span>How I built it</a></li><li><a href="#x5"><span>03</span>Time it saved</a></li><li><a href="#x6"><span>04</span>How it helped</a></li></ol></aside>
 <article class="case">
-<section id="x1"><span class="mono k">01 / What it does</span><h2>The gap is in the reviews. <em>Reading them isn't easy.</em></h2>
-<p>I ran it on protein bars. It read reviews across every brand, grouped them into needs, and set them against the positioning each competitor pushes in its Meta ads. Where buyers keep asking and no brand is advertising or delivering, there is room to launch.</p>
+<section id="x1"><span class="mono k">01 / What it does</span><h2>Ads say one thing. <em>Buyers ask for another.</em></h2>
+<p>The tool groups thousands of buyer comments into needs, maps each competitor's price and positioning from its pages and Meta ads, and shows where demand has no supply. In tinted sunscreen, shade range is the top complaint, yet only 2 of 12 brands even name a tint in their ads.</p>
 </section>
 <section id="x2"><span class="mono k">02 / How I built it</span><h2>Built with Claude Code, <em>checked by me.</em></h2>
-<div class="flow"><span>Scrape Amazon, Flipkart, Reddit</span><i>+</i><span>Competitors' Meta ads</span><i>→</i><span>Remove duplicates and spam</span><i>→</i><span>Group into needs and sentiment</span><i>→</i><span>Whitespace map</span></div>
-<p>Along the way I caught Flipkart counting the same reviews twice and Reddit returning coupon spam, and fixed both before any gap was counted.</p>
+<div class="flow"><span>Reviews and comments</span><i>+</i><span>Brand pages and prices</span><i>+</i><span>Meta ads</span><i>→</i><span>Clean and group into needs</span><i>→</i><span>Whitespace view</span></div>
+<p>Every number links back to the page or comment it came from, and duplicate listings and spam are removed before anything is counted.</p>
 </section>
 <section id="x5"><span class="mono k">03 / Time it saved</span><h2>A week of reading, <em>gone.</em></h2>
-<div class="tbig"><div><b>~5 days</b><span>Saved each month</span></div><div><b>~40 hrs</b><span>Of reading and tagging</span></div><div><b>3</b><span>Sources in one run</span></div></div>
+<div class="tbig"><div><b>~5 days</b><span>Saved each month</span></div><div><b>~40 hrs</b><span>Of reading and tagging</span></div><div><b>5</b><span>Sources in one run</span></div></div>
 </section>
 <section id="x6"><span class="mono k">04 / How it helped</span><h2>From a hunch <em>to an opening with proof.</em></h2>
-<p>Each gap comes with the reviews behind it, so a launch idea starts from what buyers asked for. The next step, a plain go or no-go verdict, grew into my own product, Unhalt.</p>
+<p>The study ended in four openings, each with its evidence and a first test, starting with a tinted SPF in eight or more shades at $12 to $20 an ounce. That way of working grew into my own product, Unhalt.</p>
 </section>
 </article></div>
 </div>
@@ -428,33 +425,24 @@ p{margin:0}
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=id=>document.getElementById(id);
-const B=["Brand A","Brand B","Brand C","Brand D","Brand E"];
-const N=[
-{n:"Great taste",m:1820,s:[82,76,70,64,72]},
-{n:"High protein per rupee",m:980,s:[58,66,49,71,55]},
-{n:"Soft, easy to chew",m:1240,s:[31,28,36,24,33],gap:1,o:"A soft-bake bar that stays chewy all day",q:["Like chewing a brick by evening.","Good protein, but my jaw hurts after one."]},
-{n:"Low sugar",m:760,s:[34,41,29,38,26],gap:1,o:"A bar under 5 g of sugar that still tastes like a treat",q:["Wish it had less sugar.","Reads healthy, tastes like candy."]},
-{n:"Survives summer delivery",m:540,s:[22,30,18,27,25],gap:1,o:"Heat-proof packing for summer and long-distance delivery",q:["Arrived half melted.","Box fine, bar a puddle."]},
-{n:"Clean ingredients",m:610,s:[68,52,61,57,49]}];
-let sel=2,view='map';
-$('kpis').innerHTML=[["reviews analysed","8,420"],["brands compared","5"],["buyer needs found","6"],["open gaps","3"]].map(([s,b])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
-$('trail').innerHTML=["9,270 collected","640 duplicates removed","210 spam dropped","8,420 analysed"].map((t,i)=>`${i?'<i>→</i>':''}<span class="${i==3?'k':''}">${t}</span>`).join('');
-const col=v=>v>=60?'#d6efe0':v>=45?'#f3efe4':v>=35?'#fbe3d6':'#f5c4ab';
-const draw=()=>{
-$('hm').innerHTML=`<thead><tr><th>Need</th>${B.map(b=>`<th class="n">${b.replace('Brand ','')}</th>`).join('')}</tr></thead><tbody>`+N.map((x,i)=>`<tr data-i="${i}" class="${i==sel?'sel':''}"><td>${esc(x.n)}${x.gap?' <b class="gp">gap</b>':''}</td>${x.s.map(v=>`<td class="n" style="background:${col(v)}">${v}</td>`).join('')}</tr>`).join('')+'</tbody>';
-const x=N[sel],best=Math.max(...x.s);
-$('opp').innerHTML=x.gap?`<h5>Opportunity</h5><p class="ot">${esc(x.o)}</p><div class="sp"><div><b>${x.m.toLocaleString('en-IN')}</b><span>reviews mention it</span></div><div class="lo"><b>${best}</b><span>best brand's score of 100</span></div></div>${x.q.map(q=>`<p class="qt">${esc(q)}</p>`).join('')}`:`<h5>${esc(x.n)}</h5><p>Already met: the best brand scores ${best} of 100, so this is not open space.</p><p class="hint" style="margin-top:8px">Pick a row marked gap.</p>`};
-$('hm').addEventListener('click',e=>{const r=e.target.closest('tr[data-i]');if(r){sel=+r.dataset.i;draw()}});
-const P=[["Under ₹50",1450,2],["₹50 to ₹80",1180,9],["₹80 to ₹120",620,14],["Over ₹120",240,6]];
-const mx=Math.max(...P.map(p=>p[1]));const mp=Math.max(...P.map(p=>p[2]));
-$('pb').innerHTML=P.map(([n,m,c])=>`<div class="pr"><span>${n}</span><span class="t2"><i style="width:${m/mx*100}%"></i></span><em>${m.toLocaleString('en-IN')}</em><span></span><span class="t2"><i class="r" style="width:${c/mp*100}%"></i></span><em>${c}</em></div>`).join('')+'<p style="margin-top:8px">Most asks come from the under ₹50 band, where only 2 products sell.</p>';
-document.querySelectorAll('.dw aside button').forEach(b=>b.addEventListener('click',()=>{view=b.dataset.v;document.querySelectorAll('.dw aside button').forEach(x=>x.classList.toggle('on',x===b));$('mapv').hidden=view!='map';$('pricev').hidden=view!='price';$('adsv').hidden=view!='ads'}));
-const A=[["High protein",62,48],["Great taste",48,58],["Clean label",38,22],["Value for money",21,34],["Low sugar",9,46],["Soft texture",4,52],["Heat-proof pack",2,30]];
-$('pm').insertAdjacentHTML('beforeend',A.map(([n,ad,ask])=>`<button class="pd${ask-ad>25?' w':''}${ad>40?' l':''}" style="left:${ad/70*90+3}%;bottom:${ask/65*84+6}%" data-n="${esc(n)}" data-a="${ad}" data-k="${ask}"><i></i><span>${esc(n)}</span></button>`).join(''));
-const pmt=(n,a,k)=>{$('pmt').textContent=`${n}: ${a}% of competitor ads push it, ${k}% of reviews ask for it.`+(k-a>25?' Nobody owns this position yet.':'')};
-$('pm').addEventListener('click',e=>{const d=e.target.closest('.pd');if(d)pmt(d.dataset.n,d.dataset.a,d.dataset.k)});
-pmt('Soft texture',4,52);
-draw();
+$('kpis').innerHTML=[["brands compared","15"],["Reddit comments read","519"],["rise in US searches, 2022 to 2025","+70%"],["products with 10+ shades under $20/oz","0"]].map(([s,b])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
+const P=[["Australian Gold",7.6,3,"Mass"],["e.l.f.",8.88,3,"Mass"],["CeraVe",9.41,3,"Mass"],["Unsun",17.06,2,"Mid"],["Supergoop!",22.35,4,"Mid"],["La Roche-Posay",23.52,4,"Mid"],["Fenty Skin",26.04,10,"Mid"],["EltaMD",28.24,2,"Mid"],["ISDIN",29.41,1,"Premium"],["Tower 28",32,17,"Mid"],["Colorescience",32.22,6,"Premium"],["IT Cosmetics",36.11,30,"Mid"],["ILIA",48,30,"Premium"]];
+let pick=6;
+const map=()=>{const s=$('map'),W=s.clientWidth||600,H=250,L=34,R=10,T=10,B=30,pw=W-L-R,ph=H-T-B,X=v=>L+pw*v/50,Y=v=>T+ph*(1-v/32);
+let h=`<rect x="${X(0)}" y="${Y(32)}" width="${X(20)-X(0)}" height="${Y(10)-Y(32)}" fill="#fdf1ea"/><text x="${(X(0)+X(20))/2}" y="${(Y(32)+Y(10))/2}" text-anchor="middle" font-size="12" font-weight="600" fill="#a23a17">Open space</text><text x="${(X(0)+X(20))/2}" y="${(Y(32)+Y(10))/2+15}" text-anchor="middle" font-size="10.5" fill="#888">10+ shades under $20/oz: none</text>`;
+[0,10,20,30].forEach(v=>h+=`<line x1="${L}" x2="${L+pw}" y1="${Y(v)}" y2="${Y(v)}" stroke="#eee"/><text x="${L-6}" y="${Y(v)+4}" text-anchor="end" font-size="10" fill="#999">${v}</text>`);
+[0,10,20,30,40,50].forEach(v=>h+=`<text x="${X(v)}" y="${H-12}" text-anchor="middle" font-size="10" fill="#999">$${v}</text>`);
+h+=`<text x="${L+pw/2}" y="${H}" text-anchor="middle" font-size="10" fill="#999">Price per fluid ounce · shades offered up the side</text>`;
+P.forEach(([n,x,y],i)=>{const cx=X(x),cy=Y(y),r=x>40;h+=`<g data-i="${i}" style="cursor:pointer"><circle cx="${cx}" cy="${cy}" r="${i==pick?8:6}" fill="${i==pick?'#c8441b':'#16161a'}"/>${W>460||i==pick?`<text x="${cx+(r?-10:10)}" y="${cy+4}" text-anchor="${r?'end':'start'}" font-size="10.5" fill="#333">${esc(n)}</text>`:''}</g>`});
+s.innerHTML=h;const p=P[pick];$('mt').textContent=`${p[0]} (${p[3]}): ${p[2]} shades at about $${p[1].toFixed(2)} an ounce.`+(p[0]=='Fenty Skin'?' The cheapest wide range, and still above $25.':'')};
+$('map').addEventListener('click',e=>{const g=e.target.closest('[data-i]');if(g){pick=+g.dataset.i;map()}});
+const ro=new ResizeObserver(()=>{if(!$('mapv').hidden)map()});ro.observe($('map'));
+const V=[["Shade range",44,9/168*100],["SPF trust",41,5/168*100],["Gifts and offers",0,32/168*100]];
+$('vs').innerHTML='<p class="hint" style="margin-bottom:8px">Orange: negative Reddit comments on the theme. Black: share of brand Instagram posts on it.</p>'+V.map(([n,c,b])=>`<div class="pr"><span>${n}</span><span class="t2"><i class="r" style="width:${c/44*100}%"></i></span><em>${c?c:'none'}</em></div><div class="pr" style="margin-bottom:10px"><span></span><span class="t2"><i style="width:${b/30*100}%"></i></span><em>${Math.round(b)}%</em></div>`).join('')+'<p>Buyers complain most about shade and SPF trust. Brands post launches and gifts, and only 2 of 12 advertisers name a tint in their Meta ads.</p>';
+const W=[["Real shade range at a lower price","No product with a listed shade count offers more than four shades under $25 an ounce.","A tinted SPF with 8+ shades at $12 to $20 an ounce."],["Shade matching built in","Shade range is the top Reddit complaint, and 4 of 13 brand pages help pick a shade.","A shade finder paired with a low-cost mini."],["Plain answers on SPF","Most SPF comments express doubt, and 5 of 168 posts teach SPF.","Short videos on how much to use and how to reapply."],["Advertise the tint, in spring","2 of 12 advertisers name a tint, and searches peak April to June.","Creator ads showing the shade on skin, timed for spring."]];
+$('wins').innerHTML=W.map(([h,e,t],i)=>`<details ${i?'':'open'} class="wn"><summary>${i+1}. ${esc(h)}</summary><p><b>Evidence:</b> ${esc(e)}</p><p><b>First test:</b> ${esc(t)}</p></details>`).join('');
+document.querySelectorAll('.dw aside button').forEach(b=>b.addEventListener('click',()=>{const v=b.dataset.v;document.querySelectorAll('.dw aside button').forEach(x=>x.classList.toggle('on',x===b));$('mapv').hidden=v!='map';$('adsv').hidden=v!='ads';$('winv').hidden=v!='win';if(v=='map')map()}));
+map();
 }
 </script>
 </body></html>
