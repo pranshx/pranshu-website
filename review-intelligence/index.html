@@ -373,7 +373,7 @@ p{margin:0}
 <div class="lab"><b>Tool I built</b><span class="mono">Market whitespace</span></div>
 <h1>Find the gap <em>nobody in the category owns.</em></h1>
 <p class="dek">Review Intelligence reads what buyers say and what brands advertise, then shows the position no one holds. Here it is on US tinted sunscreen: 15 brands, 519 Reddit comments, Amazon review tags and every brand's Meta ads.</p>
-<p class="mono by">By Pranshu Mittal · Built with Claude Code · Python, Playwright</p>
+<p class="mono by">By Pranshu Mittal · Built with Claude Code · Apify, Bright Data, BERT</p>
 </div></div>
 </div>
 
@@ -406,9 +406,9 @@ p{margin:0}
 </section>
 <section id="x2"><span class="mono k">02 / How I built it</span><h2>Built with Claude Code, <em>checked by me.</em></h2>
 <div class="stp">
-<div><span class="mono">Step 1</span><h3>Collect</h3><p>APIs and scrapers pull reviews, comments, brand pages, prices and Meta ads into one dataset.</p></div>
+<div><span class="mono">Step 1</span><h3>Collect</h3><p>Apify and Bright Data pull reviews, brand pages and prices, alongside Reddit comments and the Meta Ad Library, into one dataset.</p></div>
 <div><span class="mono">Step 2</span><h3>Clean</h3><p>Duplicate seller listings are merged by product, so pooled reviews aren't counted twice, and coupon spam is filtered out of Reddit.</p></div>
-<div><span class="mono">Step 3</span><h3>Model</h3><p>A machine learning model groups the comments into themes and scores how buyers feel about each one.</p></div>
+<div><span class="mono">Step 3</span><h3>Model</h3><p>BERT and a small local AI model tag and sum up the reviews by theme and sentiment.</p></div>
 <div><span class="mono">Step 4</span><h3>Insight</h3><p>Themes are set against each brand's price and ads, so the needs nobody meets stand out.</p></div>
 </div>
 <p>Every number links back to the page or comment it came from.</p>
