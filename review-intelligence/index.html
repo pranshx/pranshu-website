@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Review Intelligence case study</title>
-<meta name="claude:search" content="A portfolio case study for Review Intelligence, a tool that reads Amazon, Flipkart and Reddit reviews and turns them into themes, sentiment and a competitor view. It opens with a tilted interactive dashboard on a peach panel, where you switch sources and click themes to read reviews, then short sections on what it does, how it was built, time saved and results. Warm off-white page with serif headings and an orange accent.">
+<meta name="claude:search" content="A portfolio case study for Review Intelligence, a tool that reads a category's reviews on Amazon, Flipkart and Reddit to find market whitespace: buyer needs that no brand meets. It opens with a tilted interactive dashboard on a peach panel with a brand by need heatmap, an opportunity panel and a price-band gap view, then short sections on what it does, how it was built, time saved and results.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;1,6..72,500&family=IBM+Plex+Mono:wght@400&family=Caveat:wght@500&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
@@ -345,71 +345,68 @@ p{margin:0}
 .case p{font-size:17px}
 .stage{padding:8px 0 clamp(36px,5vw,64px)}
 .more{font:inherit;font-size:12.5px;background:none;border:1px solid #ddd;border-radius:999px;padding:6px 14px;cursor:pointer;color:#333;min-height:34px;justify-self:start}
+.hm td,.hm th{text-align:center}.hm td:first-child,.hm th:first-child{text-align:left}
+.hm tbody tr{cursor:pointer}.hm tr.sel td:first-child{box-shadow:inset 3px 0 0 #c8441b;font-weight:600}
+.gp{font-size:10px;font-weight:600;color:#a23a17;background:#fde9de;border-radius:99px;padding:1px 6px;margin-left:4px}
+.lg span.g::before{background:#d6efe0}.lg span.r::before{background:#f5c4ab}
+.opp .ot{font-family:var(--serif);font-size:20px;line-height:1.2;color:#1a1a1f;margin-bottom:10px}
+.pr{display:grid;grid-template-columns:7em minmax(0,1fr) 3.5em;gap:8px;align-items:center;font-size:12.5px;margin-bottom:4px}
+.t2{height:10px;background:#f1efe9;border-radius:5px;overflow:hidden;display:block}.t2 i{display:block;height:100%;background:#16161a;border-radius:5px}.t2 i.r{background:#c8441b}
+.pr em{font-style:normal;color:#888;text-align:right}
+[hidden]{display:none!important}
 </style></head>
 <body id="top">
 <header class="chead"><div class="wrap"><span class="logo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.2 6.8H21l-5.5 4 2.1 6.7L12 15.4 6.4 19.5l2.1-6.7L3 8.8h6.8z"/></svg>Pranshu Mittal</span><div class="right"><span class="mono">Case study · Dec 2026</span></div></div></header>
 <main id="main">
 <div class="wrap">
 <div class="chero solo"><div>
-<div class="lab"><b>Tool I built</b><span class="mono">Consumer research</span></div>
-<h1>Same product. <em>Two very different ratings.</em></h1>
-<p class="dek">Review Intelligence reads a whole category's reviews on Amazon, Flipkart and Reddit, removes duplicates and spam, and shows what customers really think.</p>
+<div class="lab"><b>Tool I built</b><span class="mono">Market whitespace</span></div>
+<h1>Find the gap <em>nobody in the category owns.</em></h1>
+<p class="dek">Review Intelligence reads a whole category's reviews on Amazon, Flipkart and Reddit and shows the needs buyers keep raising that no brand meets yet.</p>
 <p class="mono by">By Pranshu Mittal · Built with Claude Code · Python, Playwright</p>
 </div></div>
 </div>
 
 <section class="stage" aria-label="The dashboard"><div class="wrap">
 <div class="stagebox peach">
-<span class="note"><small>Same product</small><b>4.34 vs 2.62</b></span>
+<span class="note"><small>Open gaps found</small><b>3</b></span>
 <div class="dui">
 <div class="dw">
-<aside><b>Review Intelligence</b><button class="on" data-v="all">All sources</button><button data-v="amz">Amazon</button><button data-v="fk">Flipkart</button><button data-v="rd">Reddit</button></aside>
+<aside><b>Review Intelligence</b><button class="on" data-v="map">Whitespace map</button><button data-v="price">Price gaps</button></aside>
 <main>
-<div class="dt"><h4>Protein bars, India · <span id="src">all sources</span></h4><small>Click a theme to read the reviews behind it</small></div>
+<div class="dt"><h4>Protein bars, India</h4><small>Amazon · Flipkart · Reddit</small></div>
 <div class="dk" id="kpis"></div>
-<div class="dg">
-<div class="dc"><h5>What reviewers talk about</h5><div id="themes"></div><div class="lg"><span>Positive</span><span class="r">Negative</span></div></div>
-<div class="dc"><h5>RiteBite Daily, average rating</h5><div class="sp"><div><b>4.34</b><span>Flipkart</span></div><div class="lo"><b>2.62</b><span>Amazon</span></div></div><p>Flagged: a gap this wide means the platforms are hearing from different buyers, or one listing has a problem.</p></div>
+<div class="dg" id="mapv">
+<div class="dc"><h5>How well each brand meets each need</h5><div style="overflow-x:auto"><table class="ct hm" id="hm"></table></div><div class="lg"><span class="g">Buyers happy</span><span class="r">Buyers unhappy</span></div><p class="hint" style="margin-top:6px">Click a need to see the gap.</p></div>
+<div class="dc opp" id="opp"></div>
 </div>
-<div class="dg">
-<div class="dc"><h5>Competitor view</h5><div style="overflow-x:auto"><table class="ct"><thead><tr><th>Brand</th><th class="n">Rating</th><th>Top complaint</th></tr></thead><tbody id="comp"></tbody></table></div></div>
-<div class="dc"><h5 id="qh">In their words: Texture</h5><div id="quotes"></div></div>
-</div>
+<div class="dc" id="pricev" hidden><h5>Where buyers ask, and where brands sell</h5><div id="pb"></div><div class="lg"><span>Buyer mentions</span><span class="r">Products on sale</span></div></div>
 <div class="au" id="trail"></div>
 </main>
 </div>
-<span class="cap">Which rating would you trust?</span>
+<span class="cap">Which need does nobody meet?</span>
 </div>
 </div>
-<p class="samp">Sample numbers and hidden brand names. The RiteBite Daily rating split is a real finding from the tool.</p>
+<p class="samp">Sample data: invented numbers and hidden brand names.</p>
 </div></section>
 
 <div class="wrap">
 <div class="body" style="padding-top:8px">
 <aside class="toc"><span class="mono">In this case study</span><ol><li><a href="#x1"><span>01</span>What it does</a></li><li><a href="#x2"><span>02</span>How I built it</a></li><li><a href="#x5"><span>03</span>Time it saved</a></li><li><a href="#x6"><span>04</span>How it helped</a></li></ol></aside>
 <article class="case">
-
-<section id="x1"><span class="mono k">01 / What it does</span><h2>The evidence is public. <em>Reading it isn't.</em></h2>
-<p>Thousands of reviews sit across three platforms. The tool reads them all, sorts them into themes and sentiment, and links every number back to the reviews behind it.</p>
+<section id="x1"><span class="mono k">01 / What it does</span><h2>The gap is in the reviews. <em>Reading them isn't easy.</em></h2>
+<p>Buyers say what they miss in thousands of reviews across every brand in a category. The tool reads them all, groups them into needs, and shows which needs no brand is meeting, so a founder can see where there is room to launch.</p>
 </section>
-
 <section id="x2"><span class="mono k">02 / How I built it</span><h2>Built with Claude Code, <em>checked by me.</em></h2>
-<div class="flow"><span>Scrape Amazon, Flipkart, Reddit</span><i>→</i><span>Remove duplicates and spam</span><i>→</i><span>Tag themes and sentiment</span><i>→</i><span>Dashboard</span></div>
-<p>Python and Playwright for the scrapers. Along the way I caught Flipkart counting the same reviews twice and Reddit returning coupon spam, and fixed both.</p>
+<div class="flow"><span>Scrape Amazon, Flipkart, Reddit</span><i>→</i><span>Remove duplicates and spam</span><i>→</i><span>Group into needs and sentiment</span><i>→</i><span>Whitespace map</span></div>
+<p>Along the way I caught Flipkart counting the same reviews twice and Reddit returning coupon spam, and fixed both before any gap was counted.</p>
 </section>
-
-
-
-
-
 <section id="x5"><span class="mono k">03 / Time it saved</span><h2>A week of reading, <em>gone.</em></h2>
 <div class="tbig"><div><b>~5 days</b><span>Saved each month</span></div><div><b>~40 hrs</b><span>Of reading and tagging</span></div><div><b>3</b><span>Sources in one run</span></div></div>
 </section>
-
-<section id="x6"><span class="mono k">04 / How it helped</span><h2>A rating became <em>a question.</em></h2>
-<p>One platform alone would have told two opposite stories about the same product. Side by side, the split showed where to look. The next step, a plain go or no-go verdict, grew into my own product, Unhalt.</p>
+<section id="x6"><span class="mono k">04 / How it helped</span><h2>From a hunch <em>to an opening with proof.</em></h2>
+<p>Each gap comes with the reviews behind it, so a launch idea starts from what buyers asked for. The next step, a plain go or no-go verdict, grew into my own product, Unhalt.</p>
 </section>
-
 </article></div>
 </div>
 </main>
@@ -421,22 +418,27 @@ p{margin:0}
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=id=>document.getElementById(id);
-const D={
-all:{n:"all sources",k:[8420,12,3,640],t:[["Taste",1820,78],["Texture",1240,41],["Price and value",980,36],["Sugar",760,52],["Packaging",540,22],["Freshness",410,30]],tr:[9270,640,210,8420]},
-amz:{n:"Amazon",k:[4310,12,1,410],t:[["Taste",900,72],["Texture",700,34],["Price and value",520,31],["Sugar",380,47],["Packaging",330,18],["Freshness",260,26]],tr:[4820,410,100,4310]},
-fk:{n:"Flipkart",k:[3260,11,1,230],t:[["Taste",760,84],["Texture",440,50],["Price and value",380,44],["Sugar",250,58],["Packaging",190,28],["Freshness",130,36]],tr:[3510,230,20,3260]},
-rd:{n:"Reddit",k:[850,9,1,0],t:[["Taste",160,70],["Texture",100,38],["Price and value",80,30],["Sugar",130,46],["Packaging",20,40],["Freshness",20,35]],tr:[1940,0,1090,850]}};
-const Q={"Taste":["Chocolate one tastes like a proper dessert.","Flavour is fine, aftertaste is not."],"Texture":["Tastes great but it is like chewing a brick by evening.","Softer than the last batch I bought."],"Price and value":["Good protein for the price.","Too small for what it costs."],"Sugar":["I wish it had less sugar.","Finally one without a sugar crash."],"Packaging":["Arrived half melted, the box was fine though.","Wrapper tears badly."],"Freshness":["Expiry was two months away, fine for me.","Tasted stale, check the date."]};
-let cur='all',th='Texture';
-const draw=()=>{const d=D[cur];$('src').textContent=d.n;
-$('kpis').innerHTML=[["reviews analysed",d.k[0]],["products",d.k[1]],["sources",d.k[2]],["duplicates removed",d.k[3]]].map(([s,b])=>`<div><b>${b.toLocaleString('en-IN')}</b><span>${s}</span></div>`).join('');
-const mx=Math.max(...d.t.map(t=>t[1]));
-$('themes').innerHTML=d.t.map(([n,c,p])=>`<button class="tr${n==th?' sel':''}" data-t="${esc(n)}"><span>${esc(n)}</span><span class="t" style="width:${c/mx*100}%"><i class="p" style="width:${p}%"></i><i class="n" style="width:${100-p}%"></i></span><em>${c.toLocaleString('en-IN')}</em></button>`).join('');
-$('trail').innerHTML=[`${d.tr[0].toLocaleString('en-IN')} collected`,`${d.tr[1].toLocaleString('en-IN')} duplicates removed`,`${d.tr[2].toLocaleString('en-IN')} spam dropped`,`${d.tr[3].toLocaleString('en-IN')} analysed`].map((t,i)=>`${i?'<i>→</i>':''}<span class="${i==3?'k':''}">${esc(t)}</span>`).join('');
-$('qh').textContent='In their words: '+th;$('quotes').innerHTML=Q[th].map(q=>`<p class="qt">${esc(q)}</p>`).join('');};
-document.querySelectorAll('.dw aside button').forEach(b=>b.addEventListener('click',()=>{cur=b.dataset.v;document.querySelectorAll('.dw aside button').forEach(x=>x.classList.toggle('on',x===b));draw()}));
-$('themes').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(b){th=b.dataset.t;draw()}});
-$('comp').innerHTML=[["Brand A","4.1","Too sweet"],["Brand B","3.7","Hard to chew"],["Brand C","3.4","Melted in transit"],["Brand D","3.2","Small for the price"]].map(r=>`<tr><td>${esc(r[0])}</td><td class="n">${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join('');
+const B=["Brand A","Brand B","Brand C","Brand D","Brand E"];
+const N=[
+{n:"Great taste",m:1820,s:[82,76,70,64,72]},
+{n:"High protein per rupee",m:980,s:[58,66,49,71,55]},
+{n:"Soft, easy to chew",m:1240,s:[31,28,36,24,33],gap:1,o:"A soft-bake bar that stays chewy all day",q:["Like chewing a brick by evening.","Good protein, but my jaw hurts after one."]},
+{n:"Low sugar",m:760,s:[34,41,29,38,26],gap:1,o:"A bar under 5 g of sugar that still tastes like a treat",q:["Wish it had less sugar.","Reads healthy, tastes like candy."]},
+{n:"Survives summer delivery",m:540,s:[22,30,18,27,25],gap:1,o:"Heat-proof packing for summer and long-distance delivery",q:["Arrived half melted.","Box fine, bar a puddle."]},
+{n:"Clean ingredients",m:610,s:[68,52,61,57,49]}];
+let sel=2,view='map';
+$('kpis').innerHTML=[["reviews analysed","8,420"],["brands compared","5"],["buyer needs found","6"],["open gaps","3"]].map(([s,b])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
+$('trail').innerHTML=["9,270 collected","640 duplicates removed","210 spam dropped","8,420 analysed"].map((t,i)=>`${i?'<i>→</i>':''}<span class="${i==3?'k':''}">${t}</span>`).join('');
+const col=v=>v>=60?'#d6efe0':v>=45?'#f3efe4':v>=35?'#fbe3d6':'#f5c4ab';
+const draw=()=>{
+$('hm').innerHTML=`<thead><tr><th>Need</th>${B.map(b=>`<th class="n">${b.replace('Brand ','')}</th>`).join('')}</tr></thead><tbody>`+N.map((x,i)=>`<tr data-i="${i}" class="${i==sel?'sel':''}"><td>${esc(x.n)}${x.gap?' <b class="gp">gap</b>':''}</td>${x.s.map(v=>`<td class="n" style="background:${col(v)}">${v}</td>`).join('')}</tr>`).join('')+'</tbody>';
+const x=N[sel],best=Math.max(...x.s);
+$('opp').innerHTML=x.gap?`<h5>Opportunity</h5><p class="ot">${esc(x.o)}</p><div class="sp"><div><b>${x.m.toLocaleString('en-IN')}</b><span>reviews mention it</span></div><div class="lo"><b>${best}</b><span>best brand's score of 100</span></div></div>${x.q.map(q=>`<p class="qt">${esc(q)}</p>`).join('')}`:`<h5>${esc(x.n)}</h5><p>Already met: the best brand scores ${best} of 100, so this is not open space.</p><p class="hint" style="margin-top:8px">Pick a row marked gap.</p>`};
+$('hm').addEventListener('click',e=>{const r=e.target.closest('tr[data-i]');if(r){sel=+r.dataset.i;draw()}});
+const P=[["Under ₹50",1450,2],["₹50 to ₹80",1180,9],["₹80 to ₹120",620,14],["Over ₹120",240,6]];
+const mx=Math.max(...P.map(p=>p[1]));const mp=Math.max(...P.map(p=>p[2]));
+$('pb').innerHTML=P.map(([n,m,c])=>`<div class="pr"><span>${n}</span><span class="t2"><i style="width:${m/mx*100}%"></i></span><em>${m.toLocaleString('en-IN')}</em><span></span><span class="t2"><i class="r" style="width:${c/mp*100}%"></i></span><em>${c}</em></div>`).join('')+'<p style="margin-top:8px">Most asks come from the under ₹50 band, where only 2 products sell.</p>';
+document.querySelectorAll('.dw aside button').forEach(b=>b.addEventListener('click',()=>{view=b.dataset.v;document.querySelectorAll('.dw aside button').forEach(x=>x.classList.toggle('on',x===b));$('mapv').hidden=view!='map';$('pricev').hidden=view!='price'}));
 draw();
 }
 </script>
