@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Review Intelligence case study</title>
-<meta name="claude:search" content="A portfolio case study for Review Intelligence, a tool that reads Amazon, Flipkart and Reddit reviews and turns them into themes, sentiment and a competitor view. It opens with a tilted interactive dashboard on a peach panel, where you switch sources and click themes to read reviews, then numbered sections on the problem, the build, data checks, tools, time saved and results. Warm off-white page with serif headings and an orange accent.">
+<meta name="claude:search" content="A portfolio case study for Review Intelligence, a tool that reads Amazon, Flipkart and Reddit reviews and turns them into themes, sentiment and a competitor view. It opens with a tilted interactive dashboard on a peach panel, where you switch sources and click themes to read reviews, then short sections on what it does, how it was built, time saved and results. Warm off-white page with serif headings and an orange accent.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;1,6..72,500&family=IBM+Plex+Mono:wght@400&family=Caveat:wght@500&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
@@ -337,6 +337,14 @@ p{margin:0}
 .sp b{display:block;font-family:var(--serif);font-weight:500;font-size:30px;line-height:1}
 .sp .lo b{color:#c8441b}
 .sp span{font-size:11.5px;color:#888}
+:root,:root[data-theme=dark],:root[data-theme=light]{color-scheme:light}
+.chero.solo{padding:24px 0 28px}
+.chero.solo h1{font-size:clamp(40px,5vw,64px);margin:14px 0 16px}
+.case section{padding-bottom:8px}
+.case h2{font-size:clamp(28px,3.2vw,40px);margin:10px 0 14px}
+.case p{font-size:17px}
+.stage{padding:8px 0 clamp(36px,5vw,64px)}
+.more{font:inherit;font-size:12.5px;background:none;border:1px solid #ddd;border-radius:999px;padding:6px 14px;cursor:pointer;color:#333;min-height:34px;justify-self:start}
 </style></head>
 <body id="top">
 <header class="chead"><div class="wrap"><span class="logo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.2 6.8H21l-5.5 4 2.1 6.7L12 15.4 6.4 19.5l2.1-6.7L3 8.8h6.8z"/></svg>Pranshu Mittal</span><div class="right"><span class="mono">Case study · Dec 2026</span></div></div></header>
@@ -345,7 +353,7 @@ p{margin:0}
 <div class="chero solo"><div>
 <div class="lab"><b>Tool I built</b><span class="mono">Consumer research</span></div>
 <h1>Same product. <em>Two very different ratings.</em></h1>
-<p class="dek">Review Intelligence reads Amazon, Flipkart and Reddit reviews for a whole category, catches the duplicates and spam, and shows what customers really think, so a founder can decide whether to launch without reading thousands of reviews by hand.</p>
+<p class="dek">Review Intelligence reads a whole category's reviews on Amazon, Flipkart and Reddit, removes duplicates and spam, and shows what customers really think.</p>
 <p class="mono by">By Pranshu Mittal · Built with Claude Code · Python, Playwright</p>
 </div></div>
 </div>
@@ -378,38 +386,28 @@ p{margin:0}
 
 <div class="wrap">
 <div class="body" style="padding-top:8px">
-<aside class="toc"><span class="mono">In this case study</span><ol><li><a href="#x1"><span>01</span>The problem</a></li><li><a href="#x2"><span>02</span>How I built it</a></li><li><a href="#x3"><span>03</span>Getting the numbers right</a></li><li><a href="#x4"><span>04</span>Tools I used</a></li><li><a href="#x5"><span>05</span>Time it saved</a></li><li><a href="#x6"><span>06</span>How it helped</a></li></ol></aside>
+<aside class="toc"><span class="mono">In this case study</span><ol><li><a href="#x1"><span>01</span>What it does</a></li><li><a href="#x2"><span>02</span>How I built it</a></li><li><a href="#x5"><span>03</span>Time it saved</a></li><li><a href="#x6"><span>04</span>How it helped</a></li></ol></aside>
 <article class="case">
 
-<section id="x1"><span class="mono k">01 / The problem</span><h2>The evidence is public. <em>Reading it isn't.</em></h2>
-<p>Before launching in a category, the most useful evidence is already out there: what buyers praise and complain about in reviews. But one category can have thousands of reviews across Amazon, Flipkart and Reddit, and reading and tagging them by hand took me days.</p>
-<p>Asking a chatbot doesn't fix it. It answers with confidence, but it hasn't read the reviews, so you can't check where any claim came from.</p>
+<section id="x1"><span class="mono k">01 / What it does</span><h2>The evidence is public. <em>Reading it isn't.</em></h2>
+<p>Thousands of reviews sit across three platforms. The tool reads them all, sorts them into themes and sentiment, and links every number back to the reviews behind it.</p>
 </section>
 
-<section id="x2"><span class="mono k">02 / How I built it</span><h2>Four steps, <em>one screen.</em></h2>
-<div class="stp" id="steps"></div>
+<section id="x2"><span class="mono k">02 / How I built it</span><h2>Built with Claude Code, <em>checked by me.</em></h2>
+<div class="flow"><span>Scrape Amazon, Flipkart, Reddit</span><i>→</i><span>Remove duplicates and spam</span><i>→</i><span>Tag themes and sentiment</span><i>→</i><span>Dashboard</span></div>
+<p>Python and Playwright for the scrapers. Along the way I caught Flipkart counting the same reviews twice and Reddit returning coupon spam, and fixed both.</p>
 </section>
 
-<section id="x3"><span class="mono k">03 / Getting the numbers right</span><h2>Review data lies <em>in quiet ways.</em></h2>
-<p>Flipkart lists the same product under several sellers but pools all its reviews under one product. My scraper visited each seller's listing, so the same reviews came in twice and doubled one brand's total. I changed the duplicate check to match on the product, not the listing link.</p>
-<p>Reddit search had a different problem: it kept returning coupon and deal posts in place of real discussion. The tool now filters those out before anything is counted.</p>
-<div class="call"><span class="mono k">Your call</span><h3>Same product. 4.34 on Flipkart, 2.62 on Amazon. Which do you trust?</h3><p>This came up for RiteBite Daily in my own runs.</p>
-<div class="opts" id="opts"><button type="button" class="opt">Flipkart</button><button type="button" class="opt">Amazon</button><button type="button" class="opt">Neither yet</button></div>
-<div class="ans" id="ans"><h4>Neither yet.</h4><p>A gap that big usually means the platforms are measuring different things: different sellers, different batches or pooled reviews. The tool flags the split and shows the reviews behind each number, so the decision is made with the evidence in front of you.</p></div></div>
+
+
+
+
+<section id="x5"><span class="mono k">03 / Time it saved</span><h2>A week of reading, <em>gone.</em></h2>
+<div class="tbig"><div><b>~5 days</b><span>Saved each month</span></div><div><b>~40 hrs</b><span>Of reading and tagging</span></div><div><b>3</b><span>Sources in one run</span></div></div>
 </section>
 
-<section id="x4"><span class="mono k">04 / Tools I used</span><h2>Built with AI, <em>checked by me.</em></h2>
-<div class="tools" id="tools"></div>
-<p>I designed the logic and the checks, and Claude Code wrote and debugged the code with me. Every number on the dashboard can be traced back to the reviews behind it.</p>
-</section>
-
-<section id="x5"><span class="mono k">05 / Time it saved</span><h2>A week of reading, <em>gone.</em></h2>
-<div class="tbig"><div><b>~5 days</b><span>Of review reading and tagging saved each month</span></div><div><b>~40 hrs</b><span>About 5 working days of 8 hours</span></div><div><b>3</b><span>Sources read in one run, not one at a time</span></div></div>
-</section>
-
-<section id="x6"><span class="mono k">06 / How it helped</span><h2>A rating became <em>a question.</em></h2>
-<p>Reading one platform alone would have told two opposite stories about the same product. Side by side, the split turned into something worth asking: who is buying where, and what is different about each listing.</p>
-<div class="panelnote peach"><p>It also showed me what the tool is really for. The value isn't more data, it's a clear call backed by evidence you can check. The next layer is a plain verdict, go or no-go, sized to how strong the evidence is. That has grown into Unhalt, my own product for testing business ideas.</p></div>
+<section id="x6"><span class="mono k">04 / How it helped</span><h2>A rating became <em>a question.</em></h2>
+<p>One platform alone would have told two opposite stories about the same product. Side by side, the split showed where to look. The next step, a plain go or no-go verdict, grew into my own product, Unhalt.</p>
 </section>
 
 </article></div>
@@ -439,10 +437,6 @@ $('qh').textContent='In their words: '+th;$('quotes').innerHTML=Q[th].map(q=>`<p
 document.querySelectorAll('.dw aside button').forEach(b=>b.addEventListener('click',()=>{cur=b.dataset.v;document.querySelectorAll('.dw aside button').forEach(x=>x.classList.toggle('on',x===b));draw()}));
 $('themes').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(b){th=b.dataset.t;draw()}});
 $('comp').innerHTML=[["Brand A","4.1","Too sweet"],["Brand B","3.7","Hard to chew"],["Brand C","3.4","Melted in transit"],["Brand D","3.2","Small for the price"]].map(r=>`<tr><td>${esc(r[0])}</td><td class="n">${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join('');
-$('steps').innerHTML=[["Step 1","Collect","Scrapers pull reviews and ratings from Amazon and Flipkart listings, plus Reddit posts about the category."],["Step 2","Clean","Duplicates, spam and off-topic posts are removed, and every removal is logged."],["Step 3","Sort","Each review is tagged by theme and marked positive or negative, so patterns show across brands."],["Step 4","Show","One dashboard holds themes, platform gaps, competitors and real quotes."]].map(([k,h,p])=>`<div><span class="mono">${k}</span><h3>${h}</h3><p>${p}</p></div>`).join('');
-$('tools').innerHTML=[["Claude Code","wrote and debugged the code"],["Python and Playwright","scrapers for Amazon, Flipkart, Reddit"],["Theme and sentiment tagging","per review"],["HTML dashboard","one screen per category"]].map(([b,s])=>`<span><b>${b}</b> · ${s}</span>`).join('');
-const opts=[...document.querySelectorAll('#opts .opt')];
-opts.forEach(o=>o.addEventListener('click',()=>{opts.forEach(x=>x.classList.toggle('on',x===o));$('ans').classList.add('show')}));
 draw();
 }
 </script>

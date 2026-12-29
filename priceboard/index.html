@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Priceboard case study</title>
-<meta name="claude:search" content="A portfolio case study for Priceboard, a tool that checks competitor prices, offers and listings on marketplaces every day, compares them with the previous day and with our own listing, and emails one PDF report. It opens with a tilted interactive dashboard on a mint panel where you pick a day and a marketplace, sort the price table and filter to changes. Then numbered sections on the problem, how it works, data sources, tools, time saved and results.">
+<meta name="claude:search" content="A portfolio case study for Priceboard, a tool that checks competitor prices, offers and listings on marketplaces every day, compares them with the previous day and with our own listing, and emails one PDF report. It opens with a tilted interactive dashboard on a mint panel where you pick a day and a marketplace, sort the price table and filter to changes, then short sections on what it does, how it was built, time saved and results.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;1,6..72,500&family=IBM+Plex+Mono:wght@400&family=Caveat:wght@500&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
@@ -337,6 +337,14 @@ p{margin:0}
 .sp b{display:block;font-family:var(--serif);font-weight:500;font-size:30px;line-height:1}
 .sp .lo b{color:#c8441b}
 .sp span{font-size:11.5px;color:#888}
+:root,:root[data-theme=dark],:root[data-theme=light]{color-scheme:light}
+.chero.solo{padding:24px 0 28px}
+.chero.solo h1{font-size:clamp(40px,5vw,64px);margin:14px 0 16px}
+.case section{padding-bottom:8px}
+.case h2{font-size:clamp(28px,3.2vw,40px);margin:10px 0 14px}
+.case p{font-size:17px}
+.stage{padding:8px 0 clamp(36px,5vw,64px)}
+.more{font:inherit;font-size:12.5px;background:none;border:1px solid #ddd;border-radius:999px;padding:6px 14px;cursor:pointer;color:#333;min-height:34px;justify-self:start}
 </style></head>
 <body id="top">
 <header class="chead"><div class="wrap"><span class="logo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.2 6.8H21l-5.5 4 2.1 6.7L12 15.4 6.4 19.5l2.1-6.7L3 8.8h6.8z"/></svg>Pranshu Mittal</span><div class="right"><span class="mono">Case study · Dec 2026</span></div></div></header>
@@ -345,7 +353,7 @@ p{margin:0}
 <div class="chero solo"><div>
 <div class="lab"><b>Tool I built</b><span class="mono">Pricing</span></div>
 <h1>Every competitor price, <em>before your first coffee.</em></h1>
-<p class="dek">Priceboard checks competitor listings, prices and offers on the marketplaces every day, compares them with the day before and with our own listing, and sends one PDF to the people who need it. Nobody has to open a single marketplace by hand.</p>
+<p class="dek">Priceboard checks competitor prices and offers on the marketplaces every day and sends one PDF to the people who need it.</p>
 <p class="mono by">By Pranshu Mittal · Marketplace APIs, Apify, Bright Data, Gmail</p>
 </div></div>
 </div>
@@ -361,6 +369,7 @@ p{margin:0}
 <div class="dk" id="kpis"></div>
 <div class="dt"><small>Click a column to sort. Rows in orange: a competitor is now cheaper than us.</small><label class="hint"><input type="checkbox" id="onlych"> Only show changes since yesterday</label></div>
 <div style="overflow-x:auto"><table class="ct"><thead><tr><th><button data-s="p">Our product</button></th><th>Site</th><th class="n"><button data-s="our">Our price</button></th><th><button data-s="c">Competitor</button></th><th class="n"><button data-s="cp">Their price</button></th><th>Their offer</th><th class="n"><button data-s="ch">vs yesterday</button></th><th class="n"><button data-s="gap">Gap to us</button></th></tr></thead><tbody id="rows"></tbody></table></div>
+<button type="button" class="more" id="more">Show all listings</button>
 <div class="mail"><span class="pdf">PDF</span><span><b>Daily price report, <span id="mday"></span></b><br>Sent automatically at 9:00 AM to the category, pricing and growth leads through Gmail</span></div>
 </main>
 </div>
@@ -372,35 +381,28 @@ p{margin:0}
 
 <div class="wrap">
 <div class="body" style="padding-top:8px">
-<aside class="toc"><span class="mono">In this case study</span><ol><li><a href="#x1"><span>01</span>The problem</a></li><li><a href="#x2"><span>02</span>How it works</a></li><li><a href="#x3"><span>03</span>Getting the data</a></li><li><a href="#x4"><span>04</span>Tools I used</a></li><li><a href="#x5"><span>05</span>Time it saved</a></li><li><a href="#x6"><span>06</span>How it helped</a></li></ol></aside>
+<aside class="toc"><span class="mono">In this case study</span><ol><li><a href="#x1"><span>01</span>What it does</a></li><li><a href="#x2"><span>02</span>How I built it</a></li><li><a href="#x5"><span>03</span>Time it saved</a></li><li><a href="#x6"><span>04</span>How it helped</a></li></ol></aside>
 <article class="case">
 
-<section id="x1"><span class="mono k">01 / The problem</span><h2>Prices move overnight. <em>Checking them didn't.</em></h2>
-<p>On a marketplace, a competitor can change a price or launch an offer at any hour. To keep up, someone had to open each marketplace every morning, find every competitor listing, note the price and the offer, and compare it with ours.</p>
-<p>That took one to two hours a day, and it was easy to miss a change or compare against the wrong listing.</p>
+<section id="x1"><span class="mono k">01 / What it does</span><h2>Prices move overnight. <em>Checking them didn't.</em></h2>
+<p>Someone used to open each marketplace every morning and note every competitor's price and offer next to ours. Priceboard does that on its own and shows what changed since yesterday.</p>
 </section>
 
-<section id="x2"><span class="mono k">02 / How it works</span><h2>Four steps, <em>every single day.</em></h2>
-<div class="stp" id="steps"></div>
+<section id="x2"><span class="mono k">02 / How I built it</span><h2>API first, <em>scraping for the rest.</em></h2>
+<div class="flow"><span>Marketplace APIs</span><i>+</i><span>Apify and Bright Data</span><i>→</i><span>Compare with yesterday and our listing</span><i>→</i><span>Daily PDF</span><i>→</i><span>Gmail</span></div>
+<p>It reads marketplace backend APIs where they exist, and Apify and Bright Data where they don't.</p>
 </section>
 
-<section id="x3"><span class="mono k">03 / Getting the data</span><h2>Use the API first. <em>Scrape only the rest.</em></h2>
-<p>Where a marketplace had a backend API, Priceboard read from it, which is faster and cleaner. Where there was no API, or it didn't give what we needed, it used Apify and Bright Data to read the public listing pages instead.</p>
-<div class="flow"><span>Marketplace APIs</span><i>+</i><span>Apify and Bright Data</span><i>→</i><span>Compare with yesterday and with our listing</span><i>→</i><span>Daily PDF</span><i>→</i><span>Gmail</span></div>
-<p>Every row in the report shows the competitor's listing, price and offer next to ours, and what changed since the day before, so the comparison is always like for like.</p>
+
+
+
+
+<section id="x5"><span class="mono k">03 / Time it saved</span><h2>Two hours back, <em>every day.</em></h2>
+<div class="tbig"><div><b>1.5 to 2 hrs</b><span>Saved each day</span></div><div><b>0</b><span>Marketplaces opened by hand</span></div><div><b>1</b><span>Report each morning</span></div></div>
 </section>
 
-<section id="x4"><span class="mono k">04 / Tools I used</span><h2>Built once, <em>runs on its own.</em></h2>
-<div class="tools" id="tools"></div>
-</section>
-
-<section id="x5"><span class="mono k">05 / Time it saved</span><h2>Two hours back, <em>every day.</em></h2>
-<div class="tbig"><div><b>1.5 to 2 hrs</b><span>Of manual price checking saved each day</span></div><div><b>0</b><span>Marketplaces anyone has to open by hand</span></div><div><b>1</b><span>Report, in everyone's inbox each morning</span></div></div>
-</section>
-
-<section id="x6"><span class="mono k">06 / How it helped</span><h2>From checking prices <em>to deciding on them.</em></h2>
-<p>Competitor listings, prices, offers and day-on-day changes sat in one place, and the right people got them without asking. The morning went into deciding what to do about a price move, not finding it.</p>
-<div class="panelnote mint"><p>The same pattern works for any business that sells against competitors online: watch the market every day, compare it with your own listing, and put the answer in front of the people who decide.</p></div>
+<section id="x6"><span class="mono k">04 / How it helped</span><h2>From finding price moves <em>to deciding on them.</em></h2>
+<p>Everything sat in one place, and the right people got it without asking.</p>
 </section>
 
 </article></div>
@@ -422,7 +424,7 @@ const comps=["Brand A","Brand B","Brand C"],sites=["Myntra","Ajio"];
 const offers=["None","10% off","Buy 2 get 1","Flat ₹200 off","Bank offer 5%"];
 const R=[];
 prods.forEach(([p,base])=>sites.forEach(s=>comps.forEach(c=>{if(rnd()<.35)return;let pr=base*(.95+rnd()*.25);const h=[];days.forEach(()=>{if(rnd()<.28)pr=pr*(.85+rnd()*.25);h.push({cp:Math.round(pr/10)*10-1,o:rnd()<.3?offers[1+Math.floor(rnd()*4)]:"None"})});R.push({p,s,c,our:base,h})})));
-let di=6,mk='all',sk='gap',dir=1;
+let di=6,mk='all',sk='gap',dir=1,all8=true;
 $('days').innerHTML=days.map((d,i)=>`<button data-i="${i}" class="${i==di?'on':''}">${d}</button>`).join('');
 const draw=()=>{$('day').textContent=days[di]+' Dec';$('mday').textContent=days[di]+' Dec';
 let rows=R.filter(r=>mk=='all'||r.s==mk).map(r=>{const t=r.h[di],y=di?r.h[di-1]:t;return{...r,cp:t.cp,o:t.o,ch:di?(t.cp-y.cp)/y.cp*100:0,gap:(t.cp-r.our)/r.our*100}});
@@ -431,13 +433,12 @@ rows.sort((a,b)=>(typeof a[sk]=='string'?a[sk].localeCompare(b[sk]):a[sk]-b[sk])
 const all=R.filter(r=>mk=='all'||r.s==mk).map(r=>{const t=r.h[di],y=di?r.h[di-1]:t;return{ch:t.cp-y.cp,cheap:t.cp<r.our,cut:di?(t.cp-y.cp)/y.cp*100:0}});
 const big=Math.min(0,...all.map(a=>a.cut));
 $('kpis').innerHTML=[["listings tracked",all.length],["prices changed since yesterday",all.filter(a=>a.ch).length],["competitors cheaper than us",all.filter(a=>a.cheap).length],["biggest overnight cut",big?big.toFixed(0)+'%':'none']].map(([s,b])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
+$('more').textContent=all8?`Show all ${rows.length} listings`:'Show fewer';$('more').hidden=rows.length<=8;if(all8)rows=rows.slice(0,8);
 $('rows').innerHTML=rows.map(r=>`<tr class="${r.cp<r.our?'hot':''}"><td>${esc(r.p)}</td><td>${esc(r.s)}</td><td class="n">${inr(r.our)}</td><td>${esc(r.c)}</td><td class="n">${inr(r.cp)}</td><td>${esc(r.o)}</td><td class="n ${r.ch<0?'dn':r.ch>0?'up':''}">${di&&r.ch?(r.ch>0?'+':'')+r.ch.toFixed(1)+'%':'–'}</td><td class="n">${(r.gap>0?'+':'')+r.gap.toFixed(0)}%</td></tr>`).join('')||'<tr><td colspan="8">No changes on this day.</td></tr>';};
 $('days').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(!b)return;di=+b.dataset.i;[...$('days').children].forEach(x=>x.classList.toggle('on',x===b));draw()});
 document.querySelectorAll('.dw aside button').forEach(b=>b.addEventListener('click',()=>{mk=b.dataset.m;document.querySelectorAll('.dw aside button').forEach(x=>x.classList.toggle('on',x===b));draw()}));
 document.querySelectorAll('th button').forEach(b=>b.addEventListener('click',()=>{const k=b.dataset.s;dir=k==sk?-dir:1;sk=k;draw()}));
-$('onlych').addEventListener('change',draw);
-$('steps').innerHTML=[["Step 1","Collect","Each morning it reads competitor listings, prices and offers from the marketplaces."],["Step 2","Compare","It checks every listing against the day before and against our own listing and offer."],["Step 3","Report","Everything goes into one PDF: listings, prices, offers and what changed."],["Step 4","Send","Gmail sends the PDF to the people who are cleared to see it. Nobody has to ask."]].map(([k,h,p])=>`<div><span class="mono">${k}</span><h3>${h}</h3><p>${p}</p></div>`).join('');
-$('tools').innerHTML=[["Marketplace backend APIs","where available"],["Apify and Bright Data","where there was no API"],["Daily comparison","vs yesterday and vs our listing"],["PDF report","one each morning"],["Gmail","sent to the right people"]].map(([b,s])=>`<span><b>${b}</b> · ${s}</span>`).join('');
+$('onlych').addEventListener('change',draw);$('more').addEventListener('click',()=>{all8=!all8;draw()});
 draw();
 }
 </script>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ads automation case study</title>
-<meta name="claude:search" content="A portfolio case study for a daily reporting automation that pulls sales from Shopify and spend from Meta Ads and Google Ads, then shows sales, ad spend, return on ad spend and margin after ads in one view. It opens with a tilted interactive dashboard on a yellow panel with tabs for channels and products, a period switch and a clickable 14-day chart. Then numbered sections on the problem, how it works, what it shows, tools and results.">
+<meta name="claude:search" content="A portfolio case study for a daily reporting automation that pulls sales from Shopify and spend from Meta Ads and Google Ads, then shows sales, ad spend, return on ad spend and margin after ads in one view. It opens with a tilted interactive dashboard on a yellow panel with tabs for channels and products, a period switch and a clickable 14-day chart, then short sections on what it does, how it was built and results.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;1,6..72,500&family=IBM+Plex+Mono:wght@400&family=Caveat:wght@500&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
@@ -337,6 +337,14 @@ p{margin:0}
 .sp b{display:block;font-family:var(--serif);font-weight:500;font-size:30px;line-height:1}
 .sp .lo b{color:#c8441b}
 .sp span{font-size:11.5px;color:#888}
+:root,:root[data-theme=dark],:root[data-theme=light]{color-scheme:light}
+.chero.solo{padding:24px 0 28px}
+.chero.solo h1{font-size:clamp(40px,5vw,64px);margin:14px 0 16px}
+.case section{padding-bottom:8px}
+.case h2{font-size:clamp(28px,3.2vw,40px);margin:10px 0 14px}
+.case p{font-size:17px}
+.stage{padding:8px 0 clamp(36px,5vw,64px)}
+.more{font:inherit;font-size:12.5px;background:none;border:1px solid #ddd;border-radius:999px;padding:6px 14px;cursor:pointer;color:#333;min-height:34px;justify-self:start}
 </style></head>
 <body id="top">
 <header class="chead"><div class="wrap"><span class="logo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.2 6.8H21l-5.5 4 2.1 6.7L12 15.4 6.4 19.5l2.1-6.7L3 8.8h6.8z"/></svg>Pranshu Mittal</span><div class="right"><span class="mono">Case study · Dec 2026</span></div></div></header>
@@ -345,7 +353,7 @@ p{margin:0}
 <div class="chero solo"><div>
 <div class="lab"><b>Tool I built</b><span class="mono">Growth reporting</span></div>
 <h1>Three dashboards, <em>one morning report.</em></h1>
-<p class="dek">This automation pulls the day's numbers from Shopify, Meta Ads and Google Ads every day, puts sales, ad spend and margins side by side, and shows what changed against yesterday and the month so far. Nobody has to copy numbers between tabs.</p>
+<p class="dek">It pulls sales from Shopify and spend from Meta and Google Ads every day, and puts them side by side with the margin left after ads.</p>
 <p class="mono by">By Pranshu Mittal · Shopify, Meta Ads, Google Ads</p>
 </div></div>
 </div>
@@ -371,34 +379,23 @@ p{margin:0}
 
 <div class="wrap">
 <div class="body" style="padding-top:8px">
-<aside class="toc"><span class="mono">In this case study</span><ol><li><a href="#x1"><span>01</span>The problem</a></li><li><a href="#x2"><span>02</span>How it works</a></li><li><a href="#x3"><span>03</span>What it shows</a></li><li><a href="#x4"><span>04</span>Tools I used</a></li><li><a href="#x6"><span>05</span>How it helped</a></li></ol></aside>
+<aside class="toc"><span class="mono">In this case study</span><ol><li><a href="#x1"><span>01</span>What it does</a></li><li><a href="#x2"><span>02</span>How I built it</a></li><li><a href="#x6"><span>03</span>How it helped</a></li></ol></aside>
 <article class="case">
 
-<section id="x1"><span class="mono k">01 / The problem</span><h2>The numbers lived <em>in three places.</em></h2>
-<p>Sales sat in Shopify, ad spend in Meta Ads and Google Ads. To see whether yesterday's spend paid off, someone had to open each one, copy the numbers into a sheet and work out the margins by hand, every day.</p>
-<p>By the time the sheet was ready, the morning was gone, and the numbers were easy to get wrong.</p>
+<section id="x1"><span class="mono k">01 / What it does</span><h2>The numbers lived <em>in three places.</em></h2>
+<p>Someone used to copy Shopify, Meta and Google numbers into a sheet every day to see if the spend paid off. Now one report shows sales, spend, return on ad spend and margin, by channel and product.</p>
 </section>
 
-<section id="x2"><span class="mono k">02 / How it works</span><h2>Pulled, joined, <em>ready by morning.</em></h2>
-<div class="stp" id="steps"></div>
+<section id="x2"><span class="mono k">02 / How I built it</span><h2>Pulled, joined, <em>ready by morning.</em></h2>
+<div class="flow"><span>Shopify</span><i>+</i><span>Meta Ads</span><i>+</i><span>Google Ads</span><i>→</i><span>Join by day</span><i>→</i><span>Daily report</span></div>
 </section>
 
-<section id="x3"><span class="mono k">03 / What it shows</span><h2>Spend next to sales, <em>always.</em></h2>
-<ul>
-<li>Sales, orders and order value for today, yesterday and the month so far.</li>
-<li>Ad spend, return on ad spend and cost per customer for Meta and Google separately.</li>
-<li>Margin left after product cost and ad spend, so a good sales day that lost money stands out.</li>
-<li>Every product's units and sales, with its daily average and change against the last seven days.</li>
-</ul>
-</section>
 
-<section id="x4"><span class="mono k">04 / Tools I used</span><h2>Built once, <em>runs every day.</em></h2>
-<div class="tools" id="tools"></div>
-</section>
 
-<section id="x6"><span class="mono k">05 / How it helped</span><h2>From collecting numbers <em>to reading them.</em></h2>
-<p>The team stopped copying numbers between tabs and started the day with one view of what sold, what it cost to sell and what was left. A campaign that was spending more for each order showed up the next morning, not at the end of the month.</p>
-<div class="panelnote butter"><p>The pattern carries over to any business that runs on daily numbers from several tools: pull them on a schedule, join them in one place, and show the change, not just the total.</p></div>
+
+
+<section id="x6"><span class="mono k">03 / How it helped</span><h2>From collecting numbers <em>to reading them.</em></h2>
+<p>The day starts with one view of what sold, what it cost and what was left, so a costly campaign shows up the next morning.</p>
 </section>
 
 </article></div>
@@ -435,8 +432,6 @@ document.querySelectorAll('.dw aside button').forEach(b=>b.addEventListener('cli
 $('per').addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(!b)return;p=b.dataset.p;[...$('per').children].forEach(x=>x.classList.toggle('on',x===b));draw()});
 $('chart').addEventListener('click',e=>{const g=e.target.closest('[data-i]');if(g){sel=+g.dataset.i;chart()}});
 const ro=new ResizeObserver(()=>{if(!$('chartbox').hidden)chart()});ro.observe($('chart'));
-$('steps').innerHTML=[["Step 1","Pull","Every day it pulls orders and sales from Shopify, and spend and results from Meta Ads and Google Ads."],["Step 2","Join","It puts them on one timeline, so each day's spend sits next to that day's sales."],["Step 3","Work out","It works out return on ad spend, cost per order and the margin left after ads."],["Step 4","Report","It shows today against yesterday and the month so far, by channel and by product."]].map(([k,h,q])=>`<div><span class="mono">${k}</span><h3>${h}</h3><p>${q}</p></div>`).join('');
-$('tools').innerHTML=[["Shopify","orders and sales"],["Meta Ads","spend and results"],["Google Ads","spend and results"],["Daily schedule","runs every day"],["Report","today, yesterday, month to date"]].map(([b,s])=>`<span><b>${b}</b> · ${s}</span>`).join('');
 prods();draw();
 }
 </script>
