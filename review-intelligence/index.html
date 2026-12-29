@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Review Intelligence case study</title>
-<meta name="claude:search" content="A portfolio case study for Review Intelligence, a tool that reads buyer comments and competitor ads to find market whitespace, shown on a sample study of US tinted sunscreen across 15 brands. It opens with a tilted interactive dashboard on a peach panel with a price against shades map, a view of ads against complaints and four openings, then short sections on what it does, how it was built, time saved and results.">
+<meta name="claude:search" content="A portfolio case study for Review Intelligence, a tool that reads buyer comments and competitor ads to find market whitespace, shown on a sample study of US tinted sunscreen across 15 brands. It opens with a tilted interactive dashboard on a peach panel with a price against shades map, a view of ads against complaints and four openings, then short sections on what it does, the collect, clean, model and insight pipeline, time saved and results.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;1,6..72,500&family=IBM+Plex+Mono:wght@400&family=Caveat:wght@500&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
@@ -405,8 +405,13 @@ p{margin:0}
 <p>The tool groups thousands of buyer comments into needs, maps each competitor's price and positioning from its pages and Meta ads, and shows where demand has no supply. In tinted sunscreen, shade range is the top complaint, yet only 2 of 12 brands even name a tint in their ads.</p>
 </section>
 <section id="x2"><span class="mono k">02 / How I built it</span><h2>Built with Claude Code, <em>checked by me.</em></h2>
-<div class="flow"><span>Reviews and comments</span><i>+</i><span>Brand pages and prices</span><i>+</i><span>Meta ads</span><i>→</i><span>Clean and group into needs</span><i>→</i><span>Whitespace view</span></div>
-<p>Every number links back to the page or comment it came from, and duplicate listings and spam are removed before anything is counted.</p>
+<div class="stp">
+<div><span class="mono">Step 1</span><h3>Collect</h3><p>APIs and scrapers pull reviews, comments, brand pages, prices and Meta ads into one dataset.</p></div>
+<div><span class="mono">Step 2</span><h3>Clean</h3><p>Duplicate seller listings are merged by product, so pooled reviews aren't counted twice, and coupon spam is filtered out of Reddit.</p></div>
+<div><span class="mono">Step 3</span><h3>Model</h3><p>A machine learning model groups the comments into themes and scores how buyers feel about each one.</p></div>
+<div><span class="mono">Step 4</span><h3>Insight</h3><p>Themes are set against each brand's price and ads, so the needs nobody meets stand out.</p></div>
+</div>
+<p>Every number links back to the page or comment it came from.</p>
 </section>
 <section id="x5"><span class="mono k">03 / Time it saved</span><h2>A week of reading, <em>gone.</em></h2>
 <div class="tbig"><div><b>~5 days</b><span>Saved each month</span></div><div><b>~40 hrs</b><span>Of reading and tagging</span></div><div><b>5</b><span>Sources in one run</span></div></div>
