@@ -242,3 +242,12 @@ p{margin:0}
 @media(max-width:520px){.bars.w .bar{grid-template-columns:minmax(0,1fr) 8.5em}}
 .case ol{padding-left:1.2em;display:grid;gap:10px;margin:14px 0}
 .call label.small{display:block;margin-top:12px}
+/* single hero print */
+.stack.solo .print.a{right:12%;width:68%;height:94%}
+.stack.solo .under{right:9%;width:70%;height:92%}
+/* numbered process steps */
+.steps{list-style:none;counter-reset:st;padding:0!important;margin:22px 0 28px!important;display:grid;gap:0!important;border-top:1px solid var(--line)}
+.steps li{counter-increment:st;display:grid;grid-template-columns:2.6em minmax(0,11em) minmax(0,1fr);gap:14px;padding:16px 0;border-bottom:1px solid var(--line);font-size:16px}
+.steps li::before{content:counter(st,decimal-leading-zero);font-family:var(--mono);font-size:13px;color:var(--acc);padding-top:3px}
+.steps b{font-weight:600}.steps span{color:var(--mute)}
+@media(max-width:600px){.steps li{grid-template-columns:2.2em minmax(0,1fr)}.steps span{grid-column:2}}
