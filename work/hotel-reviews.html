@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hotel review NLP · Pranshu Mittal</title>
+<meta name="description" content="Hotel review NLP. A case study of a tool built by Pranshu Mittal, with what it does, the numbers behind it and a decision exercise.">
+<meta name="description" content="Hotel review NLP. A case study of a tool built by Pranshu Mittal, with what it does, the numbers behind it and a decision exercise.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;1,6..72,500&family=IBM+Plex+Mono:wght@400&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="chead"><div class="wrap"><a href="../index.html#work">← Portfolio</a><div class="right"><a href="../index.html#contact">Get in touch</a></div></div></header>
+<main id="main">
+<div class="wrap">
+<a class="back" href="../index.html#work">← All projects</a>
+<div class="chero"><div><div class="lab"><b>Pipeline</b><span class="mono">Hospitality</span></div><h1>What do <em>20,755 hotel reviews</em> actually say?</h1><p class="dek">A scraper and NLP pipeline that turned guest reviews across six Delhi NCR micro-markets into themes and sentiment.</p><p class="mono by">By Pranshu Mittal · Built by me · Python, Playwright, Claude Code</p></div><div class="shot" style="padding:0"><div class="ui" style="transform:none"><div class="mock" aria-hidden="true"><aside><i></i><i></i><i></i><i></i></aside><main><div class="t">Guest themes</div><div class="kp"><div><b>20,755</b><span>Reviews</span></div><div><b>8</b><span>Themes</span></div><div><b>6</b><span>Zones</span></div></div><div class="bars"><i class="h" style="height:90%"></i><i class="" style="height:40%"></i><i class="" style="height:30%"></i><i class="" style="height:22%"></i><i class="" style="height:18%"></i><i class="" style="height:15%"></i><i class="" style="height:14%"></i><i class="" style="height:6%"></i></div><div class="rws"><i></i><i style="width:80%"></i><i style="width:60%"></i></div></main></div></div></div></div>
+<div class="body"><aside class="toc"><span class="mono">In this case study</span><ol><li><a href="#x1"><span>01</span>28,933 reviews to read</a></li><li><a href="#x2"><span>02</span>The pipeline</a></li></ol></aside>
+<article class="case">
+<div class="slot">Screenshot of the hotel dashboard goes here</div>
+<p>Built for the GMR Aerocity study at Ken Research, where it fed the zone by zone findings.</p>
+<section id="x1" class="rv"><span class="mono k">01 / 28,933 reviews to read</span><h2>28,933 reviews to read.</h2>
+<p>The brief was to find what guests praise and complain about across six Delhi NCR micro-markets. I scraped 28,933 Booking.com reviews from 57 hotels, then cleaned, de-duplicated and translated them down to 20,755 usable reviews.</p>
+<div class="call"><span class="mono k">Your call</span><h3>20,000 reviews and a deadline. How do you find the themes?</h3><p>You can't read them all.</p><div class="opts"><button type="button" class="opt">Keyword search</button><button type="button" class="opt">Read a sample of 500</button><button type="button" class="opt">Group them by meaning</button></div><div class="ans"><h4>Group by meaning, then rescue the rest.</h4><p>BERTopic grouped the reviews into 113 topics by meaning, so "staff was rude" and "the receptionist had an attitude" land together. I folded those into 8 themes. A keyword pass then caught what the model missed, cutting uncategorised reviews from 52% to 10.8%.</p></div></div>
+</section><section id="x2" class="rv"><span class="mono k">02 / The pipeline</span><h2>The pipeline.</h2>
+<div class="figs"><div><b>20,755</b><span>Reviews analysed</span></div><div><b>113 → 8</b><span>Topics folded into themes</span></div><div><b>52% → 10.8%</b><span>Uncategorised, after the second pass</span></div></div>
+<ul><li>Scraper for Booking.com reviews, plus a Google Trends pull for demand signals.</li><li>Cleaning, de-duplication and translation of non-English reviews.</li><li>Topic modelling, theme tagging and sentiment for every review.</li><li>Outputs: reports for four asset types, an interactive dashboard and a one-page brief.</li></ul>
+</section>
+<a class="nextp" href="../studies/quick-commerce.html"><div><span class="mono">Next</span><h3>Who pays for the ten minutes?</h3></div><span class="go"><svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a></article></div>
+</div>
+</main>
+<footer class="foot" id="contact"><div class="wrap">
+  <div class="talk"><h2>Let's <em>talk.</em></h2>
+    <div class="links"><a class="tl" href="mailto:pranshumittal7373@gmail.com">pranshumittal7373@gmail.com <svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg></a><button class="copy" type="button" data-copy="pranshumittal7373@gmail.com">Copy email</button><a class="tl" href="https://www.linkedin.com/in/pranshumittal01" target="_blank" rel="noopener">LinkedIn <svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg></a></div></div>
+  <div class="bot"><a href="../index.html">Pranshu Mittal</a><a href="#top">Back to top</a></div>
+</div></footer>
+
+<script src="../assets/site.js"></script>
+</body>
+</html>

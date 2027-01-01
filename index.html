@@ -1,112 +1,141 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pranshu Mittal</title>
-<meta name="description" content="Pranshu Mittal's portfolio is being rebuilt.">
-<style>
-  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
-  canvas { position: fixed; inset: 0; width: 100vw; height: 100vh;
-           image-rendering: pixelated; image-rendering: crisp-edges; }
-  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
-</style>
+<meta name="description" content="Pranshu Mittal, growth and strategy generalist in Delhi NCR. Tools he built for category and growth teams, strategy studies on Indian consumer markets, and his work at Ken Research and Bellavita.">
+<meta name="description" content="Pranshu Mittal, growth and strategy generalist in Delhi NCR. Tools he built for category and growth teams, strategy studies on Indian consumer markets, and">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;1,6..72,500&family=IBM+Plex+Mono:wght@400&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
-<body>
-<h1 class="sr">Portfolio under build. Back soon.</h1>
-<canvas id="screen" aria-hidden="true"></canvas>
-<script>
-(() => {
-  const LINES = ["PORTFOLIO", "UNDER BUILD"];
-  const SUB = "back soon.";
-  const TYPE_MS = 110, LINE_PAUSE_MS = 450, BLINK_MS = 530;
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.2 6.8H21l-5.5 4 2.1 6.7L12 15.4 6.4 19.5l2.1-6.7L3 8.8h6.8z"/></svg>Pranshu Mittal</a>
+  <nav aria-label="Main"><a href="#work">Projects</a><a href="#studies">Studies</a><a href="#about">About</a></nav>
+  <a class="pill" href="#contact">Get in touch <svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg></a>
+</div></header>
+<main id="main">
 
-  const screen = document.getElementById("screen");
-  const out = screen.getContext("2d");
-  const low = document.createElement("canvas");   // drawn small, scaled up = pixelated
-  const ctx = low.getContext("2d");
-  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+<section class="hero"><div class="wrap">
+  <div class="rv">
+    <h1>I look for what's <em>actually true.</em></h1>
+    <p class="intro">I'm Pranshu, a growth and strategy generalist in Delhi. I dig into consumer markets, automate the repetitive parts, and come back with a decision.</p>
+    <div class="acts"><a class="btn" href="#work">Explore my work <svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a><a class="tl" href="https://www.linkedin.com/in/pranshumittal01" target="_blank" rel="noopener">LinkedIn <svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg></a></div>
+    <a class="was" href="#experience">Worked at Ken Research &amp; Bellavita <svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a>
+  </div>
+  <div class="stack rv" aria-label="Photos of Pranshu">
+    <span class="under"></span>
+    <div class="print a"><img src="assets/pranshu.jpg" alt="Pranshu Mittal smiling outdoors" width="900" height="900"></div>
+    <div class="print b"><img src="assets/aerocity.jpg" alt="Pranshu at Aerocity, Delhi, at night" width="900" height="1200"><span class="cap">Delhi NCR</span></div>
+  </div>
+</div></section>
 
-  let typed = reduce ? LINES.join("").length + SUB.length : 0;
-  const total = LINES.join("").length + SUB.length;
-  let pixel = 6;
+<section class="band" id="work"><div class="wrap">
+  <div class="sh rv"><h2>Projects<span class="dot">.</span></h2><a href="#studies">6 strategy studies <svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a></div>
+  <article class="panel peach rv"><div>
+  <span class="mono"><span class="num">01</span>Tool I built / Pricing</span>
+  <h3>Priceboard</h3><p>Checks every competitor price and offer on the marketplaces each morning, and sends one PDF to the people who set prices.</p>
+  <div class="acts"><a class="btn" href="priceboard/">Try it <svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></div></div>
+  <a class="shot" href="priceboard/" aria-label="Open Priceboard"><span class="note"><small>Saved every day</small><b>1.5 to 2 hrs</b></span>
+  <div class="ui"><div class="mock" aria-hidden="true"><aside><i></i><i></i><i></i><i></i></aside><main><div class="t">Competitor prices</div><div class="kp"><div><b>Daily</b><span>Check</span></div><div><b>9:00</b><span>PDF sent</span></div><div><b>Live</b><span>Try it</span></div></div><div class="bars"><i class="" style="height:60%"></i><i class="" style="height:45%"></i><i class="" style="height:80%"></i><i class="" style="height:35%"></i><i class="" style="height:70%"></i><i class="h" style="height:90%"></i><i class="" style="height:50%"></i></div><div class="rws"><i></i><i style="width:80%"></i><i style="width:60%"></i></div></main></div><span class="cap">Who moved overnight?</span></div></a></article><article class="panel mint rv"><div>
+  <span class="mono"><span class="num">02</span>Tool I built / Category whitespace</span>
+  <h3>Review intelligence</h3><p>Reads what buyers say and what brands advertise, then shows the position nobody in the category holds.</p>
+  <div class="acts"><a class="btn" href="review-intelligence/">Try it <svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></div></div>
+  <a class="shot" href="review-intelligence/" aria-label="Open Review intelligence"><span class="note"><small>Working days saved</small><b>~5 a month</b></span>
+  <div class="ui"><div class="mock" aria-hidden="true"><aside><i></i><i></i><i></i><i></i></aside><main><div class="t">Category whitespace</div><div class="kp"><div><b>15</b><span>Brands</span></div><div><b>519</b><span>Reddit comments</span></div><div><b>2 of 12</b><span>Ads name a tint</span></div></div><div class="bars"><i class="" style="height:40%"></i><i class="" style="height:65%"></i><i class="" style="height:30%"></i><i class="" style="height:80%"></i><i class="" style="height:55%"></i><i class="h" style="height:90%"></i><i class="" style="height:45%"></i></div><div class="rws"><i></i><i style="width:80%"></i><i style="width:60%"></i></div></main></div><span class="cap">Where is the open space?</span></div></a></article><article class="panel butter rv"><div>
+  <span class="mono"><span class="num">03</span>Tool I built / Growth reporting</span>
+  <h3>Ads automation</h3><p>Pulls Shopify sales and Meta and Google ad spend every day into one report, with the margin left after ads.</p>
+  <div class="acts"><a class="btn" href="ads-automation/">Try it <svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></div></div>
+  <a class="shot" href="ads-automation/" aria-label="Open Ads automation"><span class="note"><small>Sources joined</small><b>3 in 1</b></span>
+  <div class="ui"><div class="mock" aria-hidden="true"><aside><i></i><i></i><i></i><i></i></aside><main><div class="t">Spend vs sales</div><div class="kp"><div><b>Shopify</b><span>Sales</span></div><div><b>Meta</b><span>Spend</span></div><div><b>Google</b><span>Spend</span></div></div><div class="bars"><i class="" style="height:50%"></i><i class="" style="height:70%"></i><i class="" style="height:40%"></i><i class="" style="height:85%"></i><i class="" style="height:60%"></i><i class="" style="height:75%"></i><i class="h" style="height:95%"></i></div><div class="rws"><i></i><i style="width:80%"></i><i style="width:60%"></i></div></main></div><span class="cap">Did yesterday's spend pay off?</span></div></a></article>
+</div></section>
 
-  function resize() {
-    const dpr = window.devicePixelRatio || 1;
-    screen.width = Math.round(innerWidth * dpr);
-    screen.height = Math.round(innerHeight * dpr);
-    pixel = Math.max(3, Math.round(Math.min(innerWidth, innerHeight) / 140)) * dpr;
-    low.width = Math.ceil(screen.width / pixel);
-    low.height = Math.ceil(screen.height / pixel);
-    draw();
-  }
+<section class="band" id="studies"><div class="wrap">
+  <div class="vol"><div class="vh rv"><div><span class="mono">Studies / Vol. 03</span><h2>Who pays for <em>convenience?</em></h2></div><p>Ten-minute groceries and free delivery look cheap. I followed where the cost went.</p></div><div class="grid2"><a class="st rv" href="studies/quick-commerce.html"><div class="art"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A shopping bag with a clock, moving fast"><rect width="320" height="200" fill="#f6c544"/><g fill="#fff" opacity=".9"><path d="M40 36l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/><path d="M276 150l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></g>
+  <path d="M40 150h70M30 132h50M48 114h40" stroke="#16161a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+  <path d="M118 74h112l-10 92H128z" fill="#e8492d" stroke="#16161a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M146 74c0-22 12-34 28-34s28 12 28 34" fill="none" stroke="#16161a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="174" cy="120" r="26" fill="#fff" stroke="#16161a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M174 104v16l11 8" fill="none" stroke="#16161a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M244 60l-14 26h14l-10 26" fill="none" stroke="#16161a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M110 176h140" stroke="#16161a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+  <div class="row mono"><b>Blinkit</b><span>Pricing</span></div>
+  <h3><span>Who pays for <em>the ten minutes?</em></span><span class="go"><svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></h3><p>A ₹20 small-cart fee is more than twelve times the profit on an average order.</p></a><a class="st rv" href="studies/free-delivery.html"><div class="art"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A receipt showing free delivery and a coin"><rect width="320" height="200" fill="#62c7b2"/><g fill="#fff" opacity=".9"><path d="M40 36l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/><path d="M276 150l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></g>
+  <path d="M104 30h112v150l-14-10-14 10-14-10-14 10-14-10-14 10-14-10-14 10z" fill="#fff" stroke="#16161a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M124 60h72M124 80h52M124 100h72" fill="none" stroke="#16161a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="124" y="146" font-family="Georgia,serif" font-size="30" font-weight="700" fill="#16161a">₹0</text>
+  <path d="M120 136l46-10" stroke="#e8492d" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="246" cy="118" r="24" fill="#f6c544" stroke="#16161a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><text x="236" y="127" font-family="Georgia,serif" font-size="24" font-weight="700" fill="#16161a">₹</text>
+  <path d="M60 150h30M50 132h26" stroke="#16161a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+  <div class="row mono"><b>Zomato</b><span>Memberships</span></div>
+  <h3><span>Free delivery has a price. <em>It moved.</em></span><span class="go"><svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></h3><p>Three in four orders ship free. The platform fee grew sevenfold.</p></a></div></div><div class="vol"><div class="vh rv"><div><span class="mono">Studies / Vol. 02</span><h2>What changed on <em>the shelf?</em></h2></div><p>The price on the front stayed still. Everything behind it moved.</p></div><div class="grid2"><a class="st rv" href="studies/ten-rupee-pack.html"><div class="art"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A biscuit pack shrinking while its ₹10 price stays"><rect width="320" height="200" fill="#f29ab0"/><g fill="#fff" opacity=".9"><path d="M40 36l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/><path d="M276 150l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></g>
+  <rect x="70" y="46" width="96" height="120" rx="8" fill="#fff" opacity=".55" stroke="#16161a" stroke-width="3" stroke-dasharray="8 8"/>
+  <rect x="160" y="62" width="88" height="104" rx="8" fill="#e8492d" stroke="#16161a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M160 82h88M160 146h88" stroke="#16161a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="204" cy="114" r="20" fill="#f6c544" stroke="#16161a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="198" cy="109" r="3" fill="#16161a"/><circle cx="211" cy="118" r="3" fill="#16161a"/><circle cx="200" cy="121" r="3" fill="#16161a"/>
+  <path d="M232 44l24 0 0 22-12 8-12-8z" fill="#fff" stroke="#16161a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><text x="234" y="62" font-family="Georgia,serif" font-size="13" font-weight="700" fill="#16161a">₹10</text>
+  <path d="M120 106h26m-8-8 8 8-8 8" fill="none" stroke="#16161a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+  <div class="row mono"><b>Britannia</b><span>Price architecture</span></div>
+  <h3><span>Your ₹10 biscuit <em>got smaller.</em></span><span class="go"><svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></h3><p>When tax fell, packs grew. When sugar rose, they shrank.</p></a><a class="st rv" href="studies/protein.html"><div class="art"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="An egg next to a protein bar"><rect width="320" height="200" fill="#5b7cf0"/><g fill="#fff" opacity=".9"><path d="M40 36l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/><path d="M276 150l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></g>
+  <ellipse cx="112" cy="112" rx="40" ry="52" fill="#fff" stroke="#16161a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="112" cy="122" rx="18" ry="18" fill="#f6c544" stroke="#16161a" stroke-width="3"/>
+  <rect x="176" y="70" width="104" height="54" rx="10" fill="#f07a3e" stroke="#16161a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" transform="rotate(-12 228 97)"/>
+  <text x="194" y="110" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#16161a" transform="rotate(-12 228 97)">PROTEIN</text>
+  <path d="M190 150h70M196 166h50" stroke="#16161a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="96" y="186" font-family="Georgia,serif" font-size="16" font-weight="700" fill="#16161a">₹1/g</text></svg></div>
+  <div class="row mono"><b>Amul</b><span>Category</span></div>
+  <h3><span>What does a gram <em>of protein cost?</em></span><span class="go"><svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></h3><p>An egg still beats every branded option on price per gram.</p></a></div></div><div class="vol"><div class="vh rv"><div><span class="mono">Studies / Vol. 01</span><h2>Where do people <em>really buy?</em></h2></div><p>Kiranas are said to be dying and D2C brands are opening stores. Both stories are half true.</p></div><div class="grid2"><a class="st rv" href="studies/kiranas.html"><div class="art"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A kirana shop with its shutter half down"><rect width="320" height="200" fill="#f07a3e"/><g fill="#fff" opacity=".9"><path d="M40 36l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/><path d="M276 150l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></g>
+  <path d="M86 70h148v100H86z" fill="#fff" stroke="#16161a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M78 44h164l-8 28H86z" fill="#f6c544" stroke="#16161a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M110 44l-6 28M138 44l-4 28M166 44v28M194 44l4 28M222 44l6 28" stroke="#16161a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M102 92h116v78H102z" fill="#cfd6e0" stroke="#16161a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M102 108h116M102 124h116M102 140h116M102 156h116" stroke="#16161a" stroke-width="3"/>
+  <path d="M60 170h200" stroke="#16161a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="262" cy="70" r="16" fill="#fff" stroke="#16161a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M262 62v10M262 78v1" stroke="#16161a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+  <div class="row mono"><b>Kiranas</b><span>Retail channels</span></div>
+  <h3><span>Is quick commerce <em>killing the kirana?</em></span><span class="go"><svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></h3><p>Kirana sales fell even where delivery apps barely reach.</p></a><a class="st rv" href="studies/d2c-offline.html"><div class="art"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A phone leading to a store"><rect width="320" height="200" fill="#9fd37a"/><g fill="#fff" opacity=".9"><path d="M40 36l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/><path d="M276 150l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></g>
+  <rect x="64" y="44" width="66" height="120" rx="12" fill="#fff" stroke="#16161a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M84 56h26" stroke="#16161a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><rect x="76" y="70" width="42" height="56" rx="4" fill="#5b7cf0" stroke="#16161a" stroke-width="3"/>
+  <path d="M150 104h22m-8-8 8 8-8 8" fill="none" stroke="#16161a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M188 82h88v84h-88z" fill="#fff" stroke="#16161a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M182 60h100l-6 24H188z" fill="#e8492d" stroke="#16161a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M212 120h40v46h-40z" fill="#f6c544" stroke="#16161a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M40 170h240" stroke="#16161a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+  <div class="row mono"><b>Lenskart</b><span>Distribution</span></div>
+  <h3><span>Why do online brands <em>end up in malls?</em></span><span class="go"><svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></h3><p>One brand tripled its offline share. One barely moved.</p></a></div></div>
+  <a class="note-row rv" href="studies/sunscreen.html"><span class="mono">Category report</span><h3>Tinted sunscreen, India: why buyers keep <em>coming away let down.</em></h3><span class="go"><svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+</div></section>
 
-  function draw() {
-    const w = low.width, h = low.height;
-    ctx.fillStyle = "#000"; ctx.fillRect(0, 0, w, h);
-    ctx.fillStyle = "#fff"; ctx.textBaseline = "middle";
+<section class="band" id="experience"><div class="wrap">
+  <div class="sh rv"><h2>Experience<span class="dot">.</span></h2></div>
+  <article class="job rv"><div><span class="mono when">Dec 2025 to Oct 2026</span><h3>Ken Research</h3><p class="role">Survey Research Associate<br>Started as Survey Intern</p></div>
+    <ul><li>Worked on pricing, go-to-market and market entry studies for consumer brands across India, Southeast Asia and the Middle East.</li><li>Built scrapers and NLP pipelines that turned reviews and social posts into findings for client reports.</li><li>Ran field research with 500 households and 200 manufacturers.</li></ul></article>
+  <article class="job rv"><div><span class="mono when">Oct 2024 to Jan 2025</span><h3>Bellavita</h3><p class="role">Partner Program Intern<br>Creator partnerships</p></div>
+    <ul><li>Managed 250+ creator collaborations, driving ₹1.5L+ in sales through barter partnerships.</li><li>Read CTR, CPC and ROAS to find winning content and catch creative fatigue early.</li></ul></article>
+</div></section>
 
-    // big lines: fit the longest to ~80% of the width
-    const longest = Math.max(...LINES.map(l => l.length));
-    const size = Math.max(7, Math.floor(Math.min((w * 0.8) / (longest * 0.62), h / 5)));
-    ctx.font = `bold ${size}px "Courier New", ui-monospace, monospace`;
-    const charW = ctx.measureText("M").width;
-    const left = Math.round((w - charW * longest) / 2);
-    const lineH = Math.round(size * 1.2);
-    const subSize = Math.max(7, Math.round(size * 0.4));
-    const blockH = lineH * LINES.length + subSize * 2;
-    let y = Math.round(h / 2 - blockH / 2 + lineH / 2);
+<section class="band" id="about"><div class="wrap">
+  <div class="about">
+    <div class="rv"><h2>About me<span class="dot">.</span></h2><div class="print"><img src="assets/aerocity.jpg" alt="Pranshu at Aerocity, Delhi, at night" width="900" height="1200" loading="lazy"><span class="cap">Aerocity, Delhi</span></div></div>
+    <div class="txt rv">
+      <p>I studied computer applications at GGSIPU, then spent a year at Ken Research on consumer and category questions for brands in India, Southeast Asia and the Middle East.</p>
+      <p>I like questions where a number looks convincing until you ask how it was counted. The same product rated 4.34 in one place and 2.62 in another. A fee that looks greedy until you see the margin.</p>
+      <p>Most of my work now starts with a scraper and ends with a decision. I build the tool so the next answer comes faster.</p>
+      <p>I'm looking for founder's office, growth and category roles at consumer startups. I can start right away, and I'm open to moving.</p>
+    </div>
+  </div>
+</div></section>
 
-    let left_ = typed, cursor = null;
-    LINES.forEach((line) => {
-      const n = Math.max(0, Math.min(line.length, left_));
-      ctx.fillText(line.slice(0, n), left, y);
-      if (cursor === null && n < line.length) cursor = { x: left + charW * n, y, s: size };
-      left_ -= line.length; y += lineH;
-    });
+</main>
+<footer class="foot" id="contact"><div class="wrap">
+  <div class="talk"><h2>Let's <em>talk.</em></h2>
+    <div class="links"><a class="tl" href="mailto:pranshumittal7373@gmail.com">pranshumittal7373@gmail.com <svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg></a><button class="copy" type="button" data-copy="pranshumittal7373@gmail.com">Copy email</button><a class="tl" href="https://www.linkedin.com/in/pranshumittal01" target="_blank" rel="noopener">LinkedIn <svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg></a></div></div>
+  <div class="bot"><a href="index.html">Pranshu Mittal</a><a href="#top">Back to top</a></div>
+</div></footer>
 
-    ctx.font = `${subSize}px "Courier New", ui-monospace, monospace`;
-    const n = Math.max(0, Math.min(SUB.length, left_));
-    const subY = y - lineH / 2 + subSize * 1.4;
-    ctx.fillText(SUB.slice(0, n), left, subY);
-    if (cursor === null) cursor = { x: left + ctx.measureText(SUB.slice(0, n)).width + 1, y: subY, s: subSize };
-
-    if (Math.floor(performance.now() / BLINK_MS) % 2 === 0 || typed < total) {
-      ctx.fillRect(Math.round(cursor.x), Math.round(cursor.y - cursor.s * 0.42),
-                   Math.max(1, Math.round(cursor.s * 0.5)), Math.round(cursor.s * 0.84));
-    }
-
-    // snap anti-aliased edges to pure black/white so every pixel is a hard block
-    const img = ctx.getImageData(0, 0, w, h), d = img.data;
-    for (let i = 0; i < d.length; i += 4) {
-      const v = d[i] >= 110 ? 255 : 0;
-      d[i] = d[i + 1] = d[i + 2] = v;
-    }
-    ctx.putImageData(img, 0, 0);
-
-    out.imageSmoothingEnabled = false;
-    out.drawImage(low, 0, 0, low.width * pixel, low.height * pixel);
-  }
-
-  function boundaries() {   // pause briefly at the end of each line
-    const b = []; let acc = 0;
-    LINES.forEach(l => { acc += l.length; b.push(acc); });
-    return b;
-  }
-  const pauses = boundaries();
-
-  function tick() {
-    if (typed < total) {
-      typed++;
-      setTimeout(tick, pauses.includes(typed) ? LINE_PAUSE_MS : TYPE_MS + Math.random() * 60);
-    }
-  }
-
-  addEventListener("resize", resize);
-  resize();
-  if (!reduce) setTimeout(tick, 600);
-  (function loop() { draw(); requestAnimationFrame(loop); })();
-})();
-</script>
+<script src="assets/site.js"></script>
 </body>
 </html>
